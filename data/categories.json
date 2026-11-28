@@ -1,9 +1,31 @@
 {
-  "updated_at": "2026-11-28T04:42:49.850797+00:00",
+  "updated_at": "2026-11-28T14:04:17.634525+00:00",
   "categories": {
     "Politik": [],
     "Ekonomi": [],
-    "Teknologi": [],
+    "Teknologi": [
+      {
+        "title": "Pemuda Didorong Manfaatkan AI untuk Ciptakan Inovasi dan Peluang Usaha",
+        "url": "https://news.republika.co.id/berita/tp745d522/pemuda-didorong-manfaatkan-ai-untuk-ciptakan-inovasi-dan-peluang-usaha",
+        "source": "news.republika.co.id",
+        "published": "20261128T094500Z",
+        "category": "Teknologi"
+      },
+      {
+        "title": "BSI Dorong Transformasi Industri Batam lewat Smart Manufacturing 4 . 0 dan ERP Berbasis AI",
+        "url": "https://mindset.viva.co.id/berita/12829-bsi-dorong-transformasi-industri-batam-lewat-smart-manufacturing-40-dan-erp-berbasis-ai",
+        "source": "mindset.viva.co.id",
+        "published": "20261128T083000Z",
+        "category": "Teknologi"
+      },
+      {
+        "title": "Saham META : Bagaimana Belanja AI Memengaruhi Prospek Meta Platforms",
+        "url": "https://koran-jakarta.com/2026-11-28/saham-meta-bagaimana-belanja-ai-memengaruhi-prospek-meta-platforms",
+        "source": "koran-jakarta.com",
+        "published": "20261128T071500Z",
+        "category": "Teknologi"
+      }
+    ],
     "Olahraga": [],
     "Entertainment": []
   }
