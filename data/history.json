@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-11-21T19:04:46.117622+00:00",
-      "trends_updated_at": "2026-11-21T19:02:14.610796+00:00",
-      "total_trends": 10,
-      "news_count": 2,
-      "topics": [
-        {
-          "title": "gustavo varela",
-          "traffic": "100+"
-        },
-        {
-          "title": "pendaftaran cpns",
-          "traffic": "100+"
-        },
-        {
-          "title": "klasemen ogc nice vs psg",
-          "traffic": "2000+"
-        },
-        {
-          "title": "donyell malen",
-          "traffic": "500+"
-        },
-        {
-          "title": "utrecht",
-          "traffic": "100+"
-        },
-        {
-          "title": "st pauli",
-          "traffic": "100+"
-        },
-        {
-          "title": "76ers vs bucks",
-          "traffic": "200+"
-        },
-        {
-          "title": "peringkat",
-          "traffic": "100+"
-        },
-        {
-          "title": "palermo",
-          "traffic": "200+"
-        },
-        {
-          "title": "grand theft auto",
-          "traffic": "100+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-11-21T23:47:13.391475+00:00",
       "trends_updated_at": "2026-11-21T23:44:48.977056+00:00",
       "total_trends": 10,
@@ -1006,6 +958,54 @@
         {
           "title": "betis",
           "traffic": "500+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-28T21:41:44.571010+00:00",
+      "trends_updated_at": "2026-11-28T21:39:14.891936+00:00",
+      "total_trends": 10,
+      "news_count": 100,
+      "topics": [
+        {
+          "title": "real madrid c.f.",
+          "traffic": "1000+"
+        },
+        {
+          "title": "real",
+          "traffic": "100+"
+        },
+        {
+          "title": "pegawai pemerintah dengan perjanjian kerja",
+          "traffic": "200+"
+        },
+        {
+          "title": "cambuur vs sparta rotterdam",
+          "traffic": "100+"
+        },
+        {
+          "title": "lille vs",
+          "traffic": "200+"
+        },
+        {
+          "title": "madrid",
+          "traffic": "5000+"
+        },
+        {
+          "title": "susunan pemain real madrid vs alavés",
+          "traffic": "2000+"
+        },
+        {
+          "title": "sc cambuur",
+          "traffic": "100+"
+        },
+        {
+          "title": "genoa",
+          "traffic": "100+"
+        },
+        {
+          "title": "psg",
+          "traffic": "2000+"
         }
       ]
     }
