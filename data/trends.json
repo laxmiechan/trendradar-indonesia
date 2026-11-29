@@ -1,234 +1,234 @@
 {
-  "updated_at": "2026-11-28T21:39:14.891936+00:00",
+  "updated_at": "2026-11-29T02:56:28.964067+00:00",
   "total_trends": 10,
   "trends": [
     {
-      "title": "real madrid c.f.",
-      "published": "Sat, 28 Nov 2026 13:00:00 -0800",
+      "title": "los angeles",
+      "published": "Sat, 28 Nov 2026 18:40:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "A magnitude 5 earthquake rattles Southern California, followed by 4.5 aftershock",
+          "url": "https://www.latimes.com/california/story/2026-11-28/la-me-quake-so-cal",
+          "source": "Los Angeles Times"
+        },
+        {
+          "title": "Watch: Flight aborts landing at LAX due to earthquake",
+          "url": "https://www.bbc.com/news/videos/cm3eg7ddxqyvo",
+          "source": "BBC"
+        },
+        {
+          "title": "Earthquake Forces Delta Plane to Abort Landing at Los Angeles Airport",
+          "url": "https://en.tempo.co/read/2124614/earthquake-forces-delta-plane-to-abort-landing-at-los-angeles-airport",
+          "source": "Tempo.co English"
+        }
+      ]
+    },
+    {
+      "title": "cristiano ronaldo jr",
+      "published": "Sat, 28 Nov 2026 18:30:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "¡Como su papá! El gol de Cristiano Jr. de tiro libre con el Al-Nassr",
+          "url": "https://as.com/us/videos/como-su-papa-el-gol-de-cristiano-jr-de-tiro-libre-con-el-al-nassr-f202611-v/",
+          "source": "Diario AS"
+        },
+        {
+          "title": "El hijo de Ronaldo hizo algo especial por su padre.",
+          "url": "https://www.vietnam.vn/es/con-trai-ronaldo-lam-dieu-dac-biet-gui-den-bo",
+          "source": "Vietnam.vn"
+        },
+        {
+          "title": "Cristiano Ronaldo Jr. anota con las inferiores del Al-Nassr y festeja como su papá",
+          "url": "https://www.marca.com/mx/futbol/2026/11/27/cristiano-ronaldo-jr-anota-inferiores-nassr-festeja-papa-video.html",
+          "source": "MARCA"
+        }
+      ]
+    },
+    {
+      "title": "janice tjen",
+      "published": "Sat, 28 Nov 2026 18:20:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Janice Tjen, Dipuji Ratu Tenis Asia Tenggara",
+          "url": "https://imsport.tv/janice-tjen-dipuji-ratu-tenis-asia-tenggara/",
+          "source": "iMSPORT TV"
+        },
+        {
+          "title": "Kisah Manis Janice Tjen, Dapat Pujian dari Ratu Tenis Asia Tenggara Alexandra Eala Jelang Bertarung di Filipina",
+          "url": "https://sports.okezone.com/read/2026/11/27/40/3256366/kisah-manis-janice-tjen-dapat-pujian-dari-ratu-tenis-asia-tenggara-alexandra-eala-jelang-bertarung-di-filipina",
+          "source": "sports.okezone.com"
+        },
+        {
+          "title": "Duel Janice Tjen vs Alex Eala 8 Desember, Ini Rekam Jejak Pertemuan Mereka",
+          "url": "https://batampos.jawapos.com/olahraga/2611280004/duel-janice-tjen-vs-alex-eala-8-desember-ini-rekam-jejak-pertemuan-mereka",
+          "source": "Jawa Pos"
+        }
+      ]
+    },
+    {
+      "title": "s27 ultra",
+      "published": "Sat, 28 Nov 2026 18:00:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Samsung Galaxy S27 Ultra Bikin Penasaran, Chip Exynos 2700 Bisa Bawa Perubahan Besar?",
+          "url": "https://pontianakpost.jawapos.com/tekno/2611280013/samsung-galaxy-s27-ultra-bikin-penasaran-chip-exynos-2700-bisa-bawa-perubahan-besar",
+          "source": "Pontianak Post"
+        },
+        {
+          "title": "Dummy Galaxy S27 Ultra dan S27 Pro Muncul, Ungkap Desain Kamera Baru",
+          "url": "https://voi.id/teknologi/604128/dummy-galaxy-s27-ultra-dan-s27-pro-muncul-ungkap-desain-kamera-baru",
+          "source": "VOI.ID"
+        },
+        {
+          "title": "Galaxy S27 Ultra Bawa Baterai 5700 mAh dan Pengisian 60W",
+          "url": "https://www.limapagi.id/galaxy-s27-ultra-baterai-5700mah",
+          "source": "Limapagi"
+        }
+      ]
+    },
+    {
+      "title": "marselino ferdinan",
+      "published": "Sat, 28 Nov 2026 18:00:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "STY Ungkap Perkembangan Marselino, Tak Jamin Bisa Lekas Main",
+          "url": "https://www.cnnindonesia.com/olahraga/20261128230106-142-1432789/sty-ungkap-perkembangan-marselino-tak-jamin-bisa-lekas-main",
+          "source": "CNN Indonesia"
+        },
+        {
+          "title": "Kabar Terbaru Marselino Ferdinan, Shin Tae-yong Pastikan Belum Bisa Main Desember",
+          "url": "https://pontianakpost.jawapos.com/sepak-bola/2611290024/kabar-terbaru-marselino-ferdinan-shin-tae-yong-pastikan-belum-bisa-main-desember",
+          "source": "Pontianak Post"
+        },
+        {
+          "title": "Shin Tae-yong Ungkap Rencana Debut Marselino Ferdinan di Persija Jakarta",
+          "url": "https://www.liputan6.com/bola/read/8344552/shin-tae-yong-ungkap-rencana-debut-marselino-ferdinan-di-persija-jakarta",
+          "source": "Liputan6.com"
+        }
+      ]
+    },
+    {
+      "title": "river plate",
+      "published": "Sat, 28 Nov 2026 18:00:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "El increíble penal errado de Driussi ante Instituto",
+          "url": "https://www.ole.com.ar/river-plate/river-plate-sebastian-driussi-instituto_0_grUe1KYr79.html",
+          "source": "Olé"
+        },
+        {
+          "title": "Los mejores memes y reacciones del partido entre Instituto y River por el Torneo Clausura",
+          "url": "https://tn.com.ar/deportes/futbol/2026/11/28/los-mejores-memes-y-reacciones-del-partido-entre-instituto-y-river-por-el-torneo-clausura/",
+          "source": "TN"
+        },
+        {
+          "title": "El infernal recibimiento de la hinchada de Instituto ante River en Alta Córdoba",
+          "url": "https://eldoce.tv/videos/deportes/2026/11/28/el-infernal-recibimiento-de-la-hinchada-de-instituto-ante-river-en-alta-cordoba/",
+          "source": "eldoce"
+        }
+      ]
+    },
+    {
+      "title": "bucks vs thunder",
+      "published": "Sat, 28 Nov 2026 17:30:00 -0800",
+      "traffic": "500+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Bucks Vs Thunder: Bucks have lost 18 of last 20",
+          "url": "https://twaslnews1.twaslnews.com/8463160/",
+          "source": "شبكة تواصل الإخبارية"
+        },
+        {
+          "title": "Licensable picture: NBA: Oklahoma City Thunder at Milwaukee Bucks",
+          "url": "https://www.reutersconnect.com/item/nba-oklahoma-city-thunder-at-milwaukee-bucks/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA0NjkzMjU",
+          "source": "Reuters Connect"
+        },
+        {
+          "title": "Thunder Bucks Basketball",
+          "url": "https://www.corsicanadailysun.com/sports/national_sports/thunder-bucks-basketball/image_9a3c4809-8566-593b-aed8-887ba9b1918e.html",
+          "source": "Corsicana Daily Sun"
+        }
+      ]
+    },
+    {
+      "title": "bulls vs pacers",
+      "published": "Sat, 28 Nov 2026 17:30:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Game Rewind: Pacers at Bulls",
+          "url": "https://www.nba.com/pacers/news/rewind-pacers-bulls-261128",
+          "source": "NBA.com"
+        },
+        {
+          "title": "Indiana plays Chicago, looks to end road skid",
+          "url": "https://wgntv.com/sports/bulls/indiana-plays-chicago-looks-to-end-road-skid/",
+          "source": "WGN-TV"
+        },
+        {
+          "title": "Pacers Bulls Basketball",
+          "url": "https://www.corsicanadailysun.com/sports/national_sports/pacers-bulls-basketball/image_8eb952e8-a0c9-58b3-8a5c-e6865e7758ca.html",
+          "source": "Corsicana Daily Sun"
+        }
+      ]
+    },
+    {
+      "title": "rockets vs 76ers",
+      "published": "Sat, 28 Nov 2026 17:20:00 -0800",
       "traffic": "1000+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Brahim Diaz tetap berseragam Real Madrid hingga 2031",
-          "url": "https://sumbar.antaranews.com/berita/792259/brahim-diaz-tetap-berseragam-real-madrid-hingga-2031",
-          "source": "ANTARA News Sumbar"
+          "title": "Source: Sixers' Joel Embiid, LeBron James, Jaylen Brown all out against Rockets",
+          "url": "https://www.espn.com/nba/story/_/id/50619298/source-sixers-joel-embiid-lebron-james-jaylen-brown-all-rockets",
+          "source": "ESPN"
         },
         {
-          "title": "Perpanjang Kontrak di Real Madrid hingga 2031, Brahim Diaz Tolak Tawaran Menggiurkan",
-          "url": "https://bola.kompas.com/read/2026/11/28/11441348/perpanjang-kontrak-di-real-madrid-hingga-2031-brahim-diaz-tolak-tawaran",
-          "source": "Kompas.com"
+          "title": "Licensable video: The Toyota Center in Houston is ready for the NBA matchup between the Rockets and the 76ers",
+          "url": "https://www.reutersconnect.com/item/the-toyota-center-in-houston-is-ready-for-the-nba-matchup-between-the-rockets-and-the-76ers/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XRUZWQzU1MDIyMTMyNjY1MDAx",
+          "source": "Reuters Connect"
         },
         {
-          "title": "Kebangkitan di Depan Mata: Tiga Kabar Gembira Menanti Diaz setelah Masa Sulit",
-          "url": "https://www.goal.com/id/berita/kebangkitan-di-depan-mata-tiga-kabar-gembira-menanti-diaz-setelah-masa-sulit/blt08a5781e5ac54f9b",
-          "source": "Goal.com"
+          "title": "76ers vs. Rockers prediction: NBA Saturday picks, odds, bets",
+          "url": "https://nypost.com/2026/11/28/betting/76ers-vs-rockers-prediction-nba-saturday-picks-odds-bets/",
+          "source": "New York Post"
         }
       ]
     },
     {
-      "title": "real",
-      "published": "Sat, 28 Nov 2026 13:00:00 -0800",
-      "traffic": "100+",
+      "title": "lafc vs st. louis city",
+      "published": "Sat, 28 Nov 2026 17:20:00 -0800",
+      "traffic": "1000+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Real Madrid gegen Alavés Prognose: Chance, die Tabellenspitze anzugreifen",
-          "url": "https://www.vietnam.vn/de/nhan-dinh-real-madrid-vs-alaves-co-hoi-bam-duoi-ngoi-dau",
-          "source": "Vietnam.vn"
+          "title": "LAFC vs. St. Louis City Lineups and Confirmed Team News: Is Son Heung-min Playing Tonight?",
+          "url": "https://sports.yahoo.com/soccer/articles/lafc-vs-st-louis-city-230200561.html",
+          "source": "Yahoo Sports"
         },
         {
-          "title": "Trent fällt aus, Mendy zurück: Real Madrids Kader gegen Alavés 📋",
-          "url": "https://www.aol.de/articles/trent-f%C3%A4llt-mendy-zur%C3%BCck-real-124500000.html",
-          "source": "AOL.de"
+          "title": "Expert Picks and Predictions for Today's MLS Action",
+          "url": "https://www.bettingnews.com/articles/soccer/game-2-of-the-mls-playoffs-expert-picks-for-todays-slate/",
+          "source": "Betting News"
         },
         {
-          "title": "\"Scheiße!\" Mourinho schimpft über KI und verweist auf den FC Bayern",
-          "url": "https://www.sport1.de/news/internationaler-fussball/la-liga/2026/11/mourinho-kritisiert-ki-supercomputer-bei-real-madrid",
-          "source": "SPORT1"
-        }
-      ]
-    },
-    {
-      "title": "pegawai pemerintah dengan perjanjian kerja",
-      "published": "Sat, 28 Nov 2026 13:00:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Januari 2027, 579 Guru PPPK Paruh Waktu di Riau Ditargetkan Beralih Menjadi PPPK Penuh Waktu",
-          "url": "https://mediacenter.riau.go.id/read/januari-2027-579-guru-pppk-paruh-waktu-di-riau-ditargetkan-beralih-menjadi-pppk-penuh-waktu",
-          "source": "Media Center Riau"
-        },
-        {
-          "title": "Presiden siapkan formasi, guru PPPK di atas 35 tahun bisa ikut CPNS",
-          "url": "https://sumbar.antaranews.com/berita/792071/presiden-siapkan-formasi-guru-pppk-di-atas-35-tahun-bisa-ikut-cpns",
-          "source": "ANTARA News Sumbar"
-        },
-        {
-          "title": "Guru PPPK Paruh Waktu di Karanganyar Didata, Diusulkan Jadi Penuh Waktu Tanpa Tes",
-          "url": "https://regional.kompas.com/read/2026/11/27/164618978/guru-pppk-paruh-waktu-di-karanganyar-didata-diusulkan-jadi-penuh-waktu",
-          "source": "Kompas.com"
-        }
-      ]
-    },
-    {
-      "title": "cambuur vs sparta rotterdam",
-      "published": "Sat, 28 Nov 2026 12:50:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Prediksi Cambuur vs Sparta Rotterdam: Keunggulan performa tinggi",
-          "url": "https://www.vietnam.vn/id/nhan-dinh-cambuur-vs-sparta-rotterdam-diem-tua-tu-phong-do-cao",
-          "source": "Vietnam.vn"
-        },
-        {
-          "title": "Cambuur Ungguli Sparta Rotterdam 1-0 pada Babak Pertama",
-          "url": "https://bsinews.id/cambuur-ungguli-sparta-rotterdam",
-          "source": "bsinews.id"
-        },
-        {
-          "title": "Cambuur Ungguli Sparta Rotterdam 1-0 pada Babak Pertama",
-          "url": "https://lensahukum.co.id/cambuur-ungguli-sparta-rotterdam-1-0-pada-babak-pertama",
-          "source": "Lensa Hukum"
-        }
-      ]
-    },
-    {
-      "title": "lille vs",
-      "published": "Sat, 28 Nov 2026 12:20:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Ngoy, André, Ueda… Les supporters du LOSC ont désigné leurs hommes forts face au Bayern",
-          "url": "https://lepetitlillois.com/2026/11/26/ngoy-ueda-le-petit-jury-losc-bayern/",
-          "source": "Le Petit Lillois"
-        },
-        {
-          "title": "La presse émerveillée par l’exploit de Lille, l’Espagne se frotte les mains face au match du PSG",
-          "url": "https://www.footmercato.net/a1138465391807809632-la-presse-emerveillee-par-lexploit-de-lille-lespagne-se-frotte-les-mains-face-au-match-du-psg",
-          "source": "Foot Mercato"
-        },
-        {
-          "title": "Ligue des Champions : l’AS Rome arrache un point au PSG",
-          "url": "https://www.goldenpalacenews.be/2026/11/26/ligue-des-champions-las-rome-arrache-un-point-au-psg/",
-          "source": "Golden Palace News"
-        }
-      ]
-    },
-    {
-      "title": "madrid",
-      "published": "Sat, 28 Nov 2026 12:10:00 -0800",
-      "traffic": "5000+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Real Madrid vs Alavés: Spanish La Liga stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cwdd12qdyrpmt",
-          "source": "BBC"
-        },
-        {
-          "title": "Real Madrid vs. Deportivo Alaves Predictions: Los Blancos Out to Extend Superb Winning Run",
-          "url": "https://www.si.com/soccer/real-madrid-vs-deportivo-alaves-predictions-11-28-26",
-          "source": "Sports Illustrated"
-        },
-        {
-          "title": "Real Madrid vs Alavés 2026 live stream: Time, TV channels and how to watch La Liga online",
-          "url": "https://www.managingmadrid.com/115939/real-madrid-alaves-2026-live-stream-time-tv-channels-and-how-to-watch-la-liga-online",
-          "source": "Managing Madrid"
-        }
-      ]
-    },
-    {
-      "title": "susunan pemain real madrid vs alavés",
-      "published": "Sat, 28 Nov 2026 12:10:00 -0800",
-      "traffic": "2000+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Tempat Nonton Pekan Ke-14 La Liga 2026/27: Barcelona Jaga Puncak, Madrid Terus Memburu",
-          "url": "https://www.vidio.com/blog/la-liga-2026-27-matchweek-14/",
-          "source": "Vidio"
-        },
-        {
-          "title": "Saksikan Real Madrid vs Deportivo Alaves langsung hari ini: Tayang di TV dan layanan streaming mana?",
-          "url": "https://www.goal.com/id/berita/saksikan-real-madrid-vs-deportivo-alaves-langsung-hari-ini-tayang-di-tv-dan-layanan-streaming-mana/blt7fc4a994664c1349",
-          "source": "Goal.com"
-        },
-        {
-          "title": "Mourinho: Madrid Tak Punya Masalah Ruang Ganti",
-          "url": "https://sport.detik.com/sepakbola/liga-spanyol/d-8774388/mourinho-madrid-tak-punya-masalah-ruang-ganti",
-          "source": "detikSport"
-        }
-      ]
-    },
-    {
-      "title": "sc cambuur",
-      "published": "Sat, 28 Nov 2026 12:10:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "LIVE: Milan Zonneveld zet Sparta vlak na rust op gelijke hoogte met SC Cambuur (1-1)",
-          "url": "https://www.rijnmond.nl/nieuws/2289331/live-milan-zonneveld-zet-sparta-vlak-na-rust-op-gelijke-hoogte-met-sc-cambuur-1-1",
-          "source": "Rijnmond"
-        },
-        {
-          "title": "Cambuur leidt weer na doelpuntrijke hervatting • PSV-keeper Kovár verrichtte tien reddingen",
-          "url": "https://nos.nl/liveblog/2641380-cambuur-leidt-weer-na-doelpuntrijke-hervatting-psv-keeper-kovar-verrichtte-tien-reddingen",
-          "source": "NOS"
-        },
-        {
-          "title": "Heerenveen kan clubrecord evenaren in subtopkraker tegen Fortuna",
-          "url": "https://www.omropfryslan.nl/nl/nieuws/18986973/heerenveen-kan-clubrecord-evenaren-in-subtopkraker-tegen-fortuna",
-          "source": "Omrop Fryslân"
-        }
-      ]
-    },
-    {
-      "title": "genoa",
-      "published": "Sat, 28 Nov 2026 12:10:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "LIVE Inter-Genoa 4-0 Serie A 2026/2027: Giallo per Marcandalli",
-          "url": "https://www.virgilio.it/sport/dirette/live/serie-a/28-11-2026/inter-genoa/2638245/",
-          "source": "Virgilio"
-        },
-        {
-          "title": "De Rossi: \"Ostigard in ospedale due giorni, pensavo fosse qualcosa di più lieve! Spero niente di serio, i dottori...\"",
-          "url": "https://www.sosfanta.com/news/ostigard-de-rossi-genoa-infortunio-tempi-di-recupero-fantacalcio/",
-          "source": "SOS Fanta"
-        },
-        {
-          "title": "Serie A: Inter-Genoa 3-0 DIRETTA e FOTO",
-          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/28/serie-a-inter-genoa-3-0-diretta-e-foto_9366552e-ff93-459a-87c5-a2b5199cff8c.html",
-          "source": "ANSA"
-        }
-      ]
-    },
-    {
-      "title": "psg",
-      "published": "Sat, 28 Nov 2026 12:00:00 -0800",
-      "traffic": "2000+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Match : PSG/Lorient (1-0), le but de Mayulu en video",
-          "url": "https://www.culturepsg.com/news/match/psg-lorient-1-0-le-but-de-mayulu-en-video/61712",
-          "source": "CulturePSG"
-        },
-        {
-          "title": "DIRECT. Suivez la Ligue 1 à partir de 17h15 et tout le foot européen sur Flashscore",
-          "url": "https://www.flashscore.fr/actualites/direct-suivez-la-ligue-1-a-partir-de-17h15-et-tout-le-foot-europeen-sur-flashscore/AyqKQ6VN/",
-          "source": "Flashscore.fr"
-        },
-        {
-          "title": "Paris Saint-Germain - FC Lorient. Le groupe lorientais pour affronter les Parisiens : sans Isaak Touré ni Isak Jensen, avec Formose Mendy",
-          "url": "https://www.ouest-france.fr/sport/football/fc-lorient/paris-saint-germain-fc-lorient-le-groupe-lorientais-pour-affronter-les-parisiens-sans-isaak-toure-ni-isak-jensen-avec-formose-mendy-5d1032ae-ea6f-11f1-8e4e-f44a9b15a834",
-          "source": "Ouest-France"
+          "title": "Player Status Report | LAFC vs. St. Louis CITY - Game 2 - Audi 2026 MLS Cup Playoffs - Round One Best-of-3 Series",
+          "url": "https://www.lafc.com/news/player-status-report-lafc-vs-st-louis-city-game-2-audi-2026-mls-cup-playoffs-round-one-best-of-3-series-november-28",
+          "source": "Los Angeles Football Club"
         }
       ]
     }
