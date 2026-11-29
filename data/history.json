@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-11-22T06:28:41.878762+00:00",
-      "trends_updated_at": "2026-11-22T06:26:09.691335+00:00",
-      "total_trends": 10,
-      "news_count": 100,
-      "topics": [
-        {
-          "title": "f1 2026",
-          "traffic": "100+"
-        },
-        {
-          "title": "f1",
-          "traffic": "2000+"
-        },
-        {
-          "title": "keanu reeves",
-          "traffic": "200+"
-        },
-        {
-          "title": "papua",
-          "traffic": "100+"
-        },
-        {
-          "title": "miley cyrus",
-          "traffic": "100+"
-        },
-        {
-          "title": "hari guru kapan",
-          "traffic": "200+"
-        },
-        {
-          "title": "hana malasan sean gelael",
-          "traffic": "100+"
-        },
-        {
-          "title": "marwan dasopang",
-          "traffic": "100+"
-        },
-        {
-          "title": "kecelakaan pesawat",
-          "traffic": "1000+"
-        },
-        {
-          "title": "kepolisian negara republik indonesia",
-          "traffic": "10000+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-11-22T14:52:46.233523+00:00",
       "trends_updated_at": "2026-11-22T14:50:22.722471+00:00",
       "total_trends": 10,
@@ -1006,6 +958,54 @@
         {
           "title": "lafc vs st. louis city",
           "traffic": "1000+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T11:48:52.999096+00:00",
+      "trends_updated_at": "2026-11-29T11:46:25.046105+00:00",
+      "total_trends": 10,
+      "news_count": 100,
+      "topics": [
+        {
+          "title": "borneo fc vs persik",
+          "traffic": "500+"
+        },
+        {
+          "title": "valencia vs osasuna",
+          "traffic": "100+"
+        },
+        {
+          "title": "clemson",
+          "traffic": "100+"
+        },
+        {
+          "title": "pemerintah",
+          "traffic": "2000+"
+        },
+        {
+          "title": "crystal palace vs hull city",
+          "traffic": "1000+"
+        },
+        {
+          "title": "hasil moto3 hari ini",
+          "traffic": "10000+"
+        },
+        {
+          "title": "hai phong vs viettel fc",
+          "traffic": "2000+"
+        },
+        {
+          "title": "ado vs utrecht",
+          "traffic": "500+"
+        },
+        {
+          "title": "udinese",
+          "traffic": "200+"
+        },
+        {
+          "title": "udinese vs fiorentina",
+          "traffic": "2000+"
         }
       ]
     }
