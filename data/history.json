@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-11-22T14:52:46.233523+00:00",
-      "trends_updated_at": "2026-11-22T14:50:22.722471+00:00",
-      "total_trends": 10,
-      "news_count": 100,
-      "topics": [
-        {
-          "title": "giacomo agostini",
-          "traffic": "200+"
-        },
-        {
-          "title": "kasimpasa",
-          "traffic": "100+"
-        },
-        {
-          "title": "paris",
-          "traffic": "100+"
-        },
-        {
-          "title": "racing santander vs real sociedad",
-          "traffic": "1000+"
-        },
-        {
-          "title": "gerard martín",
-          "traffic": "500+"
-        },
-        {
-          "title": "everton l. f. c. vs brighton & hove albion w.f.c.",
-          "traffic": "200+"
-        },
-        {
-          "title": "arsenal w.f.c. vs west ham united putri",
-          "traffic": "500+"
-        },
-        {
-          "title": "augsburg vs mainz 05",
-          "traffic": "200+"
-        },
-        {
-          "title": "casino royale",
-          "traffic": "200+"
-        },
-        {
-          "title": "marquez",
-          "traffic": "200+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-11-22T21:00:51.293783+00:00",
       "trends_updated_at": "2026-11-22T20:59:14.904990+00:00",
       "total_trends": 10,
@@ -1006,6 +958,54 @@
         {
           "title": "udinese vs fiorentina",
           "traffic": "2000+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T20:23:42.290184+00:00",
+      "trends_updated_at": "2026-11-29T20:21:49.657522+00:00",
+      "total_trends": 10,
+      "news_count": 47,
+      "topics": [
+        {
+          "title": "randal kolo muani",
+          "traffic": "200+"
+        },
+        {
+          "title": "union saint-gilloise vs gent",
+          "traffic": "200+"
+        },
+        {
+          "title": "lyon",
+          "traffic": "200+"
+        },
+        {
+          "title": "como vs",
+          "traffic": "100+"
+        },
+        {
+          "title": "como",
+          "traffic": "1000+"
+        },
+        {
+          "title": "porto vs sporting cp",
+          "traffic": "200+"
+        },
+        {
+          "title": "polres malang",
+          "traffic": "500+"
+        },
+        {
+          "title": "klasemen as roma vs monza",
+          "traffic": "2000+"
+        },
+        {
+          "title": "ramalan shio hari ini",
+          "traffic": "200+"
+        },
+        {
+          "title": "gustavo varela",
+          "traffic": "100+"
         }
       ]
     }
