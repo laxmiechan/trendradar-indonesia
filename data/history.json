@@ -2,102 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-11-22T21:00:51.293783+00:00",
-      "trends_updated_at": "2026-11-22T20:59:14.904990+00:00",
-      "total_trends": 10,
-      "news_count": 23,
-      "topics": [
-        {
-          "title": "jadwal sholat surabaya",
-          "traffic": "100+"
-        },
-        {
-          "title": "atm vs getafe",
-          "traffic": "100+"
-        },
-        {
-          "title": "marseille",
-          "traffic": "500+"
-        },
-        {
-          "title": "saifullah yusuf",
-          "traffic": "100+"
-        },
-        {
-          "title": "atlético madrid",
-          "traffic": "1000+"
-        },
-        {
-          "title": "atm vs",
-          "traffic": "100+"
-        },
-        {
-          "title": "rosario central",
-          "traffic": "100+"
-        },
-        {
-          "title": "1",
-          "traffic": "200+"
-        },
-        {
-          "title": "alphadjo cisse",
-          "traffic": "200+"
-        },
-        {
-          "title": "lillestrom",
-          "traffic": "200+"
-        }
-      ]
-    },
-    {
-      "timestamp": "2026-11-23T01:32:10.142964+00:00",
-      "trends_updated_at": "2026-11-23T01:30:35.239671+00:00",
-      "total_trends": 10,
-      "news_count": 12,
-      "topics": [
-        {
-          "title": "knicks vs pacers",
-          "traffic": "200+"
-        },
-        {
-          "title": "kospi",
-          "traffic": "200+"
-        },
-        {
-          "title": "warriors vs celtics",
-          "traffic": "200+"
-        },
-        {
-          "title": "umk surabaya 2027",
-          "traffic": "100+"
-        },
-        {
-          "title": "wizards vs magic",
-          "traffic": "100+"
-        },
-        {
-          "title": "bulls vs nuggets",
-          "traffic": "200+"
-        },
-        {
-          "title": "siap",
-          "traffic": "100+"
-        },
-        {
-          "title": "jazz vs mavericks",
-          "traffic": "500+"
-        },
-        {
-          "title": "garuda indonesia",
-          "traffic": "200+"
-        },
-        {
-          "title": "tertulis untuk kita rcti",
-          "traffic": "200+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-11-23T09:42:20.789642+00:00",
       "trends_updated_at": "2026-11-23T09:40:01.517199+00:00",
       "total_trends": 10,
@@ -1006,6 +910,54 @@
         {
           "title": "gustavo varela",
           "traffic": "100+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T02:11:24.983313+00:00",
+      "trends_updated_at": "2026-11-30T02:08:39.474725+00:00",
+      "total_trends": 10,
+      "news_count": 93,
+      "topics": [
+        {
+          "title": "ojek",
+          "traffic": "200+"
+        },
+        {
+          "title": "kementerian pertanian",
+          "traffic": "500+"
+        },
+        {
+          "title": "salah",
+          "traffic": "100+"
+        },
+        {
+          "title": "warriors vs clippers",
+          "traffic": "1000+"
+        },
+        {
+          "title": "guadalajara vs pachuca",
+          "traffic": "200+"
+        },
+        {
+          "title": "kementan",
+          "traffic": "200+"
+        },
+        {
+          "title": "adalah",
+          "traffic": "200+"
+        },
+        {
+          "title": "sinetron terikat janji",
+          "traffic": "200+"
+        },
+        {
+          "title": "30 november",
+          "traffic": "100+"
+        },
+        {
+          "title": "raptors vs nuggets",
+          "traffic": "200+"
         }
       ]
     }
