@@ -1,218 +1,234 @@
 {
-  "updated_at": "2026-11-30T02:08:39.474725+00:00",
+  "updated_at": "2026-11-30T12:09:46.043570+00:00",
   "total_trends": 10,
   "trends": [
     {
-      "title": "ojek",
-      "published": "Sun, 29 Nov 2026 17:50:00 -0800",
-      "traffic": "200+",
+      "title": "cpns kemendikdasmen",
+      "published": "Mon, 30 Nov 2026 03:50:00 -0800",
+      "traffic": "100+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Bhabinkamtibmas Sambang DDS, Ajak Warga Jaga Kamtibmas dan Bijak Bermedia Sosial",
-          "url": "https://bhinnekanusantara.id/bhabinkamtibmas-sambang-dds-ajak-warga-jaga-kamtibmas-dan-bijak-bermedia-sosial/",
-          "source": "Bhinneka Nusantara"
+          "title": "Kemendikdasmen Buka Seleksi CPNS 2026, Ini Formasinya",
+          "url": "https://www.kompas.com/edu/read/2026/11/30/125502871/kemendikdasmen-buka-seleksi-cpns-2026-ini-formasinya",
+          "source": "Kompas.com"
         },
         {
-          "title": "Bhabinkamtibmas Welutu Gelar Sambang Door to Door System",
-          "url": "https://rri.co.id/saumlaki/daerah-3t/2925524/bhabinkamtibmas-welutu-gelar-sambang-door-to-door-system",
-          "source": "RRI.co.id"
+          "title": "CPNS 2026 Buka 3621 Formasi Guru dengan Syarat Khusus",
+          "url": "https://bsinews.id/cpns-2026-formasi-guru",
+          "source": "bsinews.id"
         },
         {
-          "title": "Bhabinkamtibmas Kelurahan Saumlaki Sambangi Pengemudi Ojek",
-          "url": "https://rri.co.id/saumlaki/daerah-3t/2935078/bhabinkamtibmas-kelurahan-saumlaki-sambangi-pengemudi-ojek",
-          "source": "RRI.co.id"
+          "title": "CPNS 2026 Resmi Dibuka! Cek Nominal Gaji dan Tunjangan di Kemendikdasmen",
+          "url": "https://radarpati.jawapos.com/nasional/2611290012/cpns-2026-resmi-dibuka-cek-nominal-gaji-dan-tunjangan-di-kemendikdasmen",
+          "source": "Radar Pati"
         }
       ]
     },
     {
-      "title": "kementerian pertanian",
-      "published": "Sun, 29 Nov 2026 17:30:00 -0800",
+      "title": "marselino ferdinan",
+      "published": "Mon, 30 Nov 2026 03:40:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Shin Tae-yong Tak Mau Paksa Marselino Ferdinan Merumput di Persija",
+          "url": "https://riau.antaranews.com/berita/460751/shin-tae-yong-tak-mau-paksa-marselino-ferdinan-merumput-di-persija",
+          "source": "ANTARA News Riau"
+        },
+        {
+          "title": "Marselino Ferdinan Belum Juga Debut di Persija, Ini Alasan STY",
+          "url": "https://www.topik.id/marselino-ferdinan-belum-juga-debut-di-persija-ini-alasan-sty",
+          "source": "TOPIK.ID"
+        },
+        {
+          "title": "Nonton Persija di Stadion Patriot Candrabhaga Bekasi, Shin Tae-yong Ungkap Kabar Marselino Ferdinan",
+          "url": "https://wartakota.tribunnews.com/superball/908820/nonton-persija-di-stadion-patriot-candrabhaga-bekasi-shin-tae-yong-ungkap-kabar-marselino-ferdinan",
+          "source": "Wartakotalive.com"
+        }
+      ]
+    },
+    {
+      "title": "benjamin netanyahu",
+      "published": "Mon, 30 Nov 2026 03:40:00 -0800",
       "traffic": "500+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Amran Sebut Pakai Jet Pribadi Biaya Sendiri Tanpa Duit Negara",
-          "url": "https://news.detik.com/berita/d-8775553/amran-sebut-pakai-jet-pribadi-biaya-sendiri-tanpa-duit-negara",
-          "source": "detikNews"
+          "title": "Israeli leadership rival Eisenkot rebuffs Netanyahu’s power-sharing plan",
+          "url": "https://www.cnn.com/2026/11/28/world/israel-netanyahu-power-sharing-intl",
+          "source": "CNN"
         },
         {
-          "title": "Ini alasan Mentan Amran pakai jet pribadi",
-          "url": "https://makassar.antaranews.com/berita/645315/ini-alasan-mentan-amran-pakai-jet-pribadi",
-          "source": "ANTARA News Makassar"
+          "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+          "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu",
+          "source": "Al Jazeera"
         },
         {
-          "title": "Amran Tegaskan Tak Pakai APBN saat Tugas Naik Helikopter - Jet Pribadi",
-          "url": "https://www.cnnindonesia.com/ekonomi/20261129133334-92-1432899/amran-tegaskan-tak-pakai-apbn-saat-tugas-naik-helikopter-jet-pribadi",
-          "source": "CNN Indonesia"
+          "title": "World in Brief: Netanyahu’s proposal to Eisenkot; Pakistan sends troops to Saudi Arabia",
+          "url": "https://www.economist.com/the-world-in-brief/2026/11/29/8d7d9a76-0584-42ac-a7c3-dc10d5a3ffa3",
+          "source": "The Economist"
         }
       ]
     },
     {
-      "title": "salah",
-      "published": "Sun, 29 Nov 2026 17:30:00 -0800",
-      "traffic": "100+",
+      "title": "peristiwa",
+      "published": "Mon, 30 Nov 2026 03:30:00 -0800",
+      "traffic": "200+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Satresnarkoba Polrestabes Medan Ringkus 3 Pengedar 20 Kg Ganja, Salah Satunya Mahasiswa Farmasi",
-          "url": "https://www.waspada.id/berita/satresnarkoba-polrestabes-medan-ringkus-3-pengedar-20-kg-ganja-salah-satunya-mahasiswa-farmasi",
-          "source": "Waspada.id"
+          "title": "Seorang Perempuan Diduga Jadi Korban Ekshibisionisme",
+          "url": "https://tv.sinpo.id/detail/seorang-perempuan-diduga-menadi-korban-ekshibisionisme-di-bkt",
+          "source": "SinPo.id"
         },
         {
-          "title": "Polrestabes Medan Bongkar Jaringan Ganja 20 Kg, Pemasok Diburu hingga Gayo Lues",
-          "url": "https://newscorner.id/polrestabes-medan-bongkar-jaringan-ganja-20-kg-pemasok-diburu-hingga-gayo-lues/",
-          "source": "News Corner ID"
+          "title": "Viral Wisatawan Diusir di Pantai Sundak, Ini Penjelasan Pemkab Gunungkidul",
+          "url": "https://travel.kompas.com/read/2026/11/30/175100227/viral-wisatawan-diusir-di-pantai-sundak-ini-penjelasan-pemkab-gunungkidul",
+          "source": "Kompas.com"
         },
         {
-          "title": "Polisi Sergap Tiga Pengedar Ganja di Helvetia, 20 Kg Barang Bukti Disita, Satu Pelaku Mahasiswa Farmasi",
-          "url": "https://opungnews.com/polisi-sergap-tiga-pengedar-ganja-di-helvetia-20-kg-barang-bukti-disita-satu-pelaku-mahasiswa-farmasi/",
-          "source": "Opung News"
+          "title": "Dalih Emak-emak Pedagang Usir Wisatawan Outbond di Pantai Sundak",
+          "url": "https://www.detik.com/jogja/berita/d-8776734/dalih-emak-emak-pedagang-usir-wisatawan-outbond-di-pantai-sundak",
+          "source": "detikcom"
         }
       ]
     },
     {
-      "title": "warriors vs clippers",
-      "published": "Sun, 29 Nov 2026 17:10:00 -0800",
+      "title": "bmkg",
+      "published": "Mon, 30 Nov 2026 02:50:00 -0800",
       "traffic": "1000+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Warriors Host Slumping Clippers at Chase Center",
-          "url": "https://demokratis.co.id/en/warriors-host-clippers-chase-center",
-          "source": "Demokratis.co.id"
+          "title": "Memasuki Puncak Musim Hujan, BNPB Siapkan Langkah Antisipasi",
+          "url": "https://bnpb.go.id/berita/memasuki-puncak-musim-hujan-bnpb-siapkan-langkah-antisipasi",
+          "source": "BNPB"
         },
         {
-          "title": "Los Angeles Clippers at Golden State Warriors - NBA Game Summary - Nov 29, 2026",
-          "url": "https://www.usatoday.com/sports/nba/event/2026/3018484/summary/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=9",
-          "source": "USA Today"
+          "title": "Pemerintah Antisipasi dan Siagakan Penanganan Bencana Hidrometeorologi",
+          "url": "https://news.detik.com/berita/d-8777086/pemerintah-antisipasi-dan-siagakan-penanganan-bencana-hidrometeorologi",
+          "source": "detikNews"
         },
         {
-          "title": "How to watch Warriors vs. Clippers",
-          "url": "https://sports.yahoo.com/nba/articles/watch-warriors-vs-clippers-213504669.html",
-          "source": "Yahoo Sports"
+          "title": "BMKG Prediksi Hujan Ekstrem Bakal Sering Terjadi hingga Awal 2027 - kumparan.com",
+          "url": "https://kumparan.com/kumparannews/bmkg-prediksi-hujan-ekstrem-bakal-sering-terjadi-hingga-awal-2027-28fsG5Vb9lR",
+          "source": "kumparan"
         }
       ]
     },
     {
-      "title": "guadalajara vs pachuca",
-      "published": "Sun, 29 Nov 2026 17:10:00 -0800",
-      "traffic": "200+",
+      "title": "juara race motogp valencia",
+      "published": "Mon, 30 Nov 2026 02:50:00 -0800",
+      "traffic": "500+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "¡Chivas te necesita desde temprano! Sigue estas recomendaciones para asistir al Estadio AKRON",
-          "url": "https://onefootball.com/es/noticias/chivas-te-necesita-desde-temprano-sigue-estas-recomendaciones-para-asistir-al-estadio-akron-43866315",
-          "source": "OneFootball"
+          "title": "Kecelakaan di Mandalika Marc Marquez Jadi Salah Satu Alasan Pensiun di MotoGP",
+          "url": "https://tribratanews.polri.go.id/article/kecelakaan-di-mandalika-marc-marquez-jadi-salah-satu-alasan-pensiun-di-motogp",
+          "source": "Tribratanews"
         },
         {
-          "title": "Gabriel Milito quiere revertir récord negativo en liguillas",
-          "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17572253/chivas-gabriel-milito-revertir-marca-negativa-liguilla",
-          "source": "ESPN Deportes"
+          "title": "Video Aksi Pemungkas Marc Marquez Tutup Karier di MotoGP!",
+          "url": "https://20.detik.com/detikupdate/20261130-261130046/video-aksi-pemungkas-marc-marquez-tutup-karier-di-motogp",
+          "source": "20detik"
         },
         {
-          "title": "⚽ ¡No va gratis! Checa a qué HORA y CÓMO VER el Chivas vs Pachuca de los Cuartos de Final de Vuelta 🐐🆚🦫",
-          "url": "https://www.facebook.com/MilenioDiario/posts/-no-va-gratischeca-a-qu%C3%A9-hora-y-c%C3%B3mo-ver-el-chivas-vs-pachuca-de-los-cuartos-de-/1700488388775292/",
-          "source": "Facebook"
+          "title": "Marc Marquez Kerahkan Segalanya untuk Kemenangan di Balapan Terakhirnya",
+          "url": "https://www.crash.net/id/motogp/news/1111433/1/marc-marquez-kerahkan-segalanya-untuk-kemenangan-di-balapan-terakhirnya",
+          "source": "Crash.net"
         }
       ]
     },
     {
-      "title": "kementan",
-      "published": "Sun, 29 Nov 2026 17:10:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Amran: Penanaman Padi pada Musim Hujan Melonjak hingga 7 Kali Lipat",
-          "url": "https://money.kompas.com/read/2026/11/30/084553126/amran-penanaman-padi-pada-musim-hujan-melonjak-hingga-7-kali-lipat",
-          "source": "Kompas.com"
-        },
-        {
-          "title": "Mentan Biasakan Kerja Sejak Subuh, Tak Kenal Tanggal Merah",
-          "url": "https://www.cnnindonesia.com/ekonomi/20261127164347-97-1432451/mentan-biasakan-kerja-sejak-subuh-tak-kenal-tanggal-merah",
-          "source": "CNN Indonesia"
-        },
-        {
-          "title": "Tak Kenal Libur, Amran Biasa Kerja Sejak Subuh: Rapat Pukul 05.30",
-          "url": "https://www.cnbcindonesia.com/news/20261127164627-4-789145/tak-kenal-libur-amran-biasa-kerja-sejak-subuh-rapat-pukul-0530",
-          "source": "CNBC Indonesia"
-        }
-      ]
-    },
-    {
-      "title": "adalah",
-      "published": "Sun, 29 Nov 2026 16:50:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": []
-    },
-    {
-      "title": "sinetron terikat janji",
-      "published": "Sun, 29 Nov 2026 16:50:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Sinopsis Sinetron 'Terikat Janji' Eps 230: Sena Bersama Polisi Setempat Selidiki Kematian Pak Bimo",
-          "url": "https://lifestyle.sindonews.com/read/1777543/158/sinopsis-sinetron-terikat-janji-eps-230-sena-bersama-polisi-setempat-selidiki-kematian-pak-bimo-1795929077",
-          "source": "SINDOnews Lifestyle"
-        },
-        {
-          "title": "Terikat Janji Episode 225, Jihan Jatuh di Tangga",
-          "url": "https://journalarta.com/news/2026/11/23/terikat-janji-episode-225-jihan-jatuh/",
-          "source": "JournalArta"
-        },
-        {
-          "title": "Terikat Janji Episode 230: Penyergapan Bisnis Gelap Arman Andika Bocor, Apakah Sena Ikut Turun Tangan?",
-          "url": "https://www.satumedia.id/hiburan/36341/terikat-janji-episode-230-penyergapan-bisnis-gelap-arman-andika-bocor-apakah-sena-ikut-turun-tangan/",
-          "source": "Satumedia.id"
-        }
-      ]
-    },
-    {
-      "title": "30 november",
-      "published": "Sun, 29 Nov 2026 16:50:00 -0800",
+      "title": "rcd espanyol",
+      "published": "Mon, 30 Nov 2026 02:50:00 -0800",
       "traffic": "100+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "28 Akses Gerbang Tol yang Kena Ganjil Genap Jakarta Pekan Ini",
-          "url": "https://otomotif.kompas.com/read/2026/11/30/071200415/28-akses-gerbang-tol-yang-kena-ganjil-genap-jakarta-pekan-ini",
-          "source": "Kompas.com"
+          "title": "Las Máquinas de donaciones de Barcelona regresan en su segunda campaña navideña",
+          "url": "https://noticias.laiglesiadejesucristo.org/articulo/las-maquinas-de-donaciones-de-barcelona-regresan-en-su-segunda-campana-navidena",
+          "source": "noticias.laiglesiadejesucristo.org"
         },
         {
-          "title": "25 Ruas Jalan ini Kena Aturan Ganjil Genap Jakarta, 30 November 2026",
-          "url": "https://wartakota.tribunnews.com/news/908789/25-ruas-jalan-ini-kena-aturan-ganjil-genap-jakarta-30-november-2026",
-          "source": "Wartakotalive.com"
+          "title": "El RCD Espanyol se suma a las Máquinas Solidarias esta Navidad",
+          "url": "https://www.rcdespanyol.com/es/noticia/el-rcd-espanyol-se-suma-a-les-maquines-solidaries-aquest-nadal/21102",
+          "source": "RCD Espanyol"
         },
         {
-          "title": "Jakarta Berlakukan Ganjil Genap di 25 Ruas Jalan",
-          "url": "https://cwibc.co.id/jakarta-berlakukan-ganjil-genap-di-25-ruas-jalan",
-          "source": "cwibc.co.id"
+          "title": "Este Black Friday, una mesa para todos",
+          "url": "https://www.religiondigital.org/sintonia_cordial/black-friday-mesa-todos-lucia-caram-giving-machines_132_1474556.html",
+          "source": "Religión Digital"
         }
       ]
     },
     {
-      "title": "raptors vs nuggets",
-      "published": "Sun, 29 Nov 2026 16:30:00 -0800",
+      "title": "norse atlantic airways",
+      "published": "Mon, 30 Nov 2026 02:50:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "TAT seeks replacement flights as Norse collapse hits 159,536 seats to Thailand",
+          "url": "https://www.nationthailand.com/news/tourism/40074084",
+          "source": "Nation Thailand"
+        },
+        {
+          "title": "Airline cancels all Manchester Airport flights after filing for bankruptcy",
+          "url": "https://uk.news.yahoo.com/airline-cancels-manchester-airport-flights-082340954.html",
+          "source": "Yahoo News UK"
+        },
+        {
+          "title": "Virgin Atlantic offers discounted fares on trio of grounded Norse Atlantic routes",
+          "url": "https://travelweekly.co.uk/news/virgin-atlantic-offers-discounted-fares-on-trio-of-grounded-norse-atlantic-routes",
+          "source": "Travel Weekly - Home"
+        }
+      ]
+    },
+    {
+      "title": "ajudan",
+      "published": "Mon, 30 Nov 2026 02:40:00 -0800",
       "traffic": "200+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Barnes scores 41 as Raptors beat Nuggets 118-105",
-          "url": "https://www.sofascore.com/news/scottie-barnes-scores-41-as-raptors-pull-away-from-nuggets",
-          "source": "Sofascore"
+          "title": "Eks Aspri Jokowi Diperiksa Bareskrim Terkait Kasus Makar",
+          "url": "https://news.detik.com/berita/d-8776257/eks-aspri-jokowi-diperiksa-bareskrim-terkait-kasus-makar",
+          "source": "detikNews"
         },
         {
-          "title": "Scottie Barnes' career night powers Raptors past Denver",
-          "url": "https://uk.sports.yahoo.com/news/scottie-barnes-career-night-powers-013758408.html",
-          "source": "Yahoo"
+          "title": "Polri periksa eks ajudan Jokowi jadi saksi terkait kasus makar",
+          "url": "https://kaltara.antaranews.com/berita/526087/polri-periksa-eks-ajudan-jokowi-jadi-saksi-terkait-kasus-makar",
+          "source": "ANTARA News Kaltara"
         },
         {
-          "title": "Two Takeaways From Raptors' Big Win vs. Nikola Jokic, Nuggets",
-          "url": "https://www.si.com/nba/raptors/onsi/two-takeaways-from-raptors-big-win-vs-nikola-jokic-nuggets",
-          "source": "Sports Illustrated"
+          "title": "Komjen Marthinus Hukom: Listyo Sigit Pakai Anak Buah Saya di Densus 88 untuk Operasi Politik",
+          "url": "https://nasional.kompas.com/read/2026/11/27/16415711/komjen-marthinus-hukom-listyo-sigit-pakai-anak-buah-saya-di-densus-88-untuk",
+          "source": "Kompas.com"
+        }
+      ]
+    },
+    {
+      "title": "yaqut cholil qoumas",
+      "published": "Mon, 30 Nov 2026 02:10:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Sidang Yaqut, JPU Sebut Kuota Haji Jadi Arena Transaksional, Antrean 41 Tahun Terabaikan",
+          "url": "https://nasional.kompas.com/read/2026/11/30/13225691/sidang-yaqut-jpu-sebut-kuota-haji-jadi-arena-transaksional-antrean-41-tahun",
+          "source": "Kompas.com"
+        },
+        {
+          "title": "Eks Menag Yaqut Sakit Tifus, Penahanan Sempat Dibantarkan Sejak 23 November",
+          "url": "https://news.detik.com/berita/d-8776221/eks-menag-yaqut-sakit-tifus-penahanan-sempat-dibantarkan-sejak-23-november",
+          "source": "detikNews"
+        },
+        {
+          "title": "Gus Yaqut Jalani Sidang Tuntutan, Sang Kakak Gus Yahya Turut Hadir di Ruang Sidang - kumparan.com",
+          "url": "https://kumparan.com/kumparannews/gus-yaqut-jalani-sidang-tuntutan-sang-kakak-gus-yahya-turut-hadir-di-ruang-sidang-28fSRxxLf8D",
+          "source": "kumparan"
         }
       ]
     }
