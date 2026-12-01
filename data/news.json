@@ -1,57 +1,190 @@
 {
-  "updated_at": "2026-11-30T12:09:46.104445+00:00",
-  "fetched_at": "2026-11-30T12:09:46.104445+00:00",
-  "latest_seen_at": "2026-11-30T11:30:00+00:00",
+  "updated_at": "2026-12-01T02:59:35.914771+00:00",
+  "fetched_at": "2026-12-01T02:59:35.914771+00:00",
+  "latest_seen_at": "2026-12-01T02:30:00+00:00",
   "search_window_hours": 3,
-  "total_news": 7,
+  "total_news": 26,
   "articles": [
     {
-      "title": "Skor Bahasa Inggris Indonesia Tertinggal , AI Jadi Senjata Baru Perusahaan Latih SDM",
-      "url": "https://www.liputan6.com/tekno/read/8345045/skor-bahasa-inggris-indonesia-tertinggal-ai-jadi-senjata-baru-perusahaan-latih-sdm",
+      "title": "7 Film Populer Tentang Pembunuh Bayaran Penuh Aksi dan Ketegangan Tinggi",
+      "url": "https://momsmoney.kontan.co.id/news/7-film-populer-tentang-pembunuh-bayaran-penuh-aksi-dan-ketegangan-tinggi",
+      "source": "momsmoney.kontan.co.id",
+      "published": "20261201T023000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Di Balik Harga Murah , Ada Bisnis Besar yang Diburu",
+      "url": "https://www.liputan6.com/bisnis/read/8345742/di-balik-harga-murah-ada-bisnis-besar-yang-diburu",
       "source": "liputan6.com",
-      "published": "20261130T113000Z",
+      "published": "20261201T023000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Dubes : Film RI di festival UNESCO media penguatan diplomasi kebudayaan",
-      "url": "https://www.antaranews.com/berita/5888727/dubes-film-ri-di-festival-unesco-media-penguatan-diplomasi-kebudayaan",
-      "source": "antaranews.com",
-      "published": "20261130T113000Z",
+      "title": "Obesitas pada Pekerja Berisiko Turunkan Kualitas Hidup dan Picu Penyakit Kronis",
+      "url": "https://ameera.republika.co.id/berita/tpcgg3425/obesitas-pada-pekerja-berisiko-turunkan-kualitas-hidup-dan-picu-penyakit-kronis",
+      "source": "ameera.republika.co.id",
+      "published": "20261201T023000Z",
       "language": "Indonesian"
     },
     {
-      "title": "BNPB : Dua korban diduga masih tertimbun tanah longsor di Banjarnegara",
-      "url": "https://www.antaranews.com/berita/5888707/bnpb-dua-korban-diduga-masih-tertimbun-tanah-longsor-di-banjarnegara",
-      "source": "antaranews.com",
-      "published": "20261130T113000Z",
+      "title": "Bursa Saham Asia Hari Ini Melesat Ikuti Wall Street",
+      "url": "https://www.liputan6.com/bisnis/read/8345740/bursa-saham-asia-hari-ini-melesat-ikuti-wall-street",
+      "source": "liputan6.com",
+      "published": "20261201T023000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Potret Bunga Citra Lestari Ikut Lomba Cheerleader , Bawa Pulang Trofi Best Cheer",
-      "url": "https://www.kapanlagi.com/foto/berita-foto/indonesia/potret-bunga-citra-lestari-ikut-lomba-cheerleader-bawa-pulang-trofi-best-cheer.html",
-      "source": "kapanlagi.com",
-      "published": "20261130T113000Z",
+      "title": "5 Film Tentang HIV / AIDS dari Berbagai Penjuru Dunia , Pahami Bahayanya di Sini",
+      "url": "https://momsmoney.kontan.co.id/news/5-film-tentang-hivaids-dari-berbagai-penjuru-dunia-pahami-bahayanya-di-sini",
+      "source": "momsmoney.kontan.co.id",
+      "published": "20261201T023000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Polri pecat Jenderal LSP diduga perintahkan penyadapan",
-      "url": "https://www.antaranews.com/berita/5888687/polri-pecat-jenderal-lsp-diduga-perintahkan-penyadapan",
-      "source": "antaranews.com",
-      "published": "20261130T113000Z",
+      "title": "Pasar Saham Dibayangi Efek Rebalancing Indeks MSCI",
+      "url": "https://insight.kontan.co.id/news/pasar-saham-dibayangi-efek-rebalancing-indeks-msci",
+      "source": "insight.kontan.co.id",
+      "published": "20261201T023000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Honda Gold Wing dapat warna baru , harga capai Rp1 , 5 miliar",
-      "url": "https://otomotif.antaranews.com/berita/5888711/honda-gold-wing-dapat-warna-baru-harga-capai-rp15-miliar",
-      "source": "otomotif.antaranews.com",
-      "published": "20261130T113000Z",
+      "title": "Daftar Pelatih Lokal yang Berpotensi Gantikan John Herdman di Timnas Indonesia U - 23",
+      "url": "https://www.viva.co.id/bola/1947605-daftar-pelatih-lokal-yang-berpotensi-gantikan-john-herdman-di-timnas-indonesia-u-23",
+      "source": "viva.co.id",
+      "published": "20261201T023000Z",
       "language": "Indonesian"
     },
     {
-      "title": "BNPB : Waspada 2 bibit siklon tropis picu hujan lebat - gelombang tinggi",
-      "url": "https://www.antaranews.com/berita/5888731/bnpb-waspada-2-bibit-siklon-tropis-picu-hujan-lebat-gelombang-tinggi",
-      "source": "antaranews.com",
-      "published": "20261130T113000Z",
+      "title": "Harga Emas Antam 1 Desember 2026 Anjlok Rp 22 Ribu , Cek Rincian di Sini",
+      "url": "https://www.liputan6.com/bisnis/read/8345749/harga-emas-antam-1-desember-2026-anjlok-rp-22-ribu-cek-rincian-di-sini",
+      "source": "liputan6.com",
+      "published": "20261201T023000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Diburu Investor Asing Jelang Rights Issue , Begini Proyeksi Saham Bank BSI ( BRIS )",
+      "url": "https://insight.kontan.co.id/news/diburu-investor-asing-jelang-rights-issue-begini-proyeksi-saham-bank-bsi-bris",
+      "source": "insight.kontan.co.id",
+      "published": "20261201T023000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Polri Buka 750 Formasi CPNS 2026 , Ada Tenaga Kesehatan hingga Pendidik",
+      "url": "https://www.liputan6.com/bisnis/read/8345424/polri-buka-750-formasi-cpns-2026-ada-tenaga-kesehatan-hingga-pendidik",
+      "source": "liputan6.com",
+      "published": "20261201T023000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Harga Minyak AS Alami Koresi Bulanan Terbesar Sejak Maret 2020",
+      "url": "https://www.liputan6.com/bisnis/read/8345731/harga-minyak-as-alami-koresi-bulanan-terbesar-sejak-maret-2020",
+      "source": "liputan6.com",
+      "published": "20261201T023000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Tak Cuma Prediksi , Mengapa Israel Justru Buka Tabir Kehancurannya Sendiri Pelan Tapi Pasti ?",
+      "url": "https://news.republika.co.id/berita/tpcgn5320/tak-cuma-prediksi-mengapa-israel-justru-buka-tabir-kehancurannya-sendiri-pelan-tapi-pasti",
+      "source": "news.republika.co.id",
+      "published": "20261201T023000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Mahalnya Logistik Gerus Daya Saing",
+      "url": "https://insight.kontan.co.id/news/mahalnya-logistik-gerus-daya-saing",
+      "source": "insight.kontan.co.id",
+      "published": "20261201T023000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Cristiano Ronaldo Jr Naik ke Tim Utama Al Nassr , Peluang Duet Ayah dan Anak Terbuka",
+      "url": "https://www.viva.co.id/bola/1947594-cristiano-ronaldo-jr-naik-ke-tim-utama-al-nassr-peluang-duet-ayah-dan-anak-terbuka",
+      "source": "viva.co.id",
+      "published": "20261201T023000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Latihan Fisik Jadi Kegiatan Wajib , Peserta Diklat Petugas Haji Bisa Jalan 200 Km Selama Pelatihan",
+      "url": "https://khazanah.republika.co.id/berita/tpca94502/latihan-fisik-jadi-kegiatan-wajib-peserta-diklat-petugas-haji-bisa-jalan-200-km-selama-pelatihan",
+      "source": "khazanah.republika.co.id",
+      "published": "20261201T023000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Satu Dekade PISEW : Rp 5 , 24 Triliun Mengalir , 245 Ribu Tenaga Kerja Terserap",
+      "url": "https://www.liputan6.com/bisnis/read/8345730/satu-dekade-pisew-rp-524-triliun-mengalir-245-ribu-tenaga-kerja-terserap",
+      "source": "liputan6.com",
+      "published": "20261201T023000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Gapeka 2026 : KRL Terakhir Nambo Berangkat Jam 21 . 15 WIB Mulai 1 Desember",
+      "url": "https://www.liputan6.com/bisnis/read/8345709/gapeka-2026-krl-terakhir-nambo-berangkat-jam-2115-wib-mulai-1-desember",
+      "source": "liputan6.com",
+      "published": "20261201T023000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Pendampingan Transmigrasi di Sorong Tingkatkan Produksi Sagu dan Keripik Pisang",
+      "url": "https://ekonomi.republika.co.id/berita/tpcflb416/pendampingan-transmigrasi-di-sorong-tingkatkan-produksi-sagu-dan-keripik-pisang",
+      "source": "ekonomi.republika.co.id",
+      "published": "20261201T023000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Surplus Neraca Dagang Diramal Makin Menyusut",
+      "url": "https://insight.kontan.co.id/news/surplus-neraca-dagang-diramal-makin-menyusut",
+      "source": "insight.kontan.co.id",
+      "published": "20261201T013000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Menanti Data Ekonomi Domestik",
+      "url": "https://insight.kontan.co.id/news/menanti-data-ekonomi-domestik",
+      "source": "insight.kontan.co.id",
+      "published": "20261201T013000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Penilaian Kapten Persib soal 6 Besar Klasemen Super League",
+      "url": "https://www.jpnn.com/news/penilaian-kapten-persib-soal-6-besar-klasemen-super-league",
+      "source": "jpnn.com",
+      "published": "20261201T003000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Layanan SIM Keliling Jakarta Beroperasi di 5 Titik , Ini Lokasi dan Jadwalnya",
+      "url": "https://koran-jakarta.com/2026-12-01/layanan-sim-keliling-jakarta-beroperasi-di-5-titik-ini-lokasi-dan-jadwalnya",
+      "source": "koran-jakarta.com",
+      "published": "20261201T003000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Stop The Wedding : Jangan Sampai Bohong Harga Velg Merusak Pernikahan",
+      "url": "https://www.liputan6.com/otomotif/read/8345231/stop-the-wedding-jangan-sampai-bohong-harga-velg-merusak-pernikahan",
+      "source": "liputan6.com",
+      "published": "20261201T003000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Yusril Imbau Pihak yang Tahu Dugaan Makar Presiden Bersaksi Sukarela",
+      "url": "https://news.harianjogja.com/r-1280937/yusril-imbau-pihak-yang-tahu-dugaan-makar-presiden-bersaksi-sukarela",
+      "source": "news.harianjogja.com",
+      "published": "20261201T003000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Formasi CPNS 2026 Kemenag , Kesempatan Emas bagi yang Pengin jadi Dosen",
+      "url": "https://www.jpnn.com/news/formasi-cpns-2026-kemenag-kesempatan-emas-bagi-yang-pengin-jadi-dosen",
+      "source": "jpnn.com",
+      "published": "20261201T003000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Eks Stafsus Yaqut , Gus Alex Dituntut 7 , 5 Tahun Penjara dalam Kasus Korupsi Haji",
+      "url": "https://news.harianjogja.com/r-1280936/eks-stafsus-yaqut-gus-alex-dituntut-75-tahun-penjara-dalam-kasus-korupsi-haji",
+      "source": "news.harianjogja.com",
+      "published": "20261201T003000Z",
       "language": "Indonesian"
     }
   ]
