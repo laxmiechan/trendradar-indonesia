@@ -1,169 +1,48 @@
 {
-  "updated_at": "2026-12-02T16:42:21.602946+00:00",
+  "updated_at": "2026-12-03T06:02:45.142466+00:00",
   "total_trends": 10,
   "trends": [
     {
-      "title": "kaiserslautern vs freiburg",
-      "published": "Wed, 2 Dec 2026 08:20:00 -0800",
+      "title": "banjir di provinsi riau bagian tengah",
+      "published": "Wed, 2 Dec 2026 21:50:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": []
+    },
+    {
+      "title": "tentara nasional indonesia angkatan laut",
+      "published": "Wed, 2 Dec 2026 21:50:00 -0800",
       "traffic": "200+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "1. FC Kaiserslautern vs. SC Freiburg: Die offiziellen Aufstellungen sind da!",
-          "url": "https://www.tipico.de/wett-tipps/sportwetten-news/1-fc-kaiserslautern-vs-sc-freiburg-die-offiziellen-aufstellungen-sind-da",
-          "source": "Tipico"
+          "title": "Kodaeral IX ajak prajurit teladani semangat juang pahlawan",
+          "url": "https://ambon.antaranews.com/berita/356583/kodaeral-ix-ajak-prajurit-teladani-semangat-juang-pahlawan",
+          "source": "ANTARA News"
         },
         {
-          "title": "Kategorie: Bonusspiel",
-          "url": "https://www.der-betze-brennt.de/artikel/4038-vorbericht-kategorie-bonusspiel.php",
-          "source": "Der Betze brennt"
+          "title": "Upacara tabur bunga memperingati Hari Armada RI",
+          "url": "https://www.antarafoto.com/id/view/2918603/upacara-tabur-bunga-memperingati-hari-armada-ri",
+          "source": "ANTARA Foto"
         },
         {
-          "title": "SC Freiburg unter Flutlicht auf dem Betzenberg: \"Absolutes Highlight-Spiel\"",
-          "url": "https://www.badische-zeitung.de/sc-freiburg-unter-flutlicht-auf-dem-betzenberg-absolutes-highlight-spiel",
-          "source": "Badische Zeitung"
-        }
-      ]
-    },
-    {
-      "title": "leverkusen vs leipzig",
-      "published": "Wed, 2 Dec 2026 08:10:00 -0800",
-      "traffic": "2000+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Martinez welcomes competition for minutes at Leverkusen",
-          "url": "https://www.beinsports.com/en-us/soccer/dfb-pokal/articles/martinez-welcomes-competition-for-minutes-at-leverkusen-2026-12-01",
-          "source": "beIN SPORTS"
-        },
-        {
-          "title": "Bayer 04 Leverkusen vs RB Leipzig: German DFB Pokal stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cr20v37dpj08t",
-          "source": "BBC"
-        },
-        {
-          "title": "Leverkusen-Leipzig: Leverkusen has won three of five meetings",
-          "url": "https://www.tufutbolero.com/en/news/leverkusen-leipzig-leverkusen-has-won-three-of-five-meetings-e40dbd",
-          "source": "Tu Futbolero"
-        }
-      ]
-    },
-    {
-      "title": "aftermath",
-      "published": "Wed, 2 Dec 2026 08:10:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Sinopsis Film Aftermath, Kecelakaan Pesawat Mengubah Hidup Dua Pria",
-          "url": "https://www.detik.com/jabar/jabar-gaskeun/d-8779675/sinopsis-film-aftermath-kecelakaan-pesawat-mengubah-hidup-dua-pria",
-          "source": "detikcom"
-        },
-        {
-          "title": "Sinopsis Aftermath di Bioskop Trans TV Hari Ini",
-          "url": "https://wolipop.detik.com/entertainment-news/d-8780036/sinopsis-aftermath-di-bioskop-trans-tv-hari-ini",
-          "source": "Wolipop"
-        }
-      ]
-    },
-    {
-      "title": "barcelona vs atm",
-      "published": "Wed, 2 Dec 2026 08:00:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Tempat Nonton Barcelona vs Atlético Madrid – La Liga 2026/27: Ujian Catatan 14 Laga Hansi Flick",
-          "url": "https://www.vidio.com/blog/barcelona-vs-atletico-madrid-la-liga-2026-27/",
-          "source": "Vidio"
-        },
-        {
-          "title": "Tombak Tajam Barcelona Diuji Tembok Kokoh Atletico",
-          "url": "https://www.kompas.id/artikel/produktivitas-barcelona-diuji-tembok-kokoh-atletico",
-          "source": "Kompas.id"
-        },
-        {
-          "title": "Diego Simeone ingatkan Atletico Madrid harus efektif untuk hentikan Barcelona yang produktif mencetak gol",
-          "url": "https://www.goal.com/id/berita/diego-simeone-ingatkan-atletico-madrid-harus-efektif-untuk-hentikan-barcelona-yang-produktif-mencetak-gol/blt0e5f4144a4738be5",
-          "source": "Goal.com"
-        }
-      ]
-    },
-    {
-      "title": "kartye",
-      "published": "Wed, 2 Dec 2026 08:00:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Tye Kartye praised for jumping to Rangers teammate’s aid in rare fight",
-          "url": "https://sports.yahoo.com/nhl/articles/tye-kartye-praised-jumping-rangers-053004169.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Rangers admirably answer the bell for Marcus Pettersson after Andrei Svechnikov's questionable hit",
-          "url": "https://bluelinestation.com/rangers-admirably-answer-the-bell-for-marcus-pettersson-after-andrei-svechnikov-s-questionable",
-          "source": "Blue Line Station"
-        },
-        {
-          "title": "Svechnikov Fights Kartye After Rangers Chase Him All Night",
-          "url": "https://www.ginohard.com/andrei-svechnikov-tye-kartye-fight-rangers-hurricanes/",
-          "source": "Gino Hard"
-        }
-      ]
-    },
-    {
-      "title": "city vs leeds",
-      "published": "Wed, 2 Dec 2026 07:50:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "City Terpuruk di Lima Laga, Leeds Datang dengan Tiga Kemenangan Beruntun",
-          "url": "https://www.kompas.id/artikel/city-terpuruk-di-lima-laga-leeds-datang-dengan-tiga-kemenangan-beruntun",
-          "source": "Kompas.id"
-        },
-        {
-          "title": "Daniel Farke ungkap rencana Leeds United redam Erling Haaland dan sambut sebutan 'sulit dihadapi' jelang lawan Man City",
-          "url": "https://www.goal.com/id/berita/daniel-farke-ungkap-rencana-leeds-united-redam-erling-haaland-dan-sambut-sebutan-sulit-dihadapi-jelang-lawan-man-city/blt4fa1270cac409d1c",
-          "source": "Goal.com"
-        },
-        {
-          "title": "Enzo Maresca: Liga Inggris Setiap Tahun Semakin Sulit!",
-          "url": "https://bola.kompas.com/read/2026/12/02/22391428/enzo-maresca-liga-inggris-setiap-tahun-semakin-sulit",
-          "source": "Kompas.com"
-        }
-      ]
-    },
-    {
-      "title": "persipura jayapura",
-      "published": "Wed, 2 Dec 2026 07:10:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Pertimbangan Keamanan, I.League Batalkan Laga Persipura Jayapura Kontra De Red FC",
-          "url": "https://ileague.id/press/detail/pertimbangan-keamanan-i-league-batalkan-laga-persipura-jayapura-kontra-de-red-fc",
-          "source": "ILeague"
-        },
-        {
-          "title": "Laga Persipura vs De Red FC Dibatalkan, Ini Penjelasan I.League",
-          "url": "https://tirto.id/kenapa-persipura-vs-de-red-fc-jayapura-hari-ini-dibatalkan-ieqJ",
-          "source": "Tirto.id"
-        },
-        {
-          "title": "Persipura Vs De Red FC Dibatalkan Imbas Kerusuhan di Jayapura",
-          "url": "https://www.detik.com/sulsel/sepakbola/d-8780543/persipura-vs-de-red-fc-dibatalkan-imbas-kerusuhan-di-jayapura",
-          "source": "detikcom"
+          "title": "ANGKATAN LAUT",
+          "url": "https://www.tnial.mil.id/berita/94936/JELANG-HARI-ARMADA-RL-KE-67,-KODAERAL-IX-GELAR-DOA-BERSAMA-DAN-ANJANGSANA-KEPADA-PURNAWIRAWAN-DAN-WARAKAWURI/",
+          "source": "TNI ANGKATAN LAUT"
         }
       ]
     },
     {
       "title": "hermanto tanoko",
-      "published": "Wed, 2 Dec 2026 07:10:00 -0800",
-      "traffic": "100+",
+      "published": "Wed, 2 Dec 2026 21:50:00 -0800",
+      "traffic": "200+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
+        {
+          "title": "PT SPS catat kenaikan penjualan 31 persen hingga kuartal III 2026",
+          "url": "https://jatim.antaranews.com/berita/1126407/pt-sps-catat-kenaikan-penjualan-31-persen-hingga-kuartal-iii-2026",
+          "source": "Antara News jatim"
+        },
         {
           "title": "Bisnis Bata Ringan Makin Moncer, Pabrik Blesscon Lamongan Ikut Perkuat Produksi",
           "url": "https://www.detik.com/jatim/berita/d-8779953/bisnis-bata-ringan-makin-moncer-pabrik-blesscon-lamongan-ikut-perkuat-produksi",
@@ -173,57 +52,167 @@
           "title": "Superior Prima Sukses (BLES) Tebar Dividen Interim Rp 89,8 Miliar",
           "url": "https://investasi.kontan.co.id/news/superior-prima-sukses-bles-tebar-dividen-interim-rp-898-miliar",
           "source": "kontan.co.id"
-        },
-        {
-          "title": "Ditopang Pabrik Lamongan, Laba Bersih PT Superior Prima Sukses Tembus Rp284 Miliar di Kuartal III 2026",
-          "url": "https://afederasi.com/ditopang-pabrik-lamongan-laba-bersih-pt-superior-prima-sukses-tembus-rp284-miliar-di-kuartal-iii-2026",
-          "source": "Afederasi"
         }
       ]
     },
     {
-      "title": "youtube music recap",
-      "published": "Wed, 2 Dec 2026 06:40:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "YouTube Recap 2026 Hadir di Indonesia, Kilas Balik Video dan Musik Favorit Setahun",
-          "url": "https://tekno.kompas.com/read/2026/12/01/19200707/youtube-recap-2026-hadir-di-indonesia-kilas-balik-video-dan-musik-favorit?page=all",
-          "source": "Kompas.com"
-        },
-        {
-          "title": "YouTube Recap 2026 Rilis! Begini Cara Lihat Histori Tontonan Setahun",
-          "url": "https://www.detik.com/jatim/berita/d-8779576/youtube-recap-2026-rilis-begini-cara-lihat-histori-tontonan-setahun",
-          "source": "detikcom"
-        },
-        {
-          "title": "YouTube Music Luncurkan Rekap Aktivitas Musik 2026",
-          "url": "https://peradaban.id/youtube-music-rekap-aktivitas-musik",
-          "source": "Peradaban.id"
-        }
-      ]
-    },
-    {
-      "title": "chef juna",
-      "published": "Wed, 2 Dec 2026 06:30:00 -0800",
+      "title": "pt sha solo",
+      "published": "Wed, 2 Dec 2026 21:40:00 -0800",
       "traffic": "100+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Intip Momen Kuliner Chef Juna, dari Fine Dining hingga Jajan Kaki Lima",
-          "url": "https://food.detik.com/foto-kuliner/d-8780132/intip-momen-kuliner-chef-juna-dari-fine-dining-hingga-jajan-kaki-lima",
-          "source": "detikFood"
+          "title": "Polisi Geledah Pool Agen BBM Industri PT SHA di Kartasura",
+          "url": "https://www.detik.com/jateng/berita/d-8781124/polisi-geledah-pool-agen-bbm-industri-pt-sha-di-kartasura",
+          "source": "detikcom"
         },
         {
-          "title": "Awal Mula Rumor Kedekatan Chef Juna dan Sara Wijayanto",
-          "url": "https://www.kompas.com/hype/read/2026/12/01/144936566/awal-mula-rumor-kedekatan-chef-juna-dan-sara-wijayanto",
+          "title": "Diduga Terkait Pengumpulan Solar Subsidi, 12 Armada Diamankan di PT SHA Solo, Polda Jateng Masih Telusuri Informasi",
+          "url": "https://www.matalensanews.com/2026/12/diduga-terkait-pengumpulan-solar.html",
+          "source": "MATA LENSA NEWS"
+        },
+        {
+          "title": "Polda Jawa Tengah Menindak Garasi BBM Bersubsidi, 12 Truk Tangki Diamankan",
+          "url": "https://jateng.jpnn.com/kriminal/21827/polda-jawa-tengah-menindak-garasi-bbm-bersubsidi-12-truk-tangki-diamankan",
+          "source": "JPNN.com"
+        }
+      ]
+    },
+    {
+      "title": "musim hujan",
+      "published": "Wed, 2 Dec 2026 21:30:00 -0800",
+      "traffic": "5000+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "BMKG Ungkap Prediksi Puncak Musim Hujan",
+          "url": "https://health.detik.com/berita-detikhealth/d-8780947/bmkg-ungkap-prediksi-puncak-musim-hujan",
+          "source": "detikHealth"
+        },
+        {
+          "title": "Hujan Ekstrem di Puncak El Nino: Rekor Baru, Kerentanan Lama",
+          "url": "https://www.kompas.id/artikel/hujan-esktrem-di-puncak-el-nio-rekor-baru-kerentanan-lama",
+          "source": "Kompas.id"
+        },
+        {
+          "title": "BMKG prakirakan mayoritas daerah di Indonesia hujan ringan pada Kamis",
+          "url": "https://jambi.antaranews.com/berita/676611/bmkg-prakirakan-mayoritas-daerah-di-indonesia-hujan-ringan-pada-kamis",
+          "source": "ANTARA News Jambi"
+        }
+      ]
+    },
+    {
+      "title": "marco bezzecchi",
+      "published": "Wed, 2 Dec 2026 21:30:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Bagnaia Sampaikan Pesan Penuh Semangat untuk Aprilia",
+          "url": "https://www.crash.net/id/motogp/news/1111599/1/bagnaia-sampaikan-pesan-penuh-semangat-untuk-aprilia",
+          "source": "Crash.net"
+        },
+        {
+          "title": "Misteri Pesan Pecco Bagnaia Usai Tes MotoGP Valencia, Tinggalkan Ducati untuk Debut Bersama Aprilia",
+          "url": "https://pontianakpost.jawapos.com/otosport/2612030045/misteri-pesan-pecco-bagnaia-usai-tes-motogp-valencia-tinggalkan-ducati-untuk-debut-bersama-aprilia",
+          "source": "Pontianak Post"
+        },
+        {
+          "title": "MotoGP 2026 Valencia: Perpisahan Menyedihkan Francesco Bagnaia - Ducati, Tanpa Desmosedici di Akhir Kebersamaan",
+          "url": "https://www.mobilinanews.com/artikel/41275/MotoGP-2026-Valencia-Perpisahan-Menyedihkan-Francesco-Bagnaia---Ducati-Tanpa-Desmosedici-di-Akhir-Kebersamaan/",
+          "source": "Mobilinanews"
+        }
+      ]
+    },
+    {
+      "title": "rosan roeslani",
+      "published": "Wed, 2 Dec 2026 21:30:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Prabowo: Rakyat Indonesia Paling Bahagia di Dunia, Cuma Kalah dari Bhutan",
+          "url": "https://news.detik.com/berita/d-8781071/prabowo-rakyat-indonesia-paling-bahagia-di-dunia-cuma-kalah-dari-bhutan",
+          "source": "detikNews"
+        },
+        {
+          "title": "Pemimpin negara sahabat tiba di Bali hadiri New Asia Forum perdana",
+          "url": "https://jogja.antaranews.com/berita/873035/pemimpin-negara-sahabat-tiba-di-bali-hadiri-new-asia-forum-perdana",
+          "source": "ANTARA News Yogyakarta"
+        },
+        {
+          "title": "New Asia Forum 2026: Menkomdigi Dorong Indonesia Jadi Pusat Infrastruktur Digital Asia Pasifik - kumparan.com",
+          "url": "https://kumparan.com/kumparannews/new-asia-forum-2026-menkomdigi-dorong-indonesia-jadi-pusat-infrastruktur-digital-asia-pasifik-28guWuoAeVM",
+          "source": "kumparan"
+        }
+      ]
+    },
+    {
+      "title": "omar berrada",
+      "published": "Wed, 2 Dec 2026 21:30:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "MU berpisah dengan direktur sepak bola Jason Wilcox",
+          "url": "https://kupang.antaranews.com/berita/207907/mu-berpisah-dengan-direktur-sepak-bola-jason-wilcox",
+          "source": "ANTARA News"
+        },
+        {
+          "title": "Krisis MU Setelah Wilcox Pergi: Kalah Lagi, Nyaris Juru Kunci",
+          "url": "https://tirto.id/krisis-mu-setelah-wilcox-pergi-kalah-lagi-nyaris-juru-kunci-ier2",
+          "source": "Tirto.id"
+        },
+        {
+          "title": "MU Pecat Jason Wilcox, Michael Carrick Dibawa-bawa",
+          "url": "https://www.detik.com/jogja/sepakbola/d-8779716/mu-pecat-jason-wilcox-michael-carrick-dibawa-bawa",
+          "source": "detikcom"
+        }
+      ]
+    },
+    {
+      "title": "rumah",
+      "published": "Wed, 2 Dec 2026 21:20:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Masih Ingat Rumah Viral Terhimpit Hotel di Bekasi? Begini Kondisinya Sekarang",
+          "url": "https://www.detik.com/properti/berita/d-8780508/masih-ingat-rumah-viral-terhimpit-hotel-di-bekasi-begini-kondisinya-sekarang",
+          "source": "detikcom"
+        },
+        {
+          "title": "Ngadenin Jual Rumah Terhimpit Hotel Seharga Rp 10 Juta per Meter",
+          "url": "https://demokratis.co.id/ngadenin-jual-rumah-terhimpit-hotel",
+          "source": "Demokratis.co.id"
+        },
+        {
+          "title": "Ngadenin Jual Rumah Terhimpit Hotel di Bekasi Rp10 Juta per Meter",
+          "url": "https://twaslnews1.twaslnews.com/8730216/",
+          "source": "شبكة تواصل الإخبارية"
+        }
+      ]
+    },
+    {
+      "title": "film bioskop hari ini",
+      "published": "Wed, 2 Dec 2026 21:20:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "5 Film Indonesia Tayang Serentak Pekan Ini",
+          "url": "https://www.kompas.com/hype/read/2026/12/03/111336766/5-film-indonesia-tayang-serentak-pekan-ini",
           "source": "Kompas.com"
         },
         {
-          "title": "Sara Wijayanto Chef Juna Saling Sapa di IG, Rumor Kedekatan Muncul",
-          "url": "https://www.inforiau.co/sara-wijayanto-chef-juna-saling-sapa-di-ig-rumor-kedekatan-muncul-28451",
-          "source": "Inforiau"
+          "title": "20 Film Bioskop Desember 2026, Ada Avengers: Doomsday hingga 5cm: Revolusi Hati",
+          "url": "https://www.liputan6.com/showbiz/read/8346785/20-film-bioskop-desember-2026-ada-avengers-doomsday-hingga-5cm-revolusi-hati",
+          "source": "Liputan6.com"
+        },
+        {
+          "title": "20 Daftar Film Bioskop Desember 2026, Doomsday dan Dune Tayang Bareng!",
+          "url": "https://www.popbela.com/lifestyle/news/daftar-film-bioskop-desember-2026-n3v01-00-fzpls-prtvlp",
+          "source": "Popbela.com"
         }
       ]
     }
