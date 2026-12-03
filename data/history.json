@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-11-26T12:13:47.893643+00:00",
-      "trends_updated_at": "2026-11-26T12:11:22.935944+00:00",
-      "total_trends": 10,
-      "news_count": 100,
-      "topics": [
-        {
-          "title": "tai po vs adelaide utd",
-          "traffic": "200+"
-        },
-        {
-          "title": "toyota innova hycross",
-          "traffic": "200+"
-        },
-        {
-          "title": "kuching city fc",
-          "traffic": "100+"
-        },
-        {
-          "title": "black friday adalah",
-          "traffic": "100+"
-        },
-        {
-          "title": "bgpu vs lion city sailors",
-          "traffic": "500+"
-        },
-        {
-          "title": "widi prasetijono",
-          "traffic": "200+"
-        },
-        {
-          "title": "piala asia u-20 afc",
-          "traffic": "200+"
-        },
-        {
-          "title": "26 november",
-          "traffic": "200+"
-        },
-        {
-          "title": "persib vs persita",
-          "traffic": "200+"
-        },
-        {
-          "title": "airlangga hartarto",
-          "traffic": "500+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-11-26T21:53:01.818436+00:00",
       "trends_updated_at": "2026-11-26T21:50:57.171607+00:00",
       "total_trends": 10,
@@ -813,6 +765,54 @@
         },
         {
           "title": "film bioskop hari ini",
+          "traffic": "200+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-03T18:45:24.855499+00:00",
+      "trends_updated_at": "2026-12-03T18:43:23.011189+00:00",
+      "total_trends": 10,
+      "news_count": 57,
+      "topics": [
+        {
+          "title": "getafe",
+          "traffic": "500+"
+        },
+        {
+          "title": "emmen vs utrecht",
+          "traffic": "100+"
+        },
+        {
+          "title": "piala spanyol",
+          "traffic": "100+"
+        },
+        {
+          "title": "spain cup",
+          "traffic": "100+"
+        },
+        {
+          "title": "klasemen al ahli doha vs al sadd",
+          "traffic": "500+"
+        },
+        {
+          "title": "atlético paso vs sevilla",
+          "traffic": "2000+"
+        },
+        {
+          "title": "göztepe vs erciyes 38",
+          "traffic": "200+"
+        },
+        {
+          "title": "tottenham",
+          "traffic": "200+"
+        },
+        {
+          "title": "al hilal",
+          "traffic": "1000+"
+        },
+        {
+          "title": "servette",
           "traffic": "200+"
         }
       ]
