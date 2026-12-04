@@ -2,102 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-11-26T21:53:01.818436+00:00",
-      "trends_updated_at": "2026-11-26T21:50:57.171607+00:00",
-      "total_trends": 10,
-      "news_count": 100,
-      "topics": [
-        {
-          "title": "real madrid c.f.",
-          "traffic": "500+"
-        },
-        {
-          "title": "hoffenheim vs sturm",
-          "traffic": "100+"
-        },
-        {
-          "title": "emas",
-          "traffic": "100+"
-        },
-        {
-          "title": "balša sekulić",
-          "traffic": "100+"
-        },
-        {
-          "title": "jadwal sholat jakarta hari ini",
-          "traffic": "1000+"
-        },
-        {
-          "title": "iran",
-          "traffic": "100+"
-        },
-        {
-          "title": "kementerian sosial republik indonesia",
-          "traffic": "200+"
-        },
-        {
-          "title": "chelsea f.c.",
-          "traffic": "100+"
-        },
-        {
-          "title": "nk celje",
-          "traffic": "100+"
-        },
-        {
-          "title": "panathinaikos",
-          "traffic": "100+"
-        }
-      ]
-    },
-    {
-      "timestamp": "2026-11-27T04:05:15.447951+00:00",
-      "trends_updated_at": "2026-11-27T04:02:32.685566+00:00",
-      "total_trends": 10,
-      "news_count": 100,
-      "topics": [
-        {
-          "title": "kerja sama",
-          "traffic": "200+"
-        },
-        {
-          "title": "pns 2026",
-          "traffic": "500+"
-        },
-        {
-          "title": "valentino rossi",
-          "traffic": "100+"
-        },
-        {
-          "title": "kementerian kehutanan",
-          "traffic": "100+"
-        },
-        {
-          "title": "tim nasional sepak bola u-17 vietnam",
-          "traffic": "500+"
-        },
-        {
-          "title": "cruz azul",
-          "traffic": "200+"
-        },
-        {
-          "title": "brentford f.c.",
-          "traffic": "100+"
-        },
-        {
-          "title": "león vs cruz azul",
-          "traffic": "500+"
-        },
-        {
-          "title": "swot",
-          "traffic": "100+"
-        },
-        {
-          "title": "tevez",
-          "traffic": "500+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-11-27T13:43:40.310030+00:00",
       "trends_updated_at": "2026-11-27T13:41:59.748974+00:00",
       "total_trends": 10,
@@ -814,6 +718,54 @@
         {
           "title": "servette",
           "traffic": "200+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-04T09:56:06.283101+00:00",
+      "trends_updated_at": "2026-12-04T09:54:10.046185+00:00",
+      "total_trends": 10,
+      "news_count": 100,
+      "topics": [
+        {
+          "title": "persib vs persebaya",
+          "traffic": "500+"
+        },
+        {
+          "title": "penyebab kerusuhan papua",
+          "traffic": "1000+"
+        },
+        {
+          "title": "giovanni leoni",
+          "traffic": "100+"
+        },
+        {
+          "title": "tokyo vs kawasaki frontale",
+          "traffic": "500+"
+        },
+        {
+          "title": "persik vs adhyaksa",
+          "traffic": "20000+"
+        },
+        {
+          "title": "bali united vs psm makassar",
+          "traffic": "20000+"
+        },
+        {
+          "title": "polres metro tangerang selatan",
+          "traffic": "200+"
+        },
+        {
+          "title": "presiden prabowo",
+          "traffic": "200+"
+        },
+        {
+          "title": "piala dunia u17",
+          "traffic": "5000+"
+        },
+        {
+          "title": "avenger doomsday",
+          "traffic": "100+"
         }
       ]
     }
