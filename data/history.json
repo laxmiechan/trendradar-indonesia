@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-11-27T13:43:40.310030+00:00",
-      "trends_updated_at": "2026-11-27T13:41:59.748974+00:00",
-      "total_trends": 10,
-      "news_count": 100,
-      "topics": [
-        {
-          "title": "honduras u-17 vs jepang u-17",
-          "traffic": "200+"
-        },
-        {
-          "title": "real madrid vs alavés",
-          "traffic": "200+"
-        },
-        {
-          "title": "werder bremen",
-          "traffic": "200+"
-        },
-        {
-          "title": "al kholood",
-          "traffic": "100+"
-        },
-        {
-          "title": "southampton",
-          "traffic": "100+"
-        },
-        {
-          "title": "harga emas antam terbaru",
-          "traffic": "500+"
-        },
-        {
-          "title": "rcti",
-          "traffic": "1000+"
-        },
-        {
-          "title": "alanyaspor",
-          "traffic": "100+"
-        },
-        {
-          "title": "paris",
-          "traffic": "100+"
-        },
-        {
-          "title": "subsidi energi",
-          "traffic": "100+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-11-27T22:39:32.412049+00:00",
       "trends_updated_at": "2026-11-27T22:37:14.907745+00:00",
       "total_trends": 10,
@@ -766,6 +718,54 @@
         {
           "title": "avenger doomsday",
           "traffic": "100+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-04T18:56:01.150859+00:00",
+      "trends_updated_at": "2026-12-04T18:54:01.203427+00:00",
+      "total_trends": 10,
+      "news_count": 100,
+      "topics": [
+        {
+          "title": "julián quiñones",
+          "traffic": "100+"
+        },
+        {
+          "title": "molde",
+          "traffic": "100+"
+        },
+        {
+          "title": "tijjani reijnders",
+          "traffic": "200+"
+        },
+        {
+          "title": "al nasr",
+          "traffic": "500+"
+        },
+        {
+          "title": "arminia bielefeld",
+          "traffic": "200+"
+        },
+        {
+          "title": "liga super turki",
+          "traffic": "200+"
+        },
+        {
+          "title": "galatasaray",
+          "traffic": "2000+"
+        },
+        {
+          "title": "carlos tevez",
+          "traffic": "1000+"
+        },
+        {
+          "title": "galatasaray vs caykur rizespor",
+          "traffic": "500+"
+        },
+        {
+          "title": "jensen huang alice huang",
+          "traffic": "200+"
         }
       ]
     }
