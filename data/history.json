@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-11-28T14:04:17.676166+00:00",
-      "trends_updated_at": "2026-11-28T14:01:45.907943+00:00",
-      "total_trends": 10,
-      "news_count": 100,
-      "topics": [
-        {
-          "title": "koln vs elversberg",
-          "traffic": "200+"
-        },
-        {
-          "title": "al-ettifaq vs al-hilal",
-          "traffic": "200+"
-        },
-        {
-          "title": "hamburg vs bayern",
-          "traffic": "200+"
-        },
-        {
-          "title": "mainz 05 vs union berlin",
-          "traffic": "200+"
-        },
-        {
-          "title": "st pauli",
-          "traffic": "100+"
-        },
-        {
-          "title": "rayo vallecano",
-          "traffic": "200+"
-        },
-        {
-          "title": "syifa hadju",
-          "traffic": "100+"
-        },
-        {
-          "title": "samsunspor vs gençlerbirliği",
-          "traffic": "200+"
-        },
-        {
-          "title": "real betis",
-          "traffic": "2000+"
-        },
-        {
-          "title": "betis",
-          "traffic": "500+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-11-28T21:41:44.571010+00:00",
       "trends_updated_at": "2026-11-28T21:39:14.891936+00:00",
       "total_trends": 10,
@@ -766,6 +718,54 @@
         {
           "title": "final tur dunia bwf",
           "traffic": "500+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-05T18:56:15.038032+00:00",
+      "trends_updated_at": "2026-12-05T18:53:34.047186+00:00",
+      "total_trends": 10,
+      "news_count": 100,
+      "topics": [
+        {
+          "title": "az vs psv",
+          "traffic": "200+"
+        },
+        {
+          "title": "jkt",
+          "traffic": "200+"
+        },
+        {
+          "title": "dewi",
+          "traffic": "100+"
+        },
+        {
+          "title": "alessio zerbin",
+          "traffic": "200+"
+        },
+        {
+          "title": "sparta rotterdam vs nec",
+          "traffic": "200+"
+        },
+        {
+          "title": "frosinone",
+          "traffic": "100+"
+        },
+        {
+          "title": "tobey maguire",
+          "traffic": "100+"
+        },
+        {
+          "title": "nottm forest vs brighton",
+          "traffic": "100+"
+        },
+        {
+          "title": "rosenborg",
+          "traffic": "100+"
+        },
+        {
+          "title": "brian madjo",
+          "traffic": "100+"
         }
       ]
     }
