@@ -1,234 +1,229 @@
 {
-  "updated_at": "2026-12-04T18:54:01.203427+00:00",
+  "updated_at": "2026-12-05T01:40:15.754855+00:00",
   "total_trends": 10,
   "trends": [
     {
-      "title": "julián quiñones",
-      "published": "Fri, 4 Dec 2026 10:40:00 -0800",
+      "title": "keuangan",
+      "published": "Fri, 4 Dec 2026 17:20:00 -0800",
       "traffic": "100+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Pronóstico Al-Nassr vs Al-Qadisiyah FC: La lucha por el primer puesto se intensifica.",
-          "url": "https://www.vietnam.vn/es/nhan-dinh-al-nassr-vs-al-qadisiyah-fc-cuoc-dua-ngoi-dau-nong-len",
-          "source": "Vietnam.vn"
-        },
-        {
-          "title": "Cristiano Ronaldo: ¿juega hoy en Al Nassr vs. Al Qadsiah?",
-          "url": "https://ahoramismo.com/deportes/soccer/cristiano-ronaldo-juega-hoy-en-al-nassr-vs-al-qadsiah/",
-          "source": "AhoraMismo.com"
-        },
-        {
-          "title": "¿Quiñones o CR7? el aplastante historial de Al-Qadisiya sobre Al-Nassr",
-          "url": "https://www.record.com.mx/historia/quinones-o-cr7-el-aplastante-historial-de-al-qadisiya-sobre-al-nassr-2026120321235722738",
-          "source": "Récord"
-        }
-      ]
-    },
-    {
-      "title": "molde",
-      "published": "Fri, 4 Dec 2026 10:10:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Molde vs Viking: Norwegian Eliteserien stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c6wy4p1pdn3dt",
-          "source": "BBC"
-        },
-        {
-          "title": "Molde vs Viking FK: Eliteserien Preview and Tips",
-          "url": "https://www.football.com/gh/news/163871",
-          "source": "Football.com"
-        },
-        {
-          "title": "December 4, 2026: Molde vs Viking Soccer Prediction Market",
-          "url": "https://robinhood.com/us/en/prediction-markets/soccer/events/molde-vs-viking-dec-04-2026/",
-          "source": "Robinhood"
-        }
-      ]
-    },
-    {
-      "title": "tijjani reijnders",
-      "published": "Fri, 4 Dec 2026 10:00:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Reaksi Tak Terduga Ronaldo, Postecoglou: Kami Tak Akan Puas Hanya Menghentikan Al Qadsiah",
-          "url": "https://www.goal.com/id/berita/reaksi-tak-terduga-ronaldo-postecoglou-kami-tak-akan-puas-hanya-menghentikan-al-qadsiah/blt5558f04ff1722a94",
-          "source": "Goal.com"
-        },
-        {
-          "title": "Al Qadisiyah vs Al Feiha: Live Score, Prediksi Skor, Susunan Pemain dan Siaran Langsung Liga Arab Saudi",
-          "url": "https://aktualita.co/olahraga/al-qadisiyah-vs-al-feiha-live-score",
-          "source": "Aktualita.co"
-        },
-        {
-          "title": "Al-Nassr Waspadai Julián Quiñones Jelang Duel Al-Qadsiah Di Liga Pro Saudi",
-          "url": "https://gadget.qoo10.co.id/olahraga/al-nassr-waspadai-julian-quinones-jelang-duel-al-qadsiah/",
-          "source": "gadget.qoo10.co.id"
-        }
-      ]
-    },
-    {
-      "title": "al nasr",
-      "published": "Fri, 4 Dec 2026 09:50:00 -0800",
-      "traffic": "500+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Cara mendapatkan tiket Al Diriyah vs Al-Fayha: harga, jadwal Liga Pro Saudi, penjualan menit terakhir, dan lainnya",
-          "url": "https://www.goal.com/id/tiket-perjalanan/pertandingan/cara-mendapatkan-tiket-al-diriyah-vs-al-fayha-harga-jadwal-liga-pro-saudi-penjualan-menit-terakhir-dan-lainnya/A~blt574d7ef83784e2fe",
-          "source": "Goal.com"
-        },
-        {
-          "title": "Peluang Pasar Prediksi Al-Nasr Dubai vs Shabab AlAhli – Harga Wajar Kontrak Yes/No & Strategi | All Football",
-          "url": "https://m.dongqiudi.com/id/prediction-markets/match/54623634",
-          "source": "懂球帝"
-        },
-        {
-          "title": "Al-Fateh Hadapi Al Riyadh dengan Pertahanan yang Rapuh",
-          "url": "https://www.infotoday.id/al-fateh-hadapi-al-riyadh/",
-          "source": "infotoday.id"
-        }
-      ]
-    },
-    {
-      "title": "arminia bielefeld",
-      "published": "Fri, 4 Dec 2026 09:40:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Kirch meidet das Risiko: Grodowski fehlt der Arminia",
-          "url": "https://www.kicker.de/kirch-meidet-das-risiko-grodowski-fehlt-der-arminia-1277863/artikel",
-          "source": "Kicker"
-        },
-        {
-          "title": "2. Bundesliga: Dynamo Dresden nach Pokalaus zurück im Liga-Alltag",
-          "url": "https://www.ardmediathek.de/video/mdr-aktuell-21-45-uhr/dynamo-dresden-nach-pokalaus-zurueck-im-liga-alltag/mdr/Y3JpZDovL21kci5kZS9iZWl0cmFnL2Ntcy8wMjI4MzRlYS1jMTBhLTRiMzUtYjY1ZC04YTYxNjhmMWE0NmY",
-          "source": "ARD Mediathek"
-        },
-        {
-          "title": "Arminia Bielefeld gegen Dresden: Stimmungsboykott und Parkplatznot – das sollten Fans heute wissen",
-          "url": "https://www.nw.de/lokal/bielefeld/mitte/24477090_Arminia-Bielefeld-gegen-Dresden-Stimmungsboykott-und-Parkplatznot-das-sollten-Fans-heute-wissen.html",
-          "source": "Neue Westfälische"
-        }
-      ]
-    },
-    {
-      "title": "liga super turki",
-      "published": "Fri, 4 Dec 2026 09:30:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Andre Onana Jadi Kiper Terbanyak Catatkan Clean Sheet di Liga Turki",
-          "url": "https://www.detik.com/sumut/sepakbola/d-8783402/andre-onana-jadi-kiper-terbanyak-catatkan-clean-sheet-di-liga-turki",
-          "source": "detikcom"
-        },
-        {
-          "title": "Statistik Andre Onana Ungguli Senne Lammens Dengan 13 Clean Sheet",
-          "url": "https://gadget.qoo10.co.id/olahraga/statistik-andre-onana-ungguli-senne-lammens-13-clean-sheet/",
-          "source": "gadget.qoo10.co.id"
-        },
-        {
-          "title": "Manchester United Masih Tenggelam, Onana Sedang Bersinar",
-          "url": "https://www.cnnindonesia.com/olahraga/20261201072419-142-1433478/manchester-united-masih-tenggelam-onana-sedang-bersinar",
-          "source": "CNN Indonesia"
-        }
-      ]
-    },
-    {
-      "title": "galatasaray",
-      "published": "Fri, 4 Dec 2026 09:20:00 -0800",
-      "traffic": "2000+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Aslan’ın 11’i belli oldu gözler Rizespor’da",
-          "url": "https://www.aydintimes.com/aslanin-11i-belli-oldu-gozler-rizesporda",
-          "source": "Aydın Times"
-        },
-        {
-          "title": "GALATASARAY’DA 2 DEĞİŞİKLİK",
-          "url": "https://www.yozgatgazetesi.com/iha-haberleri/galatasaray-da-2-degisiklik-318683.html",
-          "source": "Yozgat Gazetesi"
-        },
-        {
-          "title": "Okan Buruk Beşiktaş'ı unutamadı",
-          "url": "https://www.fotospor.com.tr/galatasaray/okan-buruk-besiktasi-unutamadi-718408",
-          "source": "Fotospor"
-        }
-      ]
-    },
-    {
-      "title": "carlos tevez",
-      "published": "Fri, 4 Dec 2026 09:10:00 -0800",
-      "traffic": "1000+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "El plan para que Messi jugara junto a Ronaldo se ha desmoronado.",
-          "url": "https://twaslnews1.twaslnews.com/8806409/",
-          "source": "شبكة تواصل الإخبارية"
-        },
-        {
-          "title": "Tévez confirmó a Roberto Mancini, Pablo Sorín y Patrice Evra para su despedida en “La Bombonera”",
-          "url": "https://rtsmedios.com.ar/tevez-confirmo-a-roberto-mancini-pablo-sorin-y-patrice-evra-para-su-despedida-en-la-bombonera/",
-          "source": "RTS Medios"
-        },
-        {
-          "title": "Confirmado: el \"Brad Pitt de Senegal\" jugará en la despedida de Carlos Tevez",
-          "url": "https://www.dobleamarilla.com.ar/liga-/confirmado--el--brad-pitt-de-senegal--jugara-en-la-despedida-de-carlos-tevez_a6b10553e8cf12e4b0b8728c4",
-          "source": "Doble Amarilla"
-        }
-      ]
-    },
-    {
-      "title": "galatasaray vs caykur rizespor",
-      "published": "Fri, 4 Dec 2026 09:00:00 -0800",
-      "traffic": "500+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Galatasaray vs Rizespor: Who is showing today's match live on TV and online?",
-          "url": "https://www.goal.com/en-ca/news/galatasaray-vs-rizespor-who-is-showing-today-s-match-live-on-tv-and-online/bltc47f10757caddc93",
-          "source": "Goal.com"
-        },
-        {
-          "title": "Licensable picture: Turkish Super League 2026/27 - Galatasaray V Rizespor",
-          "url": "https://www.reutersconnect.com/item/turkish-super-league-202627-galatasaray-v-rizespor/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBTU1dJSE4",
-          "source": "Reuters Connect"
-        },
-        {
-          "title": "Preview: Galatasaray vs Caykur Rizespor - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/galatasaray/preview/galatasaray-vs-caykur-rizespor-prediction-team-news-lineups_610359.html",
-          "source": "Sports Mole"
-        }
-      ]
-    },
-    {
-      "title": "jensen huang alice huang",
-      "published": "Fri, 4 Dec 2026 09:00:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Dicecar Senat AS, Jensen Huang Akui Berhubungan Seks dengan Alice Huang",
-          "url": "https://inet.detik.com/cyberlife/d-8782582/dicecar-senat-as-jensen-huang-akui-berhubungan-seks-dengan-alice-huang",
-          "source": "detikInet"
-        },
-        {
-          "title": "Skandal Asmara Berlangsung Selama Megaspeed Diselidiki, Jensen Huang Kian Terdesak",
-          "url": "https://www.kompas.id/artikel/perselingkuhan-berlangsung-selama-megaspeed-diselidiki-jensen-huang-semakin-terdesak",
-          "source": "Kompas.id"
+          "title": "Trump Bela Jensen Huang yang Dikritik Senator: Tanpa Dia Nvidia Tak Ada",
+          "url": "https://news.detik.com/internasional/d-8784002/trump-bela-jensen-huang-yang-dikritik-senator-tanpa-dia-nvidia-tak-ada",
+          "source": "detikNews"
         },
         {
           "title": "Manusia Rp 2.400 Triliun Dipermalukan, Disebut Jual Negara Demi Bisnis",
           "url": "https://www.cnbcindonesia.com/tech/20261204110801-37-791117/manusia-rp-2400-triliun-dipermalukan-disebut-jual-negara-demi-bisnis",
           "source": "CNBC Indonesia"
+        },
+        {
+          "title": "Pengacara Nvidia Sebut Alice Huang Minta Pekerjaan ke Jensen Huang",
+          "url": "https://www.cnnindonesia.com/teknologi/20261203081627-185-1434395/pengacara-nvidia-sebut-alice-huang-minta-pekerjaan-ke-jensen-huang",
+          "source": "CNN Indonesia"
+        }
+      ]
+    },
+    {
+      "title": "test",
+      "published": "Fri, 4 Dec 2026 16:40:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say",
+          "url": "https://www.reuters.com/world/china/china-fired-satellite-weapon-missile-unprecedented-space-test-sources-say-2026-12-04/",
+          "source": "Reuters"
+        },
+        {
+          "title": "China space weapons test puts spotlight on Trump's Golden Dome",
+          "url": "https://www.axios.com/2026/12/05/china-reportedly-fired-satellite-weapon-space",
+          "source": "Axios"
+        },
+        {
+          "title": "Pentagon confirms China tested a space weapon as U.S., China and Russia race to militarize space",
+          "url": "https://www.cbsnews.com/news/china-test-space-weapon-trump-beijing-us-russia-race-militarize-space/",
+          "source": "CBS News"
+        }
+      ]
+    },
+    {
+      "title": "hawks vs 76ers",
+      "published": "Fri, 4 Dec 2026 16:10:00 -0800",
+      "traffic": "1000+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "LIVE | 76ers 42, Hawks 35",
+          "url": "https://www.nba.com/game/phi-vs-atl-0022601202",
+          "source": "NBA.com"
+        },
+        {
+          "title": "Apps like Kalshi: Use Plus500 to trade on the NBA Cup tournament",
+          "url": "https://www.nj.com/betting/2026/12/apps-like-kalshi-use-plus500-to-trade-on-the-nba-cup-tournament.html",
+          "source": "NJ.com"
+        },
+        {
+          "title": "Kalshi Promo Code: Claim a $15 Bonus on Philadelphia 76ers at Atlanta Hawks",
+          "url": "https://www.oddschecker.com/us/insight/nba/cng205-20261202-kalshi-promo-code-claim-a-$15-bonus-on-philadelphia-76ers-at-atlanta-hawks",
+          "source": "Oddschecker"
+        }
+      ]
+    },
+    {
+      "title": "btc idr",
+      "published": "Fri, 4 Dec 2026 16:10:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Kingboard Laminates Holdings Limited (Derivatives) Price Today | Live HK1888 Price, Chart & Market Data",
+          "url": "https://www.binance.com/en-UZ/price/kingboard-laminates-holdings-limited-derivatives",
+          "source": "Binance"
+        },
+        {
+          "title": "Kingboard Laminates Holdings Limited (Derivatives) (HK1888) to Indonesian Rupiah (IDR)",
+          "url": "https://www.binance.com/en-UZ/price/kingboard-laminates-holdings-limited-derivatives/IDR",
+          "source": "Binance"
+        },
+        {
+          "title": "Kingboard Laminates Tokenized Stock Exchanges - Buy, Sell & Trade HK1888",
+          "url": "https://coincodex.com/crypto/kingboard-laminates-tokenized/exchanges/",
+          "source": "CoinCodex"
+        }
+      ]
+    },
+    {
+      "title": "roblox free roblox plus",
+      "published": "Fri, 4 Dec 2026 16:10:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "How to Get Free Roblox Plus",
+          "url": "https://games.gg/roblox/guides/how-to-get-free-roblox-plus/",
+          "source": "games.gg"
+        },
+        {
+          "title": "How to Get Free Roblox Plus",
+          "url": "https://beebom.com/how-to-get-free-roblox-plus/",
+          "source": "Beebom"
+        }
+      ]
+    },
+    {
+      "title": "bitcoin usd",
+      "published": "Fri, 4 Dec 2026 16:00:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Bitcoin hits two-year low over AI encryption fears",
+          "url": "https://www.bbc.com/news/articles/cw5y12262y5no",
+          "source": "BBC"
+        },
+        {
+          "title": "Stocks slip on Nvidia filing delay",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+          "source": "Reuters"
+        },
+        {
+          "title": "Bitcoin Falls Under $50,000 on Mounting Encryption-Security Concerns",
+          "url": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3",
+          "source": "WSJ"
+        }
+      ]
+    },
+    {
+      "title": "bitcoin price",
+      "published": "Fri, 4 Dec 2026 15:50:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Current price of Ethereum for Dec. 4, 2026",
+          "url": "https://fortune.com/article/price-of-ethereum-12-04-2026/",
+          "source": "Fortune"
+        },
+        {
+          "title": "ETH price range on Dec 4, 2026 at 9pm EST Prediction Market",
+          "url": "https://robinhood.com/us/en/prediction-markets/crypto/events/eth-price-range-on-dec-4-2026-at-9pm-est-dec-03-2026/",
+          "source": "Robinhood"
+        },
+        {
+          "title": "HYPE price on Dec 4, 2026 at 4pm EST Prediction Market",
+          "url": "https://robinhood.com/us/en/prediction-markets/crypto/events/hype-price-on-dec-4-2026-at-4pm-est-dec-03-2026/",
+          "source": "Robinhood"
+        }
+      ]
+    },
+    {
+      "title": "ut",
+      "published": "Fri, 4 Dec 2026 15:40:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "13 UT Faculty Members Receive NSF CAREER Awards",
+          "url": "https://news.utexas.edu/2026/12/04/thirteen-ut-faculty-members-receive-nsf-career-awards/",
+          "source": "UT News"
+        },
+        {
+          "title": "UT launches flu forecasting center with CDC support",
+          "url": "https://www.kvue.com/video/news/health/ut-flu-forecasting-center-cdc/269-12dfc8ea-ffeb-4306-92f0-95db909e33df",
+          "source": "KVUE"
+        },
+        {
+          "title": "New CDC-backed center at UT Austin aims to improve flu forecasting, save lives",
+          "url": "https://www.kvue.com/article/news/health/ut-austin-flu-forecasting-center/269-7df4d6d9-779e-49c3-9a7e-71aeb009a87b",
+          "source": "KVUE"
+        }
+      ]
+    },
+    {
+      "title": "harga btc",
+      "published": "Fri, 4 Dec 2026 15:10:00 -0800",
+      "traffic": "500+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Isu Komputer Kuantum Tekan Bitcoin ke US$52.000, Ini Level Pentingnya",
+          "url": "https://www.bareksa.com/berita/kripto/2026-12-04/isu-komputer-kuantum-tekan-bitcoin-ke-us52000-ini-level-pentingnya",
+          "source": "Bareksa.com"
+        },
+        {
+          "title": "Triggered by Cryptographic Vulnerability, Crypto Falls to Lowest Point in Two Years",
+          "url": "https://www.kompas.id/artikel/following-crypto-warning-crypto-collapses-to-its-lowest-in-two-years",
+          "source": "Kompas.id"
+        },
+        {
+          "title": "Musim Gugur Kripto Belum Usai",
+          "url": "https://insight.kontan.co.id/news/musim-gugur-kripto-belum-usai",
+          "source": "KONTAN"
+        }
+      ]
+    },
+    {
+      "title": "btc to usd",
+      "published": "Fri, 4 Dec 2026 15:00:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
+          "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+          "source": "WSJ"
+        },
+        {
+          "title": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
+          "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+          "source": "CNBC"
+        },
+        {
+          "title": "Stock market today: Dow, S&P 500, Nasdaq mixed as OpenAI report revives AI fears, soft jobs report surprises",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+          "source": "Yahoo Finance"
         }
       ]
     }
