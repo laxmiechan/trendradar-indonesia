@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-11-28T04:42:49.893194+00:00",
-      "trends_updated_at": "2026-11-28T04:40:31.217574+00:00",
-      "total_trends": 10,
-      "news_count": 100,
-      "topics": [
-        {
-          "title": "clippers vs pelicans",
-          "traffic": "100+"
-        },
-        {
-          "title": "k league 1",
-          "traffic": "200+"
-        },
-        {
-          "title": "fc seoul vs daejeon citizen",
-          "traffic": "5000+"
-        },
-        {
-          "title": "jazz vs nuggets",
-          "traffic": "100+"
-        },
-        {
-          "title": "destry damayanti",
-          "traffic": "500+"
-        },
-        {
-          "title": "fofana",
-          "traffic": "200+"
-        },
-        {
-          "title": "ambles",
-          "traffic": "500+"
-        },
-        {
-          "title": "pedro acosta",
-          "traffic": "200+"
-        },
-        {
-          "title": "lionel messi",
-          "traffic": "2000+"
-        },
-        {
-          "title": "real salt lake vs whitecaps",
-          "traffic": "1000+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-11-28T14:04:17.676166+00:00",
       "trends_updated_at": "2026-11-28T14:01:45.907943+00:00",
       "total_trends": 10,
@@ -766,6 +718,54 @@
         {
           "title": "btc to usd",
           "traffic": "200+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-05T10:31:30.999804+00:00",
+      "trends_updated_at": "2026-12-05T10:29:11.213393+00:00",
+      "total_trends": 10,
+      "news_count": 100,
+      "topics": [
+        {
+          "title": "hujan meteor geminid",
+          "traffic": "200+"
+        },
+        {
+          "title": "pelaku",
+          "traffic": "100+"
+        },
+        {
+          "title": "anwar ibrahim",
+          "traffic": "200+"
+        },
+        {
+          "title": "careca",
+          "traffic": "500+"
+        },
+        {
+          "title": "western sydney vs perth glory",
+          "traffic": "200+"
+        },
+        {
+          "title": "kebakaran kilang pertamina balikpapan",
+          "traffic": "1000+"
+        },
+        {
+          "title": "troye sivan",
+          "traffic": "200+"
+        },
+        {
+          "title": "jadwal bioskop",
+          "traffic": "100+"
+        },
+        {
+          "title": "aceh",
+          "traffic": "100+"
+        },
+        {
+          "title": "final tur dunia bwf",
+          "traffic": "500+"
         }
       ]
     }

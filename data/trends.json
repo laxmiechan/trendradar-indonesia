@@ -1,229 +1,234 @@
 {
-  "updated_at": "2026-12-05T01:40:15.754855+00:00",
+  "updated_at": "2026-12-05T10:29:11.213393+00:00",
   "total_trends": 10,
   "trends": [
     {
-      "title": "keuangan",
-      "published": "Fri, 4 Dec 2026 17:20:00 -0800",
+      "title": "hujan meteor geminid",
+      "published": "Sat, 5 Dec 2026 01:50:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Hujan Meteor Geminid Dimulai, Ini Cara dan Waktu Terbaik Melihatnya",
+          "url": "https://www.cnbcindonesia.com/tech/20261205103345-37-791322/hujan-meteor-geminid-dimulai-ini-cara-dan-waktu-terbaik-melihatnya",
+          "source": "CNBC Indonesia"
+        },
+        {
+          "title": "3 Fenomena Langit Desember 2026, BMKG Peringatkan Banjir Rob Supermoon",
+          "url": "https://www.detik.com/edu/detikpedia/d-8783671/3-fenomena-langit-desember-2026-bmkg-peringatkan-banjir-rob-supermoon",
+          "source": "detikcom"
+        },
+        {
+          "title": "Langit Desember Tidak Memungut Tiket, Siapa Saja Boleh Mendongak Halaman 1",
+          "url": "https://www.kompasiana.com/aidhilpratama7463/6b120d06ed6415184e467421/langit-desember-tidak-memungut-tiket-siapa-saja-boleh-mendongak",
+          "source": "Kompasiana.com"
+        }
+      ]
+    },
+    {
+      "title": "pelaku",
+      "published": "Sat, 5 Dec 2026 01:50:00 -0800",
       "traffic": "100+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Trump Bela Jensen Huang yang Dikritik Senator: Tanpa Dia Nvidia Tak Ada",
-          "url": "https://news.detik.com/internasional/d-8784002/trump-bela-jensen-huang-yang-dikritik-senator-tanpa-dia-nvidia-tak-ada",
-          "source": "detikNews"
+          "title": "Polisi Tetapkan 7 Tersangka Pengeroyokan Maut di Bandung, 1 Pelaku Diburu",
+          "url": "https://tribratanews.polri.go.id/article/polisi-tetapkan-7-tersangka-pengeroyokan-maut-di-bandung-1-pelaku-diburu",
+          "source": "Tribratanews"
         },
         {
-          "title": "Manusia Rp 2.400 Triliun Dipermalukan, Disebut Jual Negara Demi Bisnis",
-          "url": "https://www.cnbcindonesia.com/tech/20261204110801-37-791117/manusia-rp-2400-triliun-dipermalukan-disebut-jual-negara-demi-bisnis",
-          "source": "CNBC Indonesia"
+          "title": "Buronan pengeroyokan remaja Bandung diciduk polisi setelah sembunyi di Bali",
+          "url": "https://bali.antaranews.com/berita/420927/buronan-pengeroyokan-remaja-bandung-diciduk-polisi-setelah-sembunyi-di-bali",
+          "source": "ANTARA News Bali"
         },
         {
-          "title": "Pengacara Nvidia Sebut Alice Huang Minta Pekerjaan ke Jensen Huang",
-          "url": "https://www.cnnindonesia.com/teknologi/20261203081627-185-1434395/pengacara-nvidia-sebut-alice-huang-minta-pekerjaan-ke-jensen-huang",
+          "title": "Hasil Ekshumasi Ungkap Penyebab Tewasnya Remaja di Bandung",
+          "url": "https://www.liputan6.com/regional/read/8348775/hasil-ekshumasi-ungkap-penyebab-tewasnya-remaja-di-bandung",
+          "source": "Liputan6.com"
+        }
+      ]
+    },
+    {
+      "title": "anwar ibrahim",
+      "published": "Sat, 5 Dec 2026 01:40:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Case for Johor-Singapore SEZ 'more compelling' in uncertain global trade environment: PM Wong",
+          "url": "https://www.channelnewsasia.com/singapore/malaysia-singapore-sez-tariffs-ai-chips-lawrence-wong-anwar-6604511",
+          "source": "CNA"
+        },
+        {
+          "title": "Malaysia and Singapore push joint economic zone as US tariffs, chip curbs bite",
+          "url": "https://www.scmp.com/week-asia/politics/article/3376963/malaysia-and-singapore-push-joint-economic-zone-us-tariffs-chip-curbs-bite",
+          "source": "South China Morning Post"
+        },
+        {
+          "title": "Pomelo drink, tour of Ipoh old town: PM Wong, Malaysia PM Anwar’s friendship on display at retreat",
+          "url": "https://sg.news.yahoo.com/pomelo-drink-tour-ipoh-old-074500714.html",
+          "source": "Yahoo News Singapore"
+        }
+      ]
+    },
+    {
+      "title": "careca",
+      "published": "Sat, 5 Dec 2026 01:30:00 -0800",
+      "traffic": "500+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Atacante Nicolas Careca é o primeiro reforço do Ceará para a temporada",
+          "url": "https://www.ogol.com.br/noticias/ceara-anuncia-primeira-contratacao-para-2027/1277738",
+          "source": "ogol.com.br"
+        },
+        {
+          "title": "Cria do São Paulo, lateral-direito Maik entra na mira do Náutico para 2027",
+          "url": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/cria-do-sao-paulo-lateral-direito-maik-entra-na-mira-do-nautico-para-2027,57740d7aa2a0e0e585031ab6ec564295pqotw6yw.html",
+          "source": "Terra"
+        },
+        {
+          "title": "Ceará anuncia atacante Nicolas Careca, primeiro reforço para 2027",
+          "url": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/04/ceara-anuncia-atacante-nicolas-careca-primeiro-reforco-para-2027.ghtml",
+          "source": "ge"
+        }
+      ]
+    },
+    {
+      "title": "western sydney vs perth glory",
+      "published": "Sat, 5 Dec 2026 01:10:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Ins and Outs MW 7: Joeys star named for Big Blue, key defender returns",
+          "url": "https://aleagues.com.au/news/news-aleague-men-ins-outs-matchweek-7/",
+          "source": "A-Leagues"
+        },
+        {
+          "title": "Scicluna Brothers Prepare for A-League Midfield Clash",
+          "url": "https://www.suaralandak.co.id/en/scicluna-brothers-midfield-clash",
+          "source": "www.suaralandak.co.id"
+        },
+        {
+          "title": "Western Sydney Wanderers – Perth Glory – live · stream · lineups | A-League | All Football",
+          "url": "https://m.dongqiudi.com/en/live/4590444",
+          "source": "懂球帝"
+        }
+      ]
+    },
+    {
+      "title": "kebakaran kilang pertamina balikpapan",
+      "published": "Sat, 5 Dec 2026 01:00:00 -0800",
+      "traffic": "1000+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Pertamina pastikan insiden TANGKI R3 Kilang Balikpapan sudah padam",
+          "url": "https://kaltara.antaranews.com/berita/526291/pertamina-pastikan-insiden-tangki-r3-kilang-balikpapan-sudah-padam",
+          "source": "ANTARA News Kaltara"
+        },
+        {
+          "title": "Kilang Pertamina Balikpapan Terbakar, Api Sudah Padam",
+          "url": "https://www.cnnindonesia.com/nasional/20261205124542-20-1435299/kilang-pertamina-balikpapan-terbakar-api-sudah-padam",
+          "source": "CNN Indonesia"
+        },
+        {
+          "title": "Kebakaran Kilang Minyak di Balikpapan, Warga Lihat Asap Setelah Sambaran Petir",
+          "url": "https://regional.kompas.com/read/2026/12/05/143231878/kebakaran-kilang-minyak-di-balikpapan-warga-lihat-asap-setelah-sambaran",
+          "source": "Kompas.com"
+        }
+      ]
+    },
+    {
+      "title": "troye sivan",
+      "published": "Sat, 5 Dec 2026 01:00:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Troye Sivan and Role Model Switch Places in Spotify Wrapped Video Troll",
+          "url": "https://www.rollingstone.com/music/music-news/role-model-troye-sivan-switch-places-spotify-wrapped-1235668460/",
+          "source": "Rolling Stone"
+        },
+        {
+          "title": "Role Model, Troye Sivan Swap Spotify Wrapped Fan Videos",
+          "url": "https://wisevoter.com/world/2026/12/02/role-model-troye-sivan-swap-spotify-wrapped-videos",
+          "source": "Wisevoter"
+        },
+        {
+          "title": "Role Model Trolls Troye Sivan Fans in Spotify Wrapped 2026 Video: ‘I'm Gonna Leave the Gay Stuff Behind’",
+          "url": "https://www.vice.com/en/article/role-model-trolls-troye-sivan-fans-in-spotify-wrapped-2026-video-im-gonna-leave-the-gay-stuff-behind/",
+          "source": "VICE"
+        }
+      ]
+    },
+    {
+      "title": "jadwal bioskop",
+      "published": "Sat, 5 Dec 2026 00:50:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Yang Manis dan Romantis, Film 3726 MDPLMasih Tayang di Bioskop",
+          "url": "https://www.tix.id/yang-manis-dan-romantis-film-3726-mdplmasih-tayang-di-bioskop/",
+          "source": "TIX ID"
+        },
+        {
+          "title": "Film 3726 MDPL Rekor Opening Day Tertinggi di 2026: 272 Ribu Penonton",
+          "url": "https://entertainment.kompas.com/read/2026/12/05/100304866/film-3726-mdpl-rekor-opening-day-tertinggi-di-2026-272-ribu-penonton",
+          "source": "Kompas.com"
+        },
+        {
+          "title": "Fakta Menarik 3726 MDPL, Kisah AU TikTok hingga OST The 1975",
+          "url": "https://www.cnnindonesia.com/hiburan/20261204194536-220-1435177/fakta-menarik-3726-mdpl-kisah-au-tiktok-hingga-ost-the-1975",
           "source": "CNN Indonesia"
         }
       ]
     },
     {
-      "title": "test",
-      "published": "Fri, 4 Dec 2026 16:40:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say",
-          "url": "https://www.reuters.com/world/china/china-fired-satellite-weapon-missile-unprecedented-space-test-sources-say-2026-12-04/",
-          "source": "Reuters"
-        },
-        {
-          "title": "China space weapons test puts spotlight on Trump's Golden Dome",
-          "url": "https://www.axios.com/2026/12/05/china-reportedly-fired-satellite-weapon-space",
-          "source": "Axios"
-        },
-        {
-          "title": "Pentagon confirms China tested a space weapon as U.S., China and Russia race to militarize space",
-          "url": "https://www.cbsnews.com/news/china-test-space-weapon-trump-beijing-us-russia-race-militarize-space/",
-          "source": "CBS News"
-        }
-      ]
-    },
-    {
-      "title": "hawks vs 76ers",
-      "published": "Fri, 4 Dec 2026 16:10:00 -0800",
-      "traffic": "1000+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "LIVE | 76ers 42, Hawks 35",
-          "url": "https://www.nba.com/game/phi-vs-atl-0022601202",
-          "source": "NBA.com"
-        },
-        {
-          "title": "Apps like Kalshi: Use Plus500 to trade on the NBA Cup tournament",
-          "url": "https://www.nj.com/betting/2026/12/apps-like-kalshi-use-plus500-to-trade-on-the-nba-cup-tournament.html",
-          "source": "NJ.com"
-        },
-        {
-          "title": "Kalshi Promo Code: Claim a $15 Bonus on Philadelphia 76ers at Atlanta Hawks",
-          "url": "https://www.oddschecker.com/us/insight/nba/cng205-20261202-kalshi-promo-code-claim-a-$15-bonus-on-philadelphia-76ers-at-atlanta-hawks",
-          "source": "Oddschecker"
-        }
-      ]
-    },
-    {
-      "title": "btc idr",
-      "published": "Fri, 4 Dec 2026 16:10:00 -0800",
+      "title": "aceh",
+      "published": "Sat, 5 Dec 2026 00:50:00 -0800",
       "traffic": "100+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Kingboard Laminates Holdings Limited (Derivatives) Price Today | Live HK1888 Price, Chart & Market Data",
-          "url": "https://www.binance.com/en-UZ/price/kingboard-laminates-holdings-limited-derivatives",
-          "source": "Binance"
+          "title": "Kapolri Pastikan Situasi Aceh Aman dan Kondusif saat Milad ke-50 GAM",
+          "url": "https://mediahub.polri.go.id/en/image/detail/626390-kapolri-pastikan-situasi-aceh-aman-dan-kondusif-saat-milad-ke50-gam",
+          "source": "Media Hub | POLRI"
         },
         {
-          "title": "Kingboard Laminates Holdings Limited (Derivatives) (HK1888) to Indonesian Rupiah (IDR)",
-          "url": "https://www.binance.com/en-UZ/price/kingboard-laminates-holdings-limited-derivatives/IDR",
-          "source": "Binance"
+          "title": "Commemoration of the 50th Anniversary of the Free Aceh Movement",
+          "url": "https://www.antarafoto.com/view/2921571/commemoration-of-the-50th-anniversary-of-the-free-aceh-movement",
+          "source": "ANTARA Foto"
         },
         {
-          "title": "Kingboard Laminates Tokenized Stock Exchanges - Buy, Sell & Trade HK1888",
-          "url": "https://coincodex.com/crypto/kingboard-laminates-tokenized/exchanges/",
-          "source": "CoinCodex"
+          "title": "Message of Peace on the Half-Century Commemoration of the Free Aceh Movement",
+          "url": "https://www.kompas.id/artikel/message-of-peace-at-the-half-century-anniversary-of-the-aceh-independence-movement",
+          "source": "Kompas.id"
         }
       ]
     },
     {
-      "title": "roblox free roblox plus",
-      "published": "Fri, 4 Dec 2026 16:10:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "How to Get Free Roblox Plus",
-          "url": "https://games.gg/roblox/guides/how-to-get-free-roblox-plus/",
-          "source": "games.gg"
-        },
-        {
-          "title": "How to Get Free Roblox Plus",
-          "url": "https://beebom.com/how-to-get-free-roblox-plus/",
-          "source": "Beebom"
-        }
-      ]
-    },
-    {
-      "title": "bitcoin usd",
-      "published": "Fri, 4 Dec 2026 16:00:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Bitcoin hits two-year low over AI encryption fears",
-          "url": "https://www.bbc.com/news/articles/cw5y12262y5no",
-          "source": "BBC"
-        },
-        {
-          "title": "Stocks slip on Nvidia filing delay",
-          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
-          "source": "Reuters"
-        },
-        {
-          "title": "Bitcoin Falls Under $50,000 on Mounting Encryption-Security Concerns",
-          "url": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3",
-          "source": "WSJ"
-        }
-      ]
-    },
-    {
-      "title": "bitcoin price",
-      "published": "Fri, 4 Dec 2026 15:50:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Current price of Ethereum for Dec. 4, 2026",
-          "url": "https://fortune.com/article/price-of-ethereum-12-04-2026/",
-          "source": "Fortune"
-        },
-        {
-          "title": "ETH price range on Dec 4, 2026 at 9pm EST Prediction Market",
-          "url": "https://robinhood.com/us/en/prediction-markets/crypto/events/eth-price-range-on-dec-4-2026-at-9pm-est-dec-03-2026/",
-          "source": "Robinhood"
-        },
-        {
-          "title": "HYPE price on Dec 4, 2026 at 4pm EST Prediction Market",
-          "url": "https://robinhood.com/us/en/prediction-markets/crypto/events/hype-price-on-dec-4-2026-at-4pm-est-dec-03-2026/",
-          "source": "Robinhood"
-        }
-      ]
-    },
-    {
-      "title": "ut",
-      "published": "Fri, 4 Dec 2026 15:40:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "13 UT Faculty Members Receive NSF CAREER Awards",
-          "url": "https://news.utexas.edu/2026/12/04/thirteen-ut-faculty-members-receive-nsf-career-awards/",
-          "source": "UT News"
-        },
-        {
-          "title": "UT launches flu forecasting center with CDC support",
-          "url": "https://www.kvue.com/video/news/health/ut-flu-forecasting-center-cdc/269-12dfc8ea-ffeb-4306-92f0-95db909e33df",
-          "source": "KVUE"
-        },
-        {
-          "title": "New CDC-backed center at UT Austin aims to improve flu forecasting, save lives",
-          "url": "https://www.kvue.com/article/news/health/ut-austin-flu-forecasting-center/269-7df4d6d9-779e-49c3-9a7e-71aeb009a87b",
-          "source": "KVUE"
-        }
-      ]
-    },
-    {
-      "title": "harga btc",
-      "published": "Fri, 4 Dec 2026 15:10:00 -0800",
+      "title": "final tur dunia bwf",
+      "published": "Sat, 5 Dec 2026 00:00:00 -0800",
       "traffic": "500+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Isu Komputer Kuantum Tekan Bitcoin ke US$52.000, Ini Level Pentingnya",
-          "url": "https://www.bareksa.com/berita/kripto/2026-12-04/isu-komputer-kuantum-tekan-bitcoin-ke-us52000-ini-level-pentingnya",
-          "source": "Bareksa.com"
+          "title": "Tiwi Siapkan Performa Maksimal di World Tour Finals 2026",
+          "url": "https://cwibc.co.id/tiwi-world-tour-finals-2026",
+          "source": "cwibc.co.id"
         },
         {
-          "title": "Triggered by Cryptographic Vulnerability, Crypto Falls to Lowest Point in Two Years",
-          "url": "https://www.kompas.id/artikel/following-crypto-warning-crypto-collapses-to-its-lowest-in-two-years",
-          "source": "Kompas.id"
+          "title": "Hasil Drawing BWF World Tour Finals 2026: Indonesia di Grup Neraka",
+          "url": "https://www.cnnindonesia.com/olahraga/20261205103645-170-1435264/hasil-drawing-bwf-world-tour-finals-2026-indonesia-di-grup-neraka",
+          "source": "CNN Indonesia"
         },
         {
-          "title": "Musim Gugur Kripto Belum Usai",
-          "url": "https://insight.kontan.co.id/news/musim-gugur-kripto-belum-usai",
-          "source": "KONTAN"
-        }
-      ]
-    },
-    {
-      "title": "btc to usd",
-      "published": "Fri, 4 Dec 2026 15:00:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
-          "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
-          "source": "WSJ"
-        },
-        {
-          "title": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
-          "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-          "source": "CNBC"
-        },
-        {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq mixed as OpenAI report revives AI fears, soft jobs report surprises",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
-          "source": "Yahoo Finance"
+          "title": "Alwi Farhan siap tampil di Word Tour Finals 2026",
+          "url": "https://www.antaranews.com/berita/5898351/alwi-farhan-siap-tampil-di-word-tour-finals-2026",
+          "source": "ANTARA News"
         }
       ]
     }
