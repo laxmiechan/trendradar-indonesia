@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-11-29T11:48:52.999096+00:00",
-      "trends_updated_at": "2026-11-29T11:46:25.046105+00:00",
-      "total_trends": 10,
-      "news_count": 100,
-      "topics": [
-        {
-          "title": "borneo fc vs persik",
-          "traffic": "500+"
-        },
-        {
-          "title": "valencia vs osasuna",
-          "traffic": "100+"
-        },
-        {
-          "title": "clemson",
-          "traffic": "100+"
-        },
-        {
-          "title": "pemerintah",
-          "traffic": "2000+"
-        },
-        {
-          "title": "crystal palace vs hull city",
-          "traffic": "1000+"
-        },
-        {
-          "title": "hasil moto3 hari ini",
-          "traffic": "10000+"
-        },
-        {
-          "title": "hai phong vs viettel fc",
-          "traffic": "2000+"
-        },
-        {
-          "title": "ado vs utrecht",
-          "traffic": "500+"
-        },
-        {
-          "title": "udinese",
-          "traffic": "200+"
-        },
-        {
-          "title": "udinese vs fiorentina",
-          "traffic": "2000+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-11-29T20:23:42.290184+00:00",
       "trends_updated_at": "2026-11-29T20:21:49.657522+00:00",
       "total_trends": 10,
@@ -765,6 +717,54 @@
         },
         {
           "title": "machida zelvia vs fagiano okayama",
+          "traffic": "500+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-06T17:48:59.864147+00:00",
+      "trends_updated_at": "2026-12-06T17:46:34.407845+00:00",
+      "total_trends": 10,
+      "news_count": 41,
+      "topics": [
+        {
+          "title": "vinícius júnior",
+          "traffic": "200+"
+        },
+        {
+          "title": "copenhagen fc",
+          "traffic": "100+"
+        },
+        {
+          "title": "sporting gijon",
+          "traffic": "2000+"
+        },
+        {
+          "title": "arsenal f.c.",
+          "traffic": "200+"
+        },
+        {
+          "title": "carlos espí",
+          "traffic": "100+"
+        },
+        {
+          "title": "jan paul van hecke",
+          "traffic": "100+"
+        },
+        {
+          "title": "brest",
+          "traffic": "100+"
+        },
+        {
+          "title": "spurs",
+          "traffic": "200+"
+        },
+        {
+          "title": "estoril",
+          "traffic": "100+"
+        },
+        {
+          "title": "vfb stuttgart",
           "traffic": "500+"
         }
       ]
