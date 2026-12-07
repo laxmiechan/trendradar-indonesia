@@ -1,234 +1,224 @@
 {
-  "updated_at": "2026-12-06T17:46:34.407845+00:00",
+  "updated_at": "2026-12-07T00:03:53.681551+00:00",
   "total_trends": 10,
   "trends": [
     {
-      "title": "vinícius júnior",
-      "published": "Sun, 6 Dec 2026 09:30:00 -0800",
+      "title": "knicks vs wizards",
+      "published": "Sun, 6 Dec 2026 15:50:00 -0800",
       "traffic": "200+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Mbappé se exalta fora das quatro linhas: Vinícius merecia pênalti após choque com Unai Simón?",
-          "url": "https://www.goal.com/br/not%C3%ADcias/mbappe-se-exalta-fora-das-quatro-linhas-vinicius-merecia-penalti-apos-choque-com-unai-simon/blt0a2b01d6d1d6fbd3",
-          "source": "Goal.com"
-        },
-        {
-          "title": "Mbappé se exalta fora das quatro linhas: Vinícius merecia pênalti após choque com Unai Simón?",
-          "url": "https://twaslnews1.twaslnews.com/8982504/",
-          "source": "شبكة تواصل الإخبارية"
-        },
-        {
-          "title": "Mbappé se revolta à beira do campo: Vinícius merecia pênalti após choque com Unai Simón?",
-          "url": "https://www.goal.com/br/not%C3%ADcias/mbappe-se-revolta-a-beira-do-campo-vinicius-merecia-penalti-apos-choque-com-unai-simon/blt0a2b01d6d1d6fbd3",
-          "source": "Goal.com"
-        }
-      ]
-    },
-    {
-      "title": "copenhagen fc",
-      "published": "Sun, 6 Dec 2026 09:30:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Sebokeng’s Thapelo Maseko set to start for FC Copenhagen in Danish Superliga",
-          "url": "https://www.citizen.co.za/network-news/network-sport/2026/12/06/sebokengs-thapelo-maseko-set-to-start-for-fc-copenhagen-in-danish-superliga/",
-          "source": "The Citizen"
-        },
-        {
-          "title": "Sebokeng star expected to start for FC Copenhagen in Danish Superliga",
-          "url": "https://www.citizen.co.za/sedibeng-ster/sport/sport-sport/2026/12/06/sebokeng-star-expected-to-start-for-fc-copenhagen-in-danish-superliga/",
-          "source": "The Citizen"
-        },
-        {
-          "title": "Grizzlies vs. Trail Blazers (Dec 5, 2026) Live Score",
-          "url": "https://www.espn.com/nba/odds/_/gameId/401909453",
-          "source": "ESPN"
-        }
-      ]
-    },
-    {
-      "title": "sporting gijon",
-      "published": "Sun, 6 Dec 2026 09:30:00 -0800",
-      "traffic": "2000+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Grizzlies vs. Trail Blazers (Dec 5, 2026) Live Score",
-          "url": "https://www.espn.com/nba/odds/_/gameId/401909453",
-          "source": "ESPN"
-        },
-        {
-          "title": "Celtics 117-103 Pistons (Dec 5, 2026) Final Score",
-          "url": "https://www.espn.com/nba/game/_/gameId/401909452/celtics-pistons",
-          "source": "ESPN"
-        },
-        {
-          "title": "Spurs vs. Mavericks (Dec 4, 2026) Live Score",
-          "url": "https://www.espn.com/nba/game?gameId=401909451",
-          "source": "ESPN"
-        }
-      ]
-    },
-    {
-      "title": "arsenal f.c.",
-      "published": "Sun, 6 Dec 2026 09:20:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Tottenham Hotspur vs Arsenal: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c820qgwwkp40t",
-          "source": "BBC"
-        },
-        {
-          "title": "Spurs vs Arsenal | Every word of Roberto De Zerbi’s pre-match press conference",
-          "url": "https://www.tottenhamhotspur.com/news/1270044/spurs-vs-arsenal-every-word-of-roberto-de-zerbis-pre-match-press-conference",
-          "source": "Tottenham Hotspur"
-        },
-        {
-          "title": "'Like a signal of destiny!' - Roberto De Zerbi recalls 3-0 derby win and backs Tottenham fans before Arsenal",
-          "url": "https://www.goal.com/en-ca/news/roberto-de-zerbi-tottenham-arsenal-north-london-derby-fans/bltf3cf323a03363080",
-          "source": "Goal.com"
-        }
-      ]
-    },
-    {
-      "title": "carlos espí",
-      "published": "Sun, 6 Dec 2026 09:20:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Heri Frade, tras la ocasión de que dispuso Espí para haberse llevado la victoria en San Mamés en el último segundo: \"El pobre no puede ser el héroe del cuento todos los días\"",
-          "url": "https://www.cope.es/programas/tiempo-de-juego/audios/heri-frade-ocasion-dispuso-espi-haberse-llevado-victoria-san-mames-ultimo-segundo-pobre-no-heroe-cuento-todos-dias-20261206_3489154.html",
-          "source": "COPE"
-        },
-        {
-          "title": "Athletic Club 1-1 Real Madrid: resume, goles y resultado",
-          "url": "https://as.com/futbol/primera/athletic-club-real-madrid-hoy-en-directo-ultima-hora-del-partido-de-laliga-ea-sports-en-vivo-f202612-d/",
-          "source": "Diario AS"
-        },
-        {
-          "title": "Bellingham vuelve al once y Mbappé es suplente en San Mamés",
-          "url": "https://es-us.noticias.yahoo.com/deportes/bellingham-vuelve-once-mbapp%C3%A9-suplente-151317497.html",
-          "source": "Yahoo"
-        }
-      ]
-    },
-    {
-      "title": "jan paul van hecke",
-      "published": "Sun, 6 Dec 2026 09:20:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Tottenham Hotspur: The James Maddison problem as tinkerman De Zerbi struggles for fix",
-          "url": "https://www.bbc.com/sport/football/articles/c623jrn9k9gjo",
-          "source": "BBC"
-        },
-        {
-          "title": "Licensable picture: Premier League - Tottenham Hotspur v Fulham",
-          "url": "https://www.reutersconnect.com/item/premier-league-tottenham-hotspur-v-fulham/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQzMxTzQ3N1o",
+          "title": "Licensable picture: NBA: Washington Wizards at New York Knicks",
+          "url": "https://www.reutersconnect.com/item/nba-washington-wizards-at-new-york-knicks/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1MzEwNTM",
           "source": "Reuters Connect"
         },
         {
-          "title": "Bergvall grabs equalizer as Tottenham recovers to draw 1-1 with Fulham in Premier League",
-          "url": "https://www.kcau9.com/sports/ap-sports/ap-bergvall-grabs-equalizer-as-tottenham-recovers-to-draw-1-1-with-fulham-in-premier-league/",
-          "source": "KCAU 9 News"
+          "title": "With Deandre Ayton out because of an illness, Adam …",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/06/with-deandre-ayton-out-because-of-an-illness-adam/93120373007/",
+          "source": "HoopsHype"
+        },
+        {
+          "title": "OG Anunoby (hamstring) downgraded to out Sunday",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-06/og-anunoby-hamstring-downgraded-to-out-sunday",
+          "source": "NBC Sports"
         }
       ]
     },
     {
-      "title": "brest",
-      "published": "Sun, 6 Dec 2026 09:20:00 -0800",
+      "title": "marco palestra",
+      "published": "Sun, 6 Dec 2026 15:50:00 -0800",
       "traffic": "100+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Crise à Rennes : les ultras montent d’un ton",
-          "url": "https://www.sport.fr/football/crise-a-rennes-les-ultras-montent-dun-ton-1508692.shtm",
-          "source": "Sport.fr"
+          "title": "Chelsea, è Palestra show! Demolisce Barcola e si becca la standing ovation. Xabi Alonso: \"Ha la testa giusta\"",
+          "url": "https://www.gazzetta.it/Calcio/Premier-League/05-12-2026/palestra-chelsea-liverpool-standing-ovation-xabi-alonso.shtml",
+          "source": "La Gazzetta dello Sport"
         },
         {
-          "title": "La splendide reprise de volée d’Estéban Lepaul, qui a totalement relancé Rennes dans le derby breton face à Brest, à retrouver en vidéo",
-          "url": "https://www.letelegramme.fr/sports/football/stade-rennais/la-splendide-reprise-de-volee-desteban-lepaul-qui-a-totalement-relance-rennes-dans-le-derby-breton-face-a-brest-a-retrouver-en-video-7173658.php",
-          "source": "Le Télégramme"
+          "title": "Manchester United, goleada dopo il caos. Tris Chelsea al Liverpool, 3-3 Aston Villa da brividi",
+          "url": "https://www.tuttosport.com/news/calcio/calcio-estero/premier-league/2026/12/05-153063413/manchester_united_goleada_dopo_il_caos_tris_chelsea_al_liverpool_3-3_aston_villa_da_brividi",
+          "source": "Tuttosport"
         },
         {
-          "title": "SRFC / SB29 : LE MATCH CENTER !",
-          "url": "https://www.staderennais.com/actualites/ligue-1-mcdonalds/srfc-sb29-le-match-center",
-          "source": "Stade Rennais F.C."
+          "title": "Chelsea, il Liverpool crolla: 3-0 e sesta gara interna senza ko",
+          "url": "https://www.diretta.it/news/premier-league-il-chelsea-travolge-il-liverpool-in-dieci-barcola-espulso/4dJvmO0k/",
+          "source": "Diretta"
         }
       ]
     },
     {
-      "title": "spurs",
-      "published": "Sun, 6 Dec 2026 09:10:00 -0800",
+      "title": "thunder vs lakers",
+      "published": "Sun, 6 Dec 2026 15:40:00 -0800",
       "traffic": "200+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Winners and Losers From the NBA Cup Quarterfinals",
-          "url": "https://www.si.com/nba/winners-and-losers-from-nba-cup-quarterfinals",
-          "source": "Sports Illustrated"
+          "title": "Lakers Face Injury-Hit Thunder in Oklahoma City Showdown",
+          "url": "https://cwibc.co.id/en/lakers-thunder-oklahoma-showdown",
+          "source": "cwibc.co.id"
         },
         {
-          "title": "Starting 5: Semifinal bound & Sunday showdowns",
-          "url": "https://www.nba.com/news/starting-5-december-6-2026",
-          "source": "NBA.com"
+          "title": "Polymarket Bonus Code WSN: $25 Bonus for Lakers vs. Thunder (December 6)",
+          "url": "https://www.wsn.com/promos/polymarket-bonus-code-nba-lakers-vs-thunder-12-06-2026/",
+          "source": "WSN.com"
         },
         {
-          "title": "Spurs Cup Schedule Released: Walkin' In Memphis, One Win From Title Game",
-          "url": "https://sports.yahoo.com/nba/articles/spurs-cup-schedule-released-walkin-155745524.html",
-          "source": "Yahoo Sports"
+          "title": "Matisse Thybulle And Lakers Play Thunder On Dec. 6",
+          "url": "https://www.fanduel.com/research/nba/player-news/game-updates/matisse-thybulle-and-lakers-play-thunder-on-december-6-2026",
+          "source": "FanDuel"
         }
       ]
     },
     {
-      "title": "estoril",
-      "published": "Sun, 6 Dec 2026 09:00:00 -0800",
+      "title": "cuaca hari ini",
+      "published": "Sun, 6 Dec 2026 15:30:00 -0800",
+      "traffic": "1000+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Cuaca Kepri Senin ini: Tanjungpinang potensi hujan, Batam berawan",
+          "url": "https://kepri.antaranews.com/berita/276463/cuaca-kepri-senin-ini-tanjungpinang-potensi-hujan-batam-berawan",
+          "source": "ANTARA News Kepri"
+        },
+        {
+          "title": "Kepri Berpotensi Hujan, Gelombang Laut Natuna hingga Lingga Capai 1,7 Meter",
+          "url": "https://batam.inews.id/read/734780/kepri-berpotensi-hujan-gelombang-laut-natuna-hingga-lingga-capai-17-meter",
+          "source": "iNews.ID"
+        },
+        {
+          "title": "BMKG Prediksi Hujan Siang Hari di Tanjungpinang dan Bintan",
+          "url": "https://rri.co.id/tanjungpinang/regional/2957101/bmkg-prediksi-hujan-siang-hari-di-tanjungpinang-dan-bintan",
+          "source": "RRI.co.id"
+        }
+      ]
+    },
+    {
+      "title": "hujan",
+      "published": "Sun, 6 Dec 2026 15:30:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Cuaca Hari Ini: Sebagian Jakarta Diprediksi Hujan Ringan - kumparan.com",
+          "url": "https://kumparan.com/kumparannews/cuaca-hari-ini-sebagian-jakarta-diprediksi-hujan-ringan-28i12Cg4Lsj",
+          "source": "kumparan"
+        },
+        {
+          "title": "Peringatan Dini BMKG: Jakarta Berpotensi Hujan Lebat Disertai Petir Dini Hari Ini, Mulai Pukul 03.56 WIB",
+          "url": "https://databoks.katadata.co.id/lingkungan/statistik/3deada81a554582/peringatan-dini-bmkg-jakarta-berpotensi-hujan-lebat-disertai-petir-dini-hari-ini-mulai-pukul-03-56-wib",
+          "source": "Databoks"
+        },
+        {
+          "title": "Sedia payung, sebagian Jakarta bakal hujan hari ini",
+          "url": "https://www.antaranews.com/berita/5901547/sedia-payung-sebagian-jakarta-bakal-hujan-hari-ini",
+          "source": "ANTARA News"
+        }
+      ]
+    },
+    {
+      "title": "persipura jayapura",
+      "published": "Sun, 6 Dec 2026 15:20:00 -0800",
+      "traffic": "1000+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Deltras FC drew against Persipura",
+          "url": "https://www.antarafoto.com/view/2923603/deltras-fc-drew-against-persipura",
+          "source": "ANTARA Foto"
+        },
+        {
+          "title": "Waspada Kejutan The Lobster",
+          "url": "https://cenderawasihpos.jawapos.com/olahraga/persipura/06/12/2026/waspada-kejutan-the-lobster/",
+          "source": "CenderawasihPos"
+        },
+        {
+          "title": "Bekal Positif Mutiara Hitam Jelang Bentrok Panas Kontra Deltras",
+          "url": "https://www.kompasiana.com/erenzhpulalo9589/6b1230cfc925c45f902740d2/bekal-positif-mutiara-hitam-jelang-bentrok-panas-kontra-deltras",
+          "source": "Kompasiana.com"
+        }
+      ]
+    },
+    {
+      "title": "river plate",
+      "published": "Sun, 6 Dec 2026 15:20:00 -0800",
       "traffic": "100+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Estoril-Vitória, domingo: o Vitória ganhou 3 dos últimos 5 duelos",
-          "url": "https://www.tufutbolero.com/pt/noticias/estoril-vitoria-domingo-o-vitoria-ganhou-3-dos-ultimos-5-e4a6e9",
-          "source": "Tu Futbolero"
+          "title": "Ponzio lo bancó y Driussi se tomó revancha contra Independiente",
+          "url": "https://onefootball.com/es/noticias/ponzio-lo-banco-y-driussi-se-tomo-revancha-contra-independiente-43911788",
+          "source": "OneFootball"
         },
         {
-          "title": "Tiago Margarido: “Temos de estar inspirados”",
-          "url": "https://vitoriasc.pt/2026/12/05/tiago-margarido-temos-de-estar-inspirados/",
-          "source": "Vitória Sport Clube"
+          "title": "¡Golazo de River! ¡Explota el Monumental! Driussi cierra la pinza y pone el 1-0",
+          "url": "https://www.tudn.com/futbol/argentina-primera/golazo-de-river-explota-el-monumental-driussi-cierra-la-pinza-y-pone-el-1-0-video",
+          "source": "TUDN"
         },
         {
-          "title": "Odds e linhas Estoril x Vitoria Guimaraes",
-          "url": "https://m.dongqiudi.com/pt/odds/54506855",
-          "source": "懂球帝"
+          "title": "Ángel Correa y una noche soñada: póker en el Monumental y la particularidad con Independiente",
+          "url": "https://lapaginamillonaria.com/torneo-clausura/angel-correa-y-una-noche-sonada-poker-en-el-monumental-y-la-particularidad-con-independiente",
+          "source": "La Página Millonaria"
         }
       ]
     },
     {
-      "title": "vfb stuttgart",
-      "published": "Sun, 6 Dec 2026 08:50:00 -0800",
-      "traffic": "500+",
+      "title": "jadwal krl",
+      "published": "Sun, 6 Dec 2026 15:00:00 -0800",
+      "traffic": "100+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Liveticker | SV Elversberg - VfB Stuttgart 2:0 | 12. Spieltag | Bundesliga 2026/27",
-          "url": "https://www.kicker.at/elversberg-gegen-stuttgart-2026-bundesliga-5226916/ticker",
-          "source": "kicker"
+          "title": "Jadwal KRL Jogja-Solo pada 4, 5, dan 6 Desember 2026 dari Tugu ke Palur",
+          "url": "https://money.kompas.com/read/2026/12/04/064405826/jadwal-krl-jogja-solo-pada-4-5-dan-6-desember-2026-dari-tugu-ke-palur",
+          "source": "Kompas.com"
         },
         {
-          "title": "Riesenslalom in Beaver Creek: Gibt es am Abend eine Schweizer Party?",
-          "url": "https://www.20min.ch/story/riesen-beaver-creek-gibt-es-eine-schweizer-party-stimme-jetzt-ab-103679909",
-          "source": "20 Minuten"
+          "title": "Jadwal KRL Jogja-Solo Pekan Ini 30 November-6 Desember 2026",
+          "url": "https://www.detik.com/jogja/bisnis/d-8775144/jadwal-krl-jogja-solo-pekan-ini-30-november-6-desember-2026",
+          "source": "detikcom"
         },
         {
-          "title": "VfB Stuttgart bei der SV Elversberg: Im kleinsten Stadion – der VfB steht unter großem Ergebnisdruck",
-          "url": "https://www.swp.de/sport/vfb-stuttgart-bei-der-sv-elversberg-im-kleinsten-stadion-der-vfb-steht-unter-grossem-ergebnisdruck-79817204.html",
-          "source": "swp.de"
+          "title": "KRL Solo Jogja Layani 13 Perjalanan pada 7 hingga 13 Desember 2026",
+          "url": "https://bsinews.id/jadwal-krl-solo-jogja-desember-2026",
+          "source": "bsinews.id"
+        }
+      ]
+    },
+    {
+      "title": "troy parrott",
+      "published": "Sun, 6 Dec 2026 14:50:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Five Late Late Toy Show talking points, from sports star surprises to a Cork boy’s epic shout-out",
+          "url": "https://www.irishexaminer.com/lifestyle/artsandculture/arid-41946777.html",
+          "source": "Irish Examiner"
+        },
+        {
+          "title": "Children left speechless as football’s Troy Parrott surprises them",
+          "url": "https://www.thetimes.com/world/ireland-world/article/troy-parrott-late-late-toy-show-patrick-kielty-rte-christmas-special-0vsdnjm8p",
+          "source": "The Times"
+        },
+        {
+          "title": "Watch: Katie Taylor delivers knockout Toy Show surprise",
+          "url": "https://www.rte.ie/entertainment/2026/1204/1601771-watch-katie-taylor-delivers-knockout-toy-show-surprise/",
+          "source": "RTE.ie"
+        }
+      ]
+    },
+    {
+      "title": "dani ceballos",
+      "published": "Sun, 6 Dec 2026 14:50:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Diario de Sevilla ve necesaria la pausa de Ceballos para relanzar al Betis",
+          "url": "https://www.futbolfantasy.com/champions/noticias/156218-diario-de-sevilla-ve-necesaria-la-pausa-de-ceballos-para-relanzar-al-betis",
+          "source": "FútbolFantasy"
         }
       ]
     }

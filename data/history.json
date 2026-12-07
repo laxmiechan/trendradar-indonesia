@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-11-29T20:23:42.290184+00:00",
-      "trends_updated_at": "2026-11-29T20:21:49.657522+00:00",
-      "total_trends": 10,
-      "news_count": 47,
-      "topics": [
-        {
-          "title": "randal kolo muani",
-          "traffic": "200+"
-        },
-        {
-          "title": "union saint-gilloise vs gent",
-          "traffic": "200+"
-        },
-        {
-          "title": "lyon",
-          "traffic": "200+"
-        },
-        {
-          "title": "como vs",
-          "traffic": "100+"
-        },
-        {
-          "title": "como",
-          "traffic": "1000+"
-        },
-        {
-          "title": "porto vs sporting cp",
-          "traffic": "200+"
-        },
-        {
-          "title": "polres malang",
-          "traffic": "500+"
-        },
-        {
-          "title": "klasemen as roma vs monza",
-          "traffic": "2000+"
-        },
-        {
-          "title": "ramalan shio hari ini",
-          "traffic": "200+"
-        },
-        {
-          "title": "gustavo varela",
-          "traffic": "100+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-11-30T02:11:24.983313+00:00",
       "trends_updated_at": "2026-11-30T02:08:39.474725+00:00",
       "total_trends": 10,
@@ -766,6 +718,54 @@
         {
           "title": "vfb stuttgart",
           "traffic": "500+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-07T00:06:28.888900+00:00",
+      "trends_updated_at": "2026-12-07T00:03:53.681551+00:00",
+      "total_trends": 10,
+      "news_count": 41,
+      "topics": [
+        {
+          "title": "knicks vs wizards",
+          "traffic": "200+"
+        },
+        {
+          "title": "marco palestra",
+          "traffic": "100+"
+        },
+        {
+          "title": "thunder vs lakers",
+          "traffic": "200+"
+        },
+        {
+          "title": "cuaca hari ini",
+          "traffic": "1000+"
+        },
+        {
+          "title": "hujan",
+          "traffic": "200+"
+        },
+        {
+          "title": "persipura jayapura",
+          "traffic": "1000+"
+        },
+        {
+          "title": "river plate",
+          "traffic": "100+"
+        },
+        {
+          "title": "jadwal krl",
+          "traffic": "100+"
+        },
+        {
+          "title": "troy parrott",
+          "traffic": "200+"
+        },
+        {
+          "title": "dani ceballos",
+          "traffic": "200+"
         }
       ]
     }
