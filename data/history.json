@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-11-30T12:11:52.288321+00:00",
-      "trends_updated_at": "2026-11-30T12:09:46.043570+00:00",
-      "total_trends": 10,
-      "news_count": 7,
-      "topics": [
-        {
-          "title": "cpns kemendikdasmen",
-          "traffic": "100+"
-        },
-        {
-          "title": "marselino ferdinan",
-          "traffic": "200+"
-        },
-        {
-          "title": "benjamin netanyahu",
-          "traffic": "500+"
-        },
-        {
-          "title": "peristiwa",
-          "traffic": "200+"
-        },
-        {
-          "title": "bmkg",
-          "traffic": "1000+"
-        },
-        {
-          "title": "juara race motogp valencia",
-          "traffic": "500+"
-        },
-        {
-          "title": "rcd espanyol",
-          "traffic": "100+"
-        },
-        {
-          "title": "norse atlantic airways",
-          "traffic": "100+"
-        },
-        {
-          "title": "ajudan",
-          "traffic": "200+"
-        },
-        {
-          "title": "yaqut cholil qoumas",
-          "traffic": "200+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-01T03:01:21.865982+00:00",
       "trends_updated_at": "2026-12-01T02:59:35.836438+00:00",
       "total_trends": 10,
@@ -766,6 +718,54 @@
         {
           "title": "robot",
           "traffic": "200+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-07T21:44:36.130941+00:00",
+      "trends_updated_at": "2026-12-07T21:42:32.681837+00:00",
+      "total_trends": 10,
+      "news_count": 41,
+      "topics": [
+        {
+          "title": "hibernian vs rangers",
+          "traffic": "200+"
+        },
+        {
+          "title": "klasemen al-hilal vs al ain",
+          "traffic": "5000+"
+        },
+        {
+          "title": "1",
+          "traffic": "100+"
+        },
+        {
+          "title": "fa cup",
+          "traffic": "200+"
+        },
+        {
+          "title": "almere city",
+          "traffic": "200+"
+        },
+        {
+          "title": "viborg vs sonderjyske",
+          "traffic": "500+"
+        },
+        {
+          "title": "sevilla vs málaga",
+          "traffic": "5000+"
+        },
+        {
+          "title": "rangers",
+          "traffic": "200+"
+        },
+        {
+          "title": "rans nusantara vs barito putera",
+          "traffic": "1000+"
+        },
+        {
+          "title": "al sadd vs al-quwa al-jawiya",
+          "traffic": "1000+"
         }
       ]
     }
