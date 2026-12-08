@@ -768,6 +768,54 @@
           "traffic": "200+"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-08T19:44:54.245587+00:00",
+      "trends_updated_at": "2026-12-08T19:42:56.682658+00:00",
+      "total_trends": 10,
+      "news_count": 24,
+      "topics": [
+        {
+          "title": "carlos romero",
+          "traffic": "200+"
+        },
+        {
+          "title": "ayyoub bouaddi",
+          "traffic": "100+"
+        },
+        {
+          "title": "roma vs sporting cp",
+          "traffic": "1000+"
+        },
+        {
+          "title": "veljko simić",
+          "traffic": "100+"
+        },
+        {
+          "title": "man utd vs leipzig",
+          "traffic": "10000+"
+        },
+        {
+          "title": "ucl",
+          "traffic": "10000+"
+        },
+        {
+          "title": "bayern vs slavia praha",
+          "traffic": "2000+"
+        },
+        {
+          "title": "al-gharafa vs al-nassr standings",
+          "traffic": "1000+"
+        },
+        {
+          "title": "al ahli",
+          "traffic": "500+"
+        },
+        {
+          "title": "villarreal",
+          "traffic": "2000+"
+        }
+      ]
     }
   ]
 }
