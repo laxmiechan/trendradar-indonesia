@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-02T16:44:43.426076+00:00",
-      "trends_updated_at": "2026-12-02T16:42:21.602946+00:00",
-      "total_trends": 10,
-      "news_count": 100,
-      "topics": [
-        {
-          "title": "kaiserslautern vs freiburg",
-          "traffic": "200+"
-        },
-        {
-          "title": "leverkusen vs leipzig",
-          "traffic": "2000+"
-        },
-        {
-          "title": "aftermath",
-          "traffic": "200+"
-        },
-        {
-          "title": "barcelona vs atm",
-          "traffic": "100+"
-        },
-        {
-          "title": "kartye",
-          "traffic": "100+"
-        },
-        {
-          "title": "city vs leeds",
-          "traffic": "100+"
-        },
-        {
-          "title": "persipura jayapura",
-          "traffic": "200+"
-        },
-        {
-          "title": "hermanto tanoko",
-          "traffic": "100+"
-        },
-        {
-          "title": "youtube music recap",
-          "traffic": "200+"
-        },
-        {
-          "title": "chef juna",
-          "traffic": "100+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-03T06:05:19.611345+00:00",
       "trends_updated_at": "2026-12-03T06:02:45.142466+00:00",
       "total_trends": 10,
@@ -814,6 +766,54 @@
         {
           "title": "saham buat",
           "traffic": "200+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-09T18:49:12.953141+00:00",
+      "trends_updated_at": "2026-12-09T18:46:38.358403+00:00",
+      "total_trends": 10,
+      "news_count": 24,
+      "topics": [
+        {
+          "title": "tradingview",
+          "traffic": "200+"
+        },
+        {
+          "title": "sctv",
+          "traffic": "200+"
+        },
+        {
+          "title": "como",
+          "traffic": "2000+"
+        },
+        {
+          "title": "gempa hari ini",
+          "traffic": "20000+"
+        },
+        {
+          "title": "gempa",
+          "traffic": "5000+"
+        },
+        {
+          "title": "bmkg hari ini",
+          "traffic": "5000+"
+        },
+        {
+          "title": "bmkg",
+          "traffic": "5000+"
+        },
+        {
+          "title": "info gempa hari ini",
+          "traffic": "1000+"
+        },
+        {
+          "title": "bmkg gempa",
+          "traffic": "1000+"
+        },
+        {
+          "title": "gempa 10 desember 2026",
+          "traffic": "500+"
         }
       ]
     }
