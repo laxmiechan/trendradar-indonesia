@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-01T20:50:38.281517+00:00",
-      "trends_updated_at": "2026-12-01T20:48:08.142841+00:00",
-      "total_trends": 10,
-      "news_count": 26,
-      "topics": [
-        {
-          "title": "numancia vs bilbao",
-          "traffic": "200+"
-        },
-        {
-          "title": "copa italia",
-          "traffic": "100+"
-        },
-        {
-          "title": "bilbao",
-          "traffic": "100+"
-        },
-        {
-          "title": "alaves",
-          "traffic": "200+"
-        },
-        {
-          "title": "munchen",
-          "traffic": "200+"
-        },
-        {
-          "title": "nathan tjoe-a-on",
-          "traffic": "100+"
-        },
-        {
-          "title": "bayern munich",
-          "traffic": "100+"
-        },
-        {
-          "title": "hujan deras",
-          "traffic": "100+"
-        },
-        {
-          "title": "extremadura vs betis",
-          "traffic": "2000+"
-        },
-        {
-          "title": "ce europa vs rayo",
-          "traffic": "1000+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-02T16:44:43.426076+00:00",
       "trends_updated_at": "2026-12-02T16:42:21.602946+00:00",
       "total_trends": 10,
@@ -814,6 +766,54 @@
         {
           "title": "villarreal",
           "traffic": "2000+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-09T04:42:11.651693+00:00",
+      "trends_updated_at": "2026-12-09T04:39:57.709103+00:00",
+      "total_trends": 10,
+      "news_count": 24,
+      "topics": [
+        {
+          "title": "rupiah indonesia",
+          "traffic": "200+"
+        },
+        {
+          "title": "ratu prabu energi",
+          "traffic": "100+"
+        },
+        {
+          "title": "marc-andré ter stegen",
+          "traffic": "200+"
+        },
+        {
+          "title": "ruud gullit",
+          "traffic": "200+"
+        },
+        {
+          "title": "aus vs nz",
+          "traffic": "100+"
+        },
+        {
+          "title": "upah minimum di indonesia",
+          "traffic": "1000+"
+        },
+        {
+          "title": "dewan pertimbangan presiden republik indonesia",
+          "traffic": "500+"
+        },
+        {
+          "title": "dudut",
+          "traffic": "200+"
+        },
+        {
+          "title": "pagi pagi ambyar",
+          "traffic": "500+"
+        },
+        {
+          "title": "saham buat",
+          "traffic": "200+"
         }
       ]
     }
