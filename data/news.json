@@ -1,176 +1,239 @@
 {
-  "updated_at": "2026-12-08T19:42:56.760829+00:00",
-  "fetched_at": "2026-12-08T19:42:56.760829+00:00",
-  "latest_seen_at": "2026-12-08T17:15:00+00:00",
+  "updated_at": "2026-12-10T08:10:05.523061+00:00",
+  "fetched_at": "2026-12-10T08:10:05.523061+00:00",
+  "latest_seen_at": "2026-12-09T23:45:00+00:00",
   "search_window_hours": 24,
-  "total_news": 24,
+  "total_news": 33,
   "articles": [
     {
-      "title": "Hasil Super League : Laga Terhenti Satu Jam , Isenmulang Hajar Persija",
-      "url": "https://www.cnnindonesia.com/olahraga/20261208221743-142-1436542/hasil-super-league-laga-terhenti-satu-jam-isenmulang-hajar-persija",
-      "source": "cnnindonesia.com",
-      "published": "20261208T171500Z",
+      "title": "Lumat Arsenal , Real Madrid Lolos 16 Besar Liga Champions",
+      "url": "https://www.liputan6.com/bola/read/8351626/lumat-arsenal-real-madrid-lolos-16-besar-liga-champions",
+      "source": "liputan6.com",
+      "published": "20261209T234500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Pramono : 20 SLB di Jakarta Digratiskan Mulai 2027",
-      "url": "https://www.cnnindonesia.com/nasional/20261208131348-20-1436269/pramono-20-slb-di-jakarta-digratiskan-mulai-2027",
-      "source": "cnnindonesia.com",
-      "published": "20261208T171500Z",
+      "title": "Wapres BJ Habibie dan 71 Hari yang Mengantarnya ke Kursi Presiden",
+      "url": "https://www.liputan6.com/news/read/8351257/wapres-bj-habibie-dan-71-hari-yang-mengantarnya-ke-kursi-presiden",
+      "source": "liputan6.com",
+      "published": "20261209T234500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Hasil hari pertama kategori putri dalam Kejurnas 3x3 2026",
-      "url": "https://www.antaranews.com/berita/5908303/hasil-hari-pertama-kategori-putri-dalam-kejurnas-3x3-2026",
-      "source": "antaranews.com",
-      "published": "20261208T171500Z",
+      "title": "5 Tahun UU TPKS , Kasus Kekerasan Perempuan Masih Tinggi",
+      "url": "https://www.liputan6.com/news/read/8351635/5-tahun-uu-tpks-kasus-kekerasan-perempuan-masih-tinggi",
+      "source": "liputan6.com",
+      "published": "20261209T234500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Legislator dorong perbukuan jadi agenda nasional lewat revisi UU",
-      "url": "https://www.antaranews.com/berita/5908323/legislator-dorong-perbukuan-jadi-agenda-nasional-lewat-revisi-uu",
-      "source": "antaranews.com",
-      "published": "20261208T171500Z",
+      "title": "Revitalisasi 100 Ribu Sekolah Dimulai Januari 2027 , Mendikdasmen : Rp14 Triliun Siap Disalurkan",
+      "url": "https://www.jpnn.com/news/revitalisasi-100-ribu-sekolah-dimulai-januari-2027-mendikdasmen-rp14-triliun-siap-disalurkan",
+      "source": "jpnn.com",
+      "published": "20261209T234500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Alwi Farhan Mau Kuras Tenaga sampai Habis di World Tour Finals 2026",
-      "url": "https://www.cnnindonesia.com/olahraga/20261208171829-170-1436438/alwi-farhan-mau-kuras-tenaga-sampai-habis-di-world-tour-finals-2026",
-      "source": "cnnindonesia.com",
-      "published": "20261208T171500Z",
+      "title": "Ajak Masyarakat Kurangi Limbah Plastik , Pegadaian Hadirkan Circular Eco Hub",
+      "url": "https://www.jpnn.com/news/ajak-masyarakat-kurangi-limbah-plastik-pegadaian-hadirkan-circular-eco-hub",
+      "source": "jpnn.com",
+      "published": "20261209T234500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Pameran Out of Nusantara : Perjumpaan seni rupa dan temuan arkeologis",
-      "url": "https://www.antaranews.com/berita/5908335/pameran-out-of-nusantara-perjumpaan-seni-rupa-dan-temuan-arkeologis",
-      "source": "antaranews.com",
-      "published": "20261208T171500Z",
+      "title": "Innalillahi , Arul Power Metal Meninggal Dunia",
+      "url": "https://www.jpnn.com/news/innalillahi-arul-power-metal-meninggal-dunia",
+      "source": "jpnn.com",
+      "published": "20261209T234500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Wamentan sebut 4 kesepakatan bersama importir jaga pasokan kedelai",
-      "url": "https://www.antaranews.com/berita/5908343/wamentan-sebut-4-kesepakatan-bersama-importir-jaga-pasokan-kedelai",
-      "source": "antaranews.com",
-      "published": "20261208T171500Z",
+      "title": "Menteri Menyinggung soal Gaji , PPPK Paruh Waktu Siap - siap Saja Terkena Kebijakan Redistribusi",
+      "url": "https://www.jpnn.com/news/menteri-menyinggung-soal-gaji-pppk-paruh-waktu-siap-siap-saja-terkena-kebijakan-redistribusi",
+      "source": "jpnn.com",
+      "published": "20261209T234500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Menhub sebut RI bersiap pemilihan kembali Anggota Dewan IMO di 2027",
-      "url": "https://www.antaranews.com/berita/5908315/menhub-sebut-ri-bersiap-pemilihan-kembali-anggota-dewan-imo-di-2027",
-      "source": "antaranews.com",
-      "published": "20261208T171500Z",
+      "title": "Pengakuan Sha Ine Febriyanti Usai Bintangi Film Secrets , Sisakan After Taster Luar Biasa",
+      "url": "https://www.liputan6.com/showbiz/read/8351296/pengakuan-sha-ine-febriyanti-usai-bintangi-film-secrets-sisakan-after-taster-luar-biasa",
+      "source": "liputan6.com",
+      "published": "20261209T234500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Viral , Langit Osaka Berubah Ungu Disertai Suara Dentuman",
-      "url": "https://www.cnnindonesia.com/internasional/20261208120302-117-1436235/viral-langit-osaka-berubah-ungu-disertai-suara-dentuman",
-      "source": "cnnindonesia.com",
-      "published": "20261208T171500Z",
+      "title": "DPRD DKI Angkat Topi Atas Penambahan 5 Bus Samling",
+      "url": "https://www.jpnn.com/news/dprd-dki-angkat-topi-atas-penambahan-5-bus-samling",
+      "source": "jpnn.com",
+      "published": "20261209T234500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Kumham Imipas tetapkan rapat rutin per 2 bulan dengan kementerian",
-      "url": "https://www.antaranews.com/berita/5908359/kumham-imipas-tetapkan-rapat-rutin-per-2-bulan-dengan-kementerian",
-      "source": "antaranews.com",
-      "published": "20261208T171500Z",
+      "title": "Hilal Sugiono Jadi Wapres",
+      "url": "https://www.jpnn.com/news/hilal-sugiono-jadi-wapres",
+      "source": "jpnn.com",
+      "published": "20261209T234500Z",
       "language": "Indonesian"
     },
     {
-      "title": "KemenHAM siapkan standar internasional untuk perkuat peradilan anak",
-      "url": "https://www.antaranews.com/berita/5908295/kemenham-siapkan-standar-internasional-untuk-perkuat-peradilan-anak",
-      "source": "antaranews.com",
-      "published": "20261208T171500Z",
+      "title": "Jadwal Lengkap KA Bandara YIA 10 Desember 2026",
+      "url": "https://jogjapolitan.harianjogja.com/r-1281942/jadwal-lengkap-ka-bandara-yia-10-desember-2026",
+      "source": "jogjapolitan.harianjogja.com",
+      "published": "20261209T234500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Janice bawa nama Indonesia di tengah rekor penonton tenis Filipina",
-      "url": "https://www.antaranews.com/berita/5908311/janice-bawa-nama-indonesia-di-tengah-rekor-penonton-tenis-filipina",
-      "source": "antaranews.com",
-      "published": "20261208T171500Z",
+      "title": "Hotman Paris Protes Kelengkapan Berkas Kasus Pembunuhan Silva",
+      "url": "https://www.liputan6.com/regional/read/8351630/hotman-paris-protes-kelengkapan-berkas-kasus-pembunuhan-silva",
+      "source": "liputan6.com",
+      "published": "20261209T234500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Momen Warga New Jersey Nyalakan Lilin Untuk Kasus Pembunuhan Koki",
-      "url": "https://www.cnnindonesia.com/internasional/20261208142245-139-1436319/momen-warga-new-jersey-nyalakan-lilin-untuk-kasus-pembunuhan-koki",
-      "source": "cnnindonesia.com",
-      "published": "20261208T171500Z",
+      "title": "Lenovo Buka Lowongan Kerja , Berikut Deskripsi dan Syaratnya",
+      "url": "https://www.liputan6.com/bisnis/read/8351187/lenovo-buka-lowongan-kerja-berikut-deskripsi-dan-syaratnya",
+      "source": "liputan6.com",
+      "published": "20261209T234500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Screen Time dan Adiksi Gawai Anak , Kapan Perlu Bantuan Profesional ?",
-      "url": "https://www.cnnindonesia.com/gaya-hidup/20261119104639-255-1428900/screen-time-dan-adiksi-gawai-anak-kapan-perlu-bantuan-profesional",
-      "source": "cnnindonesia.com",
-      "published": "20261208T171500Z",
+      "title": "Jadwal dan Tempat Menonton BWF World Tour Finals 2026 , Kamis 10 Desember",
+      "url": "https://www.liputan6.com/bola/read/8340937/jadwal-dan-tempat-menonton-bwf-world-tour-finals-2026-kamis-10-desember",
+      "source": "liputan6.com",
+      "published": "20261209T234500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Kejagung Tetapkan PT PSMI Tersangka Kasus Lahan Inhutani V",
-      "url": "https://www.cnnindonesia.com/nasional/20261208195932-12-1436503/kejagung-tetapkan-pt-psmi-tersangka-kasus-lahan-inhutani-v",
-      "source": "cnnindonesia.com",
-      "published": "20261208T171500Z",
+      "title": "5 Menu Sarapan Sehat untuk Meningkatkan Daya Tahan Tubuh",
+      "url": "https://www.jpnn.com/news/5-menu-sarapan-sehat-untuk-meningkatkan-daya-tahan-tubuh",
+      "source": "jpnn.com",
+      "published": "20261209T234500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Tak Selalu Batuk atau Sesak , Kanker Paru Bisa Terungkap dari Nyeri Tulang",
-      "url": "https://kesehatan.liputan6.com/info-sehat/read/8350754/tak-selalu-batuk-atau-sesak-kanker-paru-bisa-terungkap-dari-nyeri-tulang",
+      "title": "Kronologi Kebakaran Hebat Melumat Pabrik Biji Plastik di Kosambi",
+      "url": "https://www.liputan6.com/regional/read/8351634/kronologi-kebakaran-hebat-melumat-pabrik-biji-plastik-di-kosambi",
+      "source": "liputan6.com",
+      "published": "20261209T234500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Bukan Sekadar Proyek , Revitalisasi Sekolah Menyerap 1 Juta Tenaga Kerja , Ini Datanya",
+      "url": "https://www.jpnn.com/news/bukan-sekadar-proyek-revitalisasi-sekolah-menyerap-1-juta-tenaga-kerja-ini-datanya",
+      "source": "jpnn.com",
+      "published": "20261209T234500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Tiga Cara Persahabatan Membantu Menjaga Kesehatan Jantung dan Tubuh",
+      "url": "https://kesehatan.liputan6.com/info-sehat/read/8351335/tiga-cara-persahabatan-membantu-menjaga-kesehatan-jantung-dan-tubuh",
       "source": "kesehatan.liputan6.com",
-      "published": "20261208T171500Z",
+      "published": "20261209T234500Z",
       "language": "Indonesian"
     },
     {
-      "title": "PP FPTI banyak cetak prestasi dan sejarah selama 2026",
-      "url": "https://www.antaranews.com/berita/5908351/pp-fpti-banyak-cetak-prestasi-dan-sejarah-selama-2026",
+      "title": "Menuntut Hak Penyandang Disabilitas yang Belum Merata",
+      "url": "https://www.liputan6.com/news/read/8351640/menuntut-hak-penyandang-disabilitas-yang-belum-merata",
+      "source": "liputan6.com",
+      "published": "20261209T234500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Gadai Barang Mewah Kini Bisa Sekaligus Dapat Asuransi Jiwa Gratis",
+      "url": "https://www.jpnn.com/news/gadai-barang-mewah-kini-bisa-sekaligus-dapat-asuransi-jiwa-gratis",
+      "source": "jpnn.com",
+      "published": "20261209T234500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Comeback Ganda di Liga Champions : Liverpool Tersungkur di Anfield , Inter Takluk di Dortmund",
+      "url": "https://www.liputan6.com/bola/read/8351629/comeback-ganda-di-liga-champions-liverpool-tersungkur-di-anfield-inter-takluk-di-dortmund",
+      "source": "liputan6.com",
+      "published": "20261209T234500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Gempa Magnitudo 5 , 3 Guncang Pacitan",
+      "url": "https://www.liputan6.com/regional/read/8351631/gempa-magnitudo-53-guncang-pacitan",
+      "source": "liputan6.com",
+      "published": "20261209T234500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Agus Setiawan Desak Tuntaskan Krisis Air Bersih , Minta Gubsu dan Walikota Beri Atensi Khusus",
+      "url": "https://analisadaily.com/berita/baca/2026/12/10/1080388/agus-setiawan-desak-tuntaskan-krisis-air-bersih-minta-gubsu-dan-walikota-beri-atensi-khusus/",
+      "source": "analisadaily.com",
+      "published": "20261209T234500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "DPD RI Dukung Penguatan Kelembagaan BPKH dalam RUU Pengelolaan Keuangan Haji",
+      "url": "https://www.jpnn.com/news/dpd-ri-dukung-penguatan-kelembagaan-bpkh-dalam-ruu-pengelolaan-keuangan-haji",
+      "source": "jpnn.com",
+      "published": "20261209T234500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "6 Makanan Kaya Kandungan Vitamin C yang Wajib Anda Ketahui",
+      "url": "https://www.jpnn.com/news/6-makanan-kaya-kandungan-vitamin-c-yang-wajib-anda-ketahui",
+      "source": "jpnn.com",
+      "published": "20261209T234500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Cek Lagi Kondisi Ban Mobil Listrik Sebelum Dipakai Libur Nataru",
+      "url": "https://www.liputan6.com/otomotif/read/8351435/cek-lagi-kondisi-ban-mobil-listrik-sebelum-dipakai-libur-nataru",
+      "source": "liputan6.com",
+      "published": "20261209T234500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Kylian Mbappe Pecahkan Rekor Lionel Messi di Liga Champions , Langsung Kejar CR7",
+      "url": "https://www.liputan6.com/bola/read/8351633/kylian-mbappe-pecahkan-rekor-lionel-messi-di-liga-champions-langsung-kejar-cr7",
+      "source": "liputan6.com",
+      "published": "20261209T234500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Demi Sekolah , Siswa Terabas Arus Deras hingga Seragam Kotor",
+      "url": "https://www.liputan6.com/regional/read/8351639/demi-sekolah-siswa-terabas-arus-deras-hingga-seragam-kotor",
+      "source": "liputan6.com",
+      "published": "20261209T234500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Rencana Mobil Listrik Nasional Dapat Catatan Kritis dari Lembaga Riset Ekonomi",
+      "url": "https://www.jpnn.com/news/rencana-mobil-listrik-nasional-dapat-catatan-kritis-dari-lembaga-riset-ekonomi",
+      "source": "jpnn.com",
+      "published": "20261209T234500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "WRI : Produksi Pangan Tinggi Belum Tentu Tingkatkan Ekonomi Daerah",
+      "url": "https://www.jawapos.com/berita-daerah/2612090367/wri-produksi-pangan-tinggi-belum-tentu-tingkatkan-ekonomi-daerah",
+      "source": "jawapos.com",
+      "published": "20261209T151500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Motor China Punya PR Besar di RI , QJMotor Garap Hal Ini",
+      "url": "https://www.viva.co.id/otomotif/1949589-motor-china-punya-pr-besar-di-ri-qjmotor-garap-hal-ini",
+      "source": "viva.co.id",
+      "published": "20261209T151500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Kisah Si Doel akan Ditampilkan di Panggung Musikal pada Januari 2027",
+      "url": "https://www.jawapos.com/music-movie/2612090368/kisah-si-doel-akan-ditampilkan-di-panggung-musikal-pada-januari-2027",
+      "source": "jawapos.com",
+      "published": "20261209T151500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Manajemen gratiskan tiket masuk Ancol tiga hari sambut libur Nataru",
+      "url": "https://www.antaranews.com/berita/5910707/manajemen-gratiskan-tiket-masuk-ancol-tiga-hari-sambut-libur-nataru",
       "source": "antaranews.com",
-      "published": "20261208T171500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Pemprov DKI Siap Turun Tangan Bantu Revitalisasi Tugu Kunstkring",
-      "url": "https://www.cnnindonesia.com/nasional/20261208212105-20-1436526/pemprov-dki-siap-turun-tangan-bantu-revitalisasi-tugu-kunstkring",
-      "source": "cnnindonesia.com",
-      "published": "20261208T171500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Menko PMK Pastikan Ibadah dan Mobilitas Nataru Berjalan Lancar",
-      "url": "https://www.cnnindonesia.com/nasional/20261208215605-20-1436538/menko-pmk-pastikan-ibadah-dan-mobilitas-nataru-berjalan-lancar",
-      "source": "cnnindonesia.com",
-      "published": "20261208T171500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Meta hadirkan integrasi Apple CarPlay dengan Muse",
-      "url": "https://www.antaranews.com/berita/5908355/meta-hadirkan-integrasi-apple-carplay-dengan-muse",
-      "source": "antaranews.com",
-      "published": "20261208T171500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Polisi Tegaskan Farel Prayoga Bukan Terlapor Kasus Orang Tuanya",
-      "url": "https://www.cnnindonesia.com/hiburan/20261208202030-234-1436509/kronologi-masalah-hukum-orang-tua-yang-seret-nama-farel-prayoga",
-      "source": "cnnindonesia.com",
-      "published": "20261208T171500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Asosiasi dukung BNN - Polri tingkatkan pengawasan penyalahgunaan vape",
-      "url": "https://www.antaranews.com/berita/5908307/asosiasi-dukung-bnn-polri-tingkatkan-pengawasan-penyalahgunaan-vape",
-      "source": "antaranews.com",
-      "published": "20261208T171500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Jadwal Semifinal Piala Dunia U - 17 2026 : Dominasi Eropa vs Afrika",
-      "url": "https://www.cnnindonesia.com/olahraga/20261208142444-142-1436322/jadwal-semifinal-piala-dunia-u-17-2026-dominasi-eropa-vs-afrika",
-      "source": "cnnindonesia.com",
-      "published": "20261208T171500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Hasil Liga Voli Korea : Boy Arnez Cetak 25 Poin , KB Stars Kalah 2 - 3",
-      "url": "https://www.cnnindonesia.com/olahraga/20261208175128-178-1436457/hasil-liga-voli-korea-boy-arnez-cetak-25-poin-kb-stars-kalah-2-3",
-      "source": "cnnindonesia.com",
-      "published": "20261208T171500Z",
+      "published": "20261209T151500Z",
       "language": "Indonesian"
     }
   ]
