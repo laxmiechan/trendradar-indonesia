@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-03T18:45:24.855499+00:00",
-      "trends_updated_at": "2026-12-03T18:43:23.011189+00:00",
-      "total_trends": 10,
-      "news_count": 57,
-      "topics": [
-        {
-          "title": "getafe",
-          "traffic": "500+"
-        },
-        {
-          "title": "emmen vs utrecht",
-          "traffic": "100+"
-        },
-        {
-          "title": "piala spanyol",
-          "traffic": "100+"
-        },
-        {
-          "title": "spain cup",
-          "traffic": "100+"
-        },
-        {
-          "title": "klasemen al ahli doha vs al sadd",
-          "traffic": "500+"
-        },
-        {
-          "title": "atlético paso vs sevilla",
-          "traffic": "2000+"
-        },
-        {
-          "title": "göztepe vs erciyes 38",
-          "traffic": "200+"
-        },
-        {
-          "title": "tottenham",
-          "traffic": "200+"
-        },
-        {
-          "title": "al hilal",
-          "traffic": "1000+"
-        },
-        {
-          "title": "servette",
-          "traffic": "200+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-04T09:56:06.283101+00:00",
       "trends_updated_at": "2026-12-04T09:54:10.046185+00:00",
       "total_trends": 10,
@@ -814,6 +766,54 @@
         {
           "title": "dwp 2026",
           "traffic": "100+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-11T01:56:32.867282+00:00",
+      "trends_updated_at": "2026-12-11T01:54:10.885950+00:00",
+      "total_trends": 10,
+      "news_count": 33,
+      "topics": [
+        {
+          "title": "cruz azul vs guadalajara",
+          "traffic": "200+"
+        },
+        {
+          "title": "khutbah jumat bulan rajab",
+          "traffic": "100+"
+        },
+        {
+          "title": "nets vs pelicans",
+          "traffic": "100+"
+        },
+        {
+          "title": "cek desil",
+          "traffic": "2000+"
+        },
+        {
+          "title": "wizards vs pacers",
+          "traffic": "200+"
+        },
+        {
+          "title": "wapres terpilih",
+          "traffic": "100+"
+        },
+        {
+          "title": "cesc fàbregas",
+          "traffic": "100+"
+        },
+        {
+          "title": "heat vs cavaliers",
+          "traffic": "200+"
+        },
+        {
+          "title": "uang",
+          "traffic": "500+"
+        },
+        {
+          "title": "gadi eizenkot",
+          "traffic": "1000+"
         }
       ]
     }
