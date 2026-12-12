@@ -2,102 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-04T18:56:01.150859+00:00",
-      "trends_updated_at": "2026-12-04T18:54:01.203427+00:00",
-      "total_trends": 10,
-      "news_count": 100,
-      "topics": [
-        {
-          "title": "julián quiñones",
-          "traffic": "100+"
-        },
-        {
-          "title": "molde",
-          "traffic": "100+"
-        },
-        {
-          "title": "tijjani reijnders",
-          "traffic": "200+"
-        },
-        {
-          "title": "al nasr",
-          "traffic": "500+"
-        },
-        {
-          "title": "arminia bielefeld",
-          "traffic": "200+"
-        },
-        {
-          "title": "liga super turki",
-          "traffic": "200+"
-        },
-        {
-          "title": "galatasaray",
-          "traffic": "2000+"
-        },
-        {
-          "title": "carlos tevez",
-          "traffic": "1000+"
-        },
-        {
-          "title": "galatasaray vs caykur rizespor",
-          "traffic": "500+"
-        },
-        {
-          "title": "jensen huang alice huang",
-          "traffic": "200+"
-        }
-      ]
-    },
-    {
-      "timestamp": "2026-12-05T01:42:27.333927+00:00",
-      "trends_updated_at": "2026-12-05T01:40:15.754855+00:00",
-      "total_trends": 10,
-      "news_count": 100,
-      "topics": [
-        {
-          "title": "keuangan",
-          "traffic": "100+"
-        },
-        {
-          "title": "test",
-          "traffic": "200+"
-        },
-        {
-          "title": "hawks vs 76ers",
-          "traffic": "1000+"
-        },
-        {
-          "title": "btc idr",
-          "traffic": "100+"
-        },
-        {
-          "title": "roblox free roblox plus",
-          "traffic": "100+"
-        },
-        {
-          "title": "bitcoin usd",
-          "traffic": "200+"
-        },
-        {
-          "title": "bitcoin price",
-          "traffic": "200+"
-        },
-        {
-          "title": "ut",
-          "traffic": "200+"
-        },
-        {
-          "title": "harga btc",
-          "traffic": "500+"
-        },
-        {
-          "title": "btc to usd",
-          "traffic": "200+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-05T10:31:30.999804+00:00",
       "trends_updated_at": "2026-12-05T10:29:11.213393+00:00",
       "total_trends": 10,
@@ -814,6 +718,54 @@
         {
           "title": "hamburger vs schalke",
           "traffic": "200+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-12T09:23:05.831600+00:00",
+      "trends_updated_at": "2026-12-12T09:21:12.250975+00:00",
+      "total_trends": 10,
+      "news_count": 3,
+      "topics": [
+        {
+          "title": "persipura jayapura",
+          "traffic": "200+"
+        },
+        {
+          "title": "psps",
+          "traffic": "100+"
+        },
+        {
+          "title": "live china",
+          "traffic": "200+"
+        },
+        {
+          "title": "krisis",
+          "traffic": "200+"
+        },
+        {
+          "title": "a-league",
+          "traffic": "200+"
+        },
+        {
+          "title": "arisan",
+          "traffic": "200+"
+        },
+        {
+          "title": "garuda indonesia",
+          "traffic": "100+"
+        },
+        {
+          "title": "melbourne victory vs newcastle jets",
+          "traffic": "5000+"
+        },
+        {
+          "title": "punch monyet jepang",
+          "traffic": "2000+"
+        },
+        {
+          "title": "madura united vs adhyaksa",
+          "traffic": "20000+"
         }
       ]
     }

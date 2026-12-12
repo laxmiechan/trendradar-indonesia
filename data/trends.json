@@ -1,234 +1,218 @@
 {
-  "updated_at": "2026-12-11T17:57:00.999464+00:00",
+  "updated_at": "2026-12-12T09:21:12.250975+00:00",
   "total_trends": 10,
   "trends": [
     {
-      "title": "arminia bielefeld",
-      "published": "Fri, 11 Dec 2026 09:40:00 -0800",
-      "traffic": "100+",
+      "title": "persipura jayapura",
+      "published": "Sat, 12 Dec 2026 01:00:00 -0800",
+      "traffic": "200+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Arminia, Alm, Auswärtsspiel: Faktencheck zum 15. Spieltag in Bielefeld",
-          "url": "https://fck.de/blog/faktencheck-dscfck2627/",
-          "source": "1. FC Kaiserslautern"
+          "title": "Hadapi Persipura, Persela Bidik Puncak Klasemen",
+          "url": "https://www.detik.com/jatim/sepakbola/d-8793860/hadapi-persipura-persela-bidik-puncak-klasemen",
+          "source": "detikcom"
         },
         {
-          "title": "Er schlug mit dem FCK die Bay­ern – am Frei­tag will Oli­ver Kirch die Roten Teu­fel be­sie­gen",
-          "url": "https://www.rheinpfalz.de/fck_artikel,-er-schlug-mit-dem-fck-die-bayern-am-freitag-will-oliver-kirch-die-roten-teufel-besiegen-_arid,5956884.html",
-          "source": "Die Rheinpfalz"
+          "title": "Jadwal Liga 2 Pekan Ke-8: Persis Solo, PSBS Biak, PSIS dan Persipura dapat Lawan Berat",
+          "url": "https://radarsolo.jawapos.com/sepak-bola/2612120022/jadwal-liga-2-pekan-ke-8-persis-solo-psbs-biak-psis-dan-persipura-dapat-lawan-berat",
+          "source": "Radar Solo"
         },
         {
-          "title": "Mit Torjäger und Ultras: Arminia Bielefeld gegen K'lautern",
-          "url": "https://www.radiobielefeld.de/nachrichten/am-puls-der-stadt/mit-torjaeger-und-ultras-arminia-bielefeld-gegen-klautern.html",
-          "source": "Radio Bielefeld"
+          "title": "Persipura Pindahkan Laga Kontra Persela ke Stadion Brawijaya",
+          "url": "https://bsinews.id/persipura-persela-stadion-brawijaya-kediri",
+          "source": "bsinews.id"
         }
       ]
     },
     {
-      "title": "klasemen al-kholood vs al-hilal",
-      "published": "Fri, 11 Dec 2026 09:10:00 -0800",
+      "title": "psps",
+      "published": "Sat, 12 Dec 2026 00:50:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Hadapi Semen Padang, PSPS Pekanbaru Bidik Tiga Poin Kandang",
+          "url": "https://mediacenter.riau.go.id/read/hadapi-semen-padang-psps-pekanbaru-bidik-tiga-poin-kandang",
+          "source": "Pemerintah Provinsi Riau"
+        },
+        {
+          "title": "Bidik Kemenangan, Semen Padang Jadi Sasaran Tim Askar Bertuah",
+          "url": "https://riaupos.jawapos.com/olahraga/2612110024/bidik-kemenangan-semen-padang-jadi-sasaran-tim-askar-bertuah",
+          "source": "Riau Pos"
+        },
+        {
+          "title": "Rezaldi dan Novri Absen, Pelatih Semen Padang FC Siapkan Vizcarra Balas Dua Kekalahan Kontra PSPS",
+          "url": "https://infosumbar.net/sport/rezaldi-dan-novri-absen-pelatih-semen-padang-fc-siapkan-vizcarra-balas-dua-kekalahan-kontra-psps/",
+          "source": "infoSumbar"
+        }
+      ]
+    },
+    {
+      "title": "live china",
+      "published": "Sat, 12 Dec 2026 00:40:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": []
+    },
+    {
+      "title": "krisis",
+      "published": "Sat, 12 Dec 2026 00:10:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Pemerintah AS Kembali Terancam Shutdown, Senat Bergerak",
+          "url": "https://news.detik.com/internasional/d-8794705/pemerintah-as-kembali-terancam-shutdown-senat-bergerak",
+          "source": "detikNews"
+        },
+        {
+          "title": "Krisis Guncang Amerika, Trump Cuma Punya Waktu Sedikit",
+          "url": "https://www.cnbcindonesia.com/news/20261212110859-4-793571/krisis-guncang-amerika-trump-cuma-punya-waktu-sedikit",
+          "source": "CNBC Indonesia"
+        },
+        {
+          "title": "DPR AS Setujui Anggaran Sementara Saat Senat Terjebak Kebuntuan",
+          "url": "https://cwibc.co.id/dpr-as-setujui-anggaran-senat-buntu",
+          "source": "cwibc.co.id"
+        }
+      ]
+    },
+    {
+      "title": "a-league",
+      "published": "Sat, 12 Dec 2026 00:00:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Western Sydney Wanderers Women – Newcastle Jets Women – live · stream · lineups | A-League Women | All Football",
+          "url": "https://m.dongqiudi.com/en/live/4625700",
+          "source": "懂球帝"
+        },
+        {
+          "title": "ALW MATCH REPORT: American Double Secures First Win of the Season",
+          "url": "https://newcastlejetsfc.com.au/news/alw-match-report-american-double-secures-first-win-of-the-season/",
+          "source": "Newcastle Jets"
+        },
+        {
+          "title": "‘We’ve really been hungry’: Jets end 258-day drought with comeback over Wanderers",
+          "url": "https://newy.com.au/2026/12/11/weve-really-been-hungry-jets-end-258-day-drought-with-comeback-over-wanderers/",
+          "source": "newy.com.au"
+        }
+      ]
+    },
+    {
+      "title": "arisan",
+      "published": "Sat, 12 Dec 2026 00:00:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "PodKop Arisan Ilmu Kembangkan Wirausaha Muda Adonara",
+          "url": "https://twaslnews1.twaslnews.com/9382918/",
+          "source": "شبكة تواصل الإخبارية"
+        },
+        {
+          "title": "PodKop Arisan Ilmu Dorong Wirausaha Muda di Adonara",
+          "url": "https://bsinews.id/podkop-wirausaha-muda-adonara",
+          "source": "bsinews.id"
+        },
+        {
+          "title": "PodKop Arisan Ilmu Bangun Budaya Berbagi Pengetahuan",
+          "url": "https://rri.co.id/ende/asta-cita/2971649/podkop-arisan-ilmu-bangun-budaya-berbagi-pengetahuan",
+          "source": "RRI.co.id"
+        }
+      ]
+    },
+    {
+      "title": "garuda indonesia",
+      "published": "Sat, 12 Dec 2026 00:00:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "10 Bandara Tersibuk Dunia 2026, Asia Sumbang 4 Wakil",
+          "url": "https://www.cnnindonesia.com/gaya-hidup/20261211133713-269-1437668/10-bandara-tersibuk-dunia-2026-asia-sumbang-4-wakil",
+          "source": "CNN Indonesia"
+        },
+        {
+          "title": "10 Maskapai Paling Tepat Waktu di Dunia, Garuda Indonesia Posisi 2",
+          "url": "https://travel.kompas.com/read/2026/12/12/110538927/10-maskapai-paling-tepat-waktu-di-dunia-garuda-indonesia-posisi-2",
+          "source": "Kompas.com"
+        },
+        {
+          "title": "10 Maskapai Paling Tepat Waktu di Dunia 2026, Garuda Indonesia Peringkat Kedua",
+          "url": "https://gadget.qoo10.co.id/news/10-maskapai-paling-tepat-waktu-dunia-2026-garuda-indonesia/",
+          "source": "gadget.qoo10.co.id"
+        }
+      ]
+    },
+    {
+      "title": "melbourne victory vs newcastle jets",
+      "published": "Fri, 11 Dec 2026 23:50:00 -0800",
       "traffic": "5000+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Al Kholood Tahan Al Hilal 2-2, Gol Kortajarena Menit 90+2 Balas Dua Gol Watkins",
-          "url": "https://gadget.qoo10.co.id/berita-utama/al-kholood-tahan-al-hilal-2-2-gol-kortajarena-menit-902-balas-dua-gol-watkins/",
-          "source": "gadget.qoo10.co.id"
+          "title": "Melbourne Victory Hadapi Newcastle di Tengah Rekor Tanpa Kemenangan",
+          "url": "https://twaslnews1.twaslnews.com/9380345/",
+          "source": "شبكة تواصل الإخبارية"
         },
         {
-          "title": "Hasil Al Kholood vs Al Hilal 2-2, Pemuncak Liga Arab Saudi Tertahan",
-          "url": "https://aktualita.co/olahraga/hasil-al-kholood-vs-al-hilal-liga-arab-saudi",
-          "source": "Aktualita.co"
+          "title": "Melbourne Victory vs Newcastle Jets: Duel Pekan ke-8 A-League, Tuan Rumah Berambisi Akhiri Tren Imbang",
+          "url": "https://mistar.id/news/olahraga/melbourne-victory-vs-newcastle-jets-duel-pekan-ke8-aleague-tuan-rumah-berambisi-akhiri-tren-imbang",
+          "source": "HARIAN MISTAR"
         },
         {
-          "title": "Preview Al-Kholood vs Al-Hilal: Statistik, Head to Head, dan Prediksi Susunan Pemain",
-          "url": "https://netiz.id/berita/baca/preview-al-kholood-vs-al-hilal-statistik-head-to-head-dan-prediksi-susunan-pemain/",
-          "source": "NETIZ.ID"
-        }
-      ]
-    },
-    {
-      "title": "roberto martinez",
-      "published": "Fri, 11 Dec 2026 09:10:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Qatar libera a Lopetegui... y elige a Roberto Martínez",
-          "url": "https://www.marca.com/futbol/2026/12/11/qatar-libera-lopetegui-elige-roberto-martinez.html",
-          "source": "MARCA"
-        },
-        {
-          "title": "Robert Martínez: firma inminente",
-          "url": "https://www.mundodeportivo.com/futbol/internacional/20261211/1004261730/robert-martinez-firma-inminente.html",
-          "source": "Mundo Deportivo"
-        },
-        {
-          "title": "Tras la humillación bajo el mando del «interino» Moreno, llega un gran nombre… Qatar, inminente contratación de Martínez",
-          "url": "https://www.starnewskorea.com/es/sports/2026/12/11/2026121113462116840",
-          "source": "스타뉴스"
-        }
-      ]
-    },
-    {
-      "title": "ud almeria",
-      "published": "Fri, 11 Dec 2026 09:00:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Convocatoria para el duelo en Almería",
-          "url": "https://www.albacetebalompie.es/noticias/viajamos-a-almeria",
-          "source": "Albacete Balompie"
-        },
-        {
-          "title": "15:25H | 11 DICIEMBRE 2026 | DEPORTES EN LA TARDE EN ALMERÍA",
-          "url": "https://www.cope.es/emisoras/andalucia/almeria-provincia/almeria/podcast/episodios/15-25h-11-diciembre-2026-deportes-tarde-almeria-20261211_3492559.html",
-          "source": "COPE"
-        },
-        {
-          "title": "El análisis del rival. Jornada 18: U.D. Almería",
-          "url": "https://www.quesomecanico.com/web/inicio/actualidad/117-el-analisis-del-rival/9358-el-analisis-del-rival-jornada-18-u-d-almeria",
-          "source": "Quesomecanico.com"
-        }
-      ]
-    },
-    {
-      "title": "frosinone",
-      "published": "Fri, 11 Dec 2026 09:00:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Udinese vs Frosinone: Italian Serie A stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c5rmg13eyxl9t",
-          "source": "BBC"
-        },
-        {
-          "title": "Udinese vs Frosinone goals prediction: about 3.4 goals expected",
-          "url": "https://m.dongqiudi.com/en/news/374765",
+          "title": "Live Streaming Melbourne Victory vs Newcastle Jets – Link Nonton Bola A-League Australia Gratis HD | All Football",
+          "url": "https://m.dongqiudi.com/id/live/4590384",
           "source": "懂球帝"
-        },
-        {
-          "title": "Udinese-Frosinone, Friday: Udinese arrive with five injuries",
-          "url": "https://www.tufutbolero.com/en/news/udinese-frosinone-friday-udinese-arrive-with-five-injuries-009d65",
-          "source": "Tu Futbolero"
         }
       ]
     },
     {
-      "title": "time is",
-      "published": "Fri, 11 Dec 2026 08:50:00 -0800",
-      "traffic": "1000+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Fury vs. Joshua weigh-in: 'Gypsy King' refuses handshake, heavier on the scales",
-          "url": "https://www.espn.com/boxing/story/_/id/50742747/tyson-fury-anthony-joshua-weigh-in",
-          "source": "ESPN"
-        },
-        {
-          "title": "What time is the Anthony Joshua vs. Tyson Fury fight? Fury-Joshua full fight card, odds, how to watch",
-          "url": "https://sports.yahoo.com/boxing/article/what-time-is-the-anthony-joshua-vs-tyson-fury-fight-fury-joshua-full-fight-card-odds-how-to-watch-164047121.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Fury or Joshua? Seven boxing experts predict winner of long-awaited bout",
-          "url": "https://www.theguardian.com/sport/2026/dec/11/tyson-fury-anthony-joshua-seven-boxing-experts-predict-winner",
-          "source": "The Guardian"
-        }
-      ]
-    },
-    {
-      "title": "time",
-      "published": "Fri, 11 Dec 2026 08:50:00 -0800",
+      "title": "punch monyet jepang",
+      "published": "Fri, 11 Dec 2026 23:50:00 -0800",
       "traffic": "2000+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Israel's new leader offers Trump openings on Gaza and Iran diplomacy",
-          "url": "https://www.reuters.com/world/middle-east/israels-new-leader-offers-trump-openings-gaza-iran-diplomacy-2026-12-10/",
-          "source": "Reuters"
+          "title": "Punch, Monyet Pemeluk Boneka Orangutan Mati Usai Sempat Dirawat",
+          "url": "https://news.detik.com/berita/d-8794636/punch-monyet-pemeluk-boneka-orangutan-mati-usai-sempat-dirawat",
+          "source": "detikNews"
         },
         {
-          "title": "New Israeli PM Eisenkot speaks to President Trump",
-          "url": "https://www.cnn.com/2026/12/11/world/video/trump-eisenkot-israel-netanyahu-pm-michaelson-waxman-radd-intv-121112aseg1-cnni-world-fast",
-          "source": "CNN"
+          "title": "Akhir Perjuangan Punch, Si Monyet Lucu dari Jepang",
+          "url": "https://www.kompas.id/artikel/akhir-perjuangan-punch-si-monyet-lucu-dari-jepang",
+          "source": "Kompas.id"
         },
         {
-          "title": "Palestinians React to New Israeli Government and Netanyahu’s Ouster",
-          "url": "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html",
-          "source": "The New York Times"
+          "title": "Punch, Bayi Monyet yang Selalu Peluk Boneka Orangutan Mati di Usia 1 Tahun",
+          "url": "https://video.kompas.com/watch/1973640/punch-bayi-monyet-yang-selalu-peluk-boneka-orangutan-mati-di-usia-1-tahun",
+          "source": "Kompas.com"
         }
       ]
     },
     {
-      "title": "ollie watkins",
-      "published": "Fri, 11 Dec 2026 08:50:00 -0800",
-      "traffic": "100+",
+      "title": "madura united vs adhyaksa",
+      "published": "Fri, 11 Dec 2026 23:40:00 -0800",
+      "traffic": "20000+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Persinggahan Ketujuh di Arab Saudi: Al-Hilal Sambut Kembalinya Ben Zekri ke Liga Roshn",
-          "url": "https://www.goal.com/id/berita/persinggahan-ketujuh-di-arab-saudi-al-hilal-sambut-kembalinya-ben-zekri-ke-liga-roshn/bltb08675b2fa139906",
-          "source": "Goal.com"
+          "title": "Mundari Pertahankan Komposisi Skuad Isenmulang Jelang Hadapi Madura United",
+          "url": "https://www.detik.com/kalimantan/sepakbola/d-8792884/mundari-pertahankan-komposisi-skuad-isenmulang-jelang-hadapi-madura-united",
+          "source": "detikcom"
         },
         {
-          "title": "Man United dan Tottenham Incar Ollie Watkins Januari 2027",
-          "url": "https://cwibc.co.id/man-united-tottenham-incar-watkins",
-          "source": "cwibc.co.id"
+          "title": "Ilhamsyah Optimistis Madura United Raih Poin Penuh saat Hadapi Isenmulang FC",
+          "url": "https://rri.co.id/sumenep/sepak-bola/2973025/ilhamsyah-optimistis-madura-united-raih-poin-penuh-saat-hadapi-isenmulang-fc",
+          "source": "RRI.co.id"
         },
         {
-          "title": "Al-Hilal Hadapi Abha dan Isu Kepergian Ollie Watkins",
-          "url": "https://suaragarut.id/al-hilal-abha-ollie-watkins",
-          "source": "SuaraGarut.ID"
-        }
-      ]
-    },
-    {
-      "title": "ittihad fc vs al-ahli saudi",
-      "published": "Fri, 11 Dec 2026 08:40:00 -0800",
-      "traffic": "1000+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "WATCH HERE! Al Ittihad vs Al Ahli Saudi Pro League Matchday 15: Live stream, team news, kickoff time",
-          "url": "https://www.goal.com/en-ca/news/live-stream-online-tv-where-to-watch-al-ittihad-v-al-ahli/blt50f6183fb1f8102f",
-          "source": "Goal.com"
-        },
-        {
-          "title": "Without Wijnaldum and Ibañez: Ivan Toney leads Al-Ahli as En-Nesyri starts on the bench in the Jeddah derby",
-          "url": "https://twaslnews1.twaslnews.com/9350356/",
-          "source": "شبكة تواصل الإخبارية"
-        },
-        {
-          "title": "Today's match schedule and broadcast channels.. A highly anticipated clash between Al-Ittihad and Al-Ahli",
-          "url": "https://www.voiceofemirates.com/en/sport/2026/12/11/todays-match-schedule-and-broadcast-channels-a-highly-anticipated-clash-between-al-ittihad-and-al-ahli/",
-          "source": "صوت الإمارات"
-        }
-      ]
-    },
-    {
-      "title": "hamburger vs schalke",
-      "published": "Fri, 11 Dec 2026 07:30:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Hamburger SV vs Schalke 04 live today: Who is showing the game on TV and live stream?",
-          "url": "https://www.goal.com/en-ca/news/hamburger-sv-vs-schalke-04-live-today-who-is-showing-the-game-on-tv-and-live-stream/bltf01bd05e68f2e84b",
-          "source": "Goal.com"
-        },
-        {
-          "title": "Timo Becker is back in Schalke's plans for the trip to HSV",
-          "url": "https://www.tufutbolero.com/en/news/timo-becker-is-back-in-schalke-s-plans-for-the-trip-to-hsv-9d4475",
-          "source": "Tu Futbolero"
-        },
-        {
-          "title": "Hamburg vs Schalke: Lineups, Prediction, Odds & Bet Builder Tip",
-          "url": "https://www.whoscored.com/articles/4ygyCAZfIEmglkr8PHcKAw/show/cng111-20261211-hamburg-vs-schalke-prediction-1796989002",
-          "source": "WhoScored.com"
+          "title": "Link Live Streaming Madura United vs Isenmulang BRI Super League 2026/27",
+          "url": "https://www.idntimes.com/tech/trend/link-live-streaming-madura-united-vs-isenmulang-bri-super-league-q9t01-00-9n2b6-flw481",
+          "source": "IDN Times"
         }
       ]
     }
