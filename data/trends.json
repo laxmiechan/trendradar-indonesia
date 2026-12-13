@@ -1,218 +1,234 @@
 {
-  "updated_at": "2026-12-12T09:21:12.250975+00:00",
+  "updated_at": "2026-12-13T01:27:55.497040+00:00",
   "total_trends": 10,
   "trends": [
     {
-      "title": "persipura jayapura",
-      "published": "Sat, 12 Dec 2026 01:00:00 -0800",
+      "title": "s-400",
+      "published": "Sat, 12 Dec 2026 17:10:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "International report - Turkey races to ditch Russian missiles and resolve impasse over US fighter jets",
+          "url": "https://www.rfi.fr/en/podcasts/international-report/20261212-turkey-races-to-ditch-russian-missiles-and-resolve-impasse-over-us-fighter-jets",
+          "source": "RFI"
+        },
+        {
+          "title": "Erdogan Seeking Wins on Fighter Jets, Auto Industry on G20 Trip",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/erdogan-seeking-wins-on-fighter-jets-auto-industry-on-g20-trip",
+          "source": "Bloomberg"
+        },
+        {
+          "title": "Could Turkey's Russian S-400 missile systems offer Saudi Arabia a defensive lifeline?",
+          "url": "https://www.middleeasteye.net/news/could-turkey-russian-s-400-missile-systems-offer-saudi-arabia-defensive-lifeline",
+          "source": "Middle East Eye"
+        }
+      ]
+    },
+    {
+      "title": "mu vs palace",
+      "published": "Sat, 12 Dec 2026 17:10:00 -0800",
       "traffic": "200+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Hadapi Persipura, Persela Bidik Puncak Klasemen",
-          "url": "https://www.detik.com/jatim/sepakbola/d-8793860/hadapi-persipura-persela-bidik-puncak-klasemen",
+          "title": "Tempat Nonton Crystal Palace vs Manchester United Pekan 15",
+          "url": "https://www.vidio.com/blog/crystal-palace-vs-manchester-united-pekan-15/",
+          "source": "Vidio"
+        },
+        {
+          "title": "Terjebak di Zona Degradasi, Mauricio Pochettino Minta Skuat Manchester United Hadapi Kenyataan",
+          "url": "https://jakrev.com/olahraga/terjebak-di-zona-degradasi-mauricio-pochettino-minta-skuat-manchester-united-hadapi-kenyataan/",
+          "source": "Jakarta Review"
+        },
+        {
+          "title": "Prediksi Crystal Palace Vs MU: Supercomputer Tak Unggulkan Setan Merah",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8795003/prediksi-crystal-palace-vs-mu-supercomputer-tak-unggulkan-setan-merah",
+          "source": "detikSport"
+        }
+      ]
+    },
+    {
+      "title": "cavaliers vs warriors",
+      "published": "Sat, 12 Dec 2026 16:40:00 -0800",
+      "traffic": "500+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Warriors vs. Cavaliers | Play Free, Win Rewards",
+          "url": "https://www.okx.com/en-us/predict/sports/warriors-vs-cavaliers-18498089026886528",
+          "source": "OKX"
+        },
+        {
+          "title": "Betr Promo Code BROAD: Claim $200 Bonus for NFL, NBA Entries (Dec. 12)",
+          "url": "https://www.crossingbroad.com/news/predictions/betr-promo-code-broad-claim-200-bonus-for-nfl-nba-entries-dec-12/",
+          "source": "Crossing Broad"
+        },
+        {
+          "title": "Cavs score, lineups vs Warriors as Cleveland tries to right the ship",
+          "url": "https://www.heraldonline.com/sports/article318528587.html",
+          "source": "Rock Hill Herald"
+        }
+      ]
+    },
+    {
+      "title": "76ers vs magic",
+      "published": "Sat, 12 Dec 2026 16:40:00 -0800",
+      "traffic": "500+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Sixers need to find way to bounce back against Magic",
+          "url": "https://www.libertyballers.com/76ers-game-previews/103607/sixers-magic-jaylen-brown-lebron-james-joel-embiid-tyrese-maxey-franz-wagner-nba",
+          "source": "Liberty Ballers"
+        },
+        {
+          "title": "NBA Moneyline Parlay: +260 Prediction for Saturday, December 12",
+          "url": "https://www.actionnetwork.com/nba/nba-moneyline-parlay-260-prediction-for-saturday-december-12",
+          "source": "Action Network"
+        },
+        {
+          "title": "Orlando Magic at Philadelphia 76ers: Game Preview",
+          "url": "https://orlandomagic.com/news/orlando-magic-philadelphia-76ers-game-preview-injury-report-20261212",
+          "source": "NBA.com"
+        }
+      ]
+    },
+    {
+      "title": "wizards vs hornets",
+      "published": "Sat, 12 Dec 2026 16:40:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Can the Charlotte Hornets Avoid Complete Disaster Against the Wizards on Saturday?",
+          "url": "https://sports.yahoo.com/nba/articles/charlotte-hornets-avoid-complete-disaster-192823822.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "NBA Best Bets Today, 12/12: Picks, Predictions & Player Props - Saturday",
+          "url": "https://www.fantasyalarm.com/articles/nba/best-bets/nba-best-bets-today-11-12-picks-predictions-player-props-saturday/199926",
+          "source": "Fantasy Alarm"
+        },
+        {
+          "title": "Charlotte takes on Washington on 3-game slide",
+          "url": "https://www.foxsports.com/articles/nba/charlotte-takes-on-washington-on-3game-slide",
+          "source": "FOX Sports"
+        }
+      ]
+    },
+    {
+      "title": "cedera",
+      "published": "Sat, 12 Dec 2026 16:30:00 -0800",
+      "traffic": "500+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Coach Uston Bidik Hasil Terbaik di Samarinda",
+          "url": "https://www.persebaya.id/r/4338/coach-uston-bidik-hasil-terbaik-di-samarinda",
+          "source": "Persebaya.id"
+        },
+        {
+          "title": "200 Bonek Bakal Hadir di Segiri, Uston Pesan Jaga Nama Baik Surabaya",
+          "url": "https://www.detik.com/kalimantan/sepakbola/d-8795659/200-bonek-bakal-hadir-di-segiri-uston-pesan-jaga-nama-baik-surabaya",
           "source": "detikcom"
         },
         {
-          "title": "Jadwal Liga 2 Pekan Ke-8: Persis Solo, PSBS Biak, PSIS dan Persipura dapat Lawan Berat",
-          "url": "https://radarsolo.jawapos.com/sepak-bola/2612120022/jadwal-liga-2-pekan-ke-8-persis-solo-psbs-biak-psis-dan-persipura-dapat-lawan-berat",
-          "source": "Radar Solo"
-        },
-        {
-          "title": "Persipura Pindahkan Laga Kontra Persela ke Stadion Brawijaya",
-          "url": "https://bsinews.id/persipura-persela-stadion-brawijaya-kediri",
-          "source": "bsinews.id"
-        }
-      ]
-    },
-    {
-      "title": "psps",
-      "published": "Sat, 12 Dec 2026 00:50:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Hadapi Semen Padang, PSPS Pekanbaru Bidik Tiga Poin Kandang",
-          "url": "https://mediacenter.riau.go.id/read/hadapi-semen-padang-psps-pekanbaru-bidik-tiga-poin-kandang",
-          "source": "Pemerintah Provinsi Riau"
-        },
-        {
-          "title": "Bidik Kemenangan, Semen Padang Jadi Sasaran Tim Askar Bertuah",
-          "url": "https://riaupos.jawapos.com/olahraga/2612110024/bidik-kemenangan-semen-padang-jadi-sasaran-tim-askar-bertuah",
-          "source": "Riau Pos"
-        },
-        {
-          "title": "Rezaldi dan Novri Absen, Pelatih Semen Padang FC Siapkan Vizcarra Balas Dua Kekalahan Kontra PSPS",
-          "url": "https://infosumbar.net/sport/rezaldi-dan-novri-absen-pelatih-semen-padang-fc-siapkan-vizcarra-balas-dua-kekalahan-kontra-psps/",
-          "source": "infoSumbar"
-        }
-      ]
-    },
-    {
-      "title": "live china",
-      "published": "Sat, 12 Dec 2026 00:40:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": []
-    },
-    {
-      "title": "krisis",
-      "published": "Sat, 12 Dec 2026 00:10:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Pemerintah AS Kembali Terancam Shutdown, Senat Bergerak",
-          "url": "https://news.detik.com/internasional/d-8794705/pemerintah-as-kembali-terancam-shutdown-senat-bergerak",
-          "source": "detikNews"
-        },
-        {
-          "title": "Krisis Guncang Amerika, Trump Cuma Punya Waktu Sedikit",
-          "url": "https://www.cnbcindonesia.com/news/20261212110859-4-793571/krisis-guncang-amerika-trump-cuma-punya-waktu-sedikit",
-          "source": "CNBC Indonesia"
-        },
-        {
-          "title": "DPR AS Setujui Anggaran Sementara Saat Senat Terjebak Kebuntuan",
-          "url": "https://cwibc.co.id/dpr-as-setujui-anggaran-senat-buntu",
-          "source": "cwibc.co.id"
-        }
-      ]
-    },
-    {
-      "title": "a-league",
-      "published": "Sat, 12 Dec 2026 00:00:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Western Sydney Wanderers Women – Newcastle Jets Women – live · stream · lineups | A-League Women | All Football",
-          "url": "https://m.dongqiudi.com/en/live/4625700",
-          "source": "懂球帝"
-        },
-        {
-          "title": "ALW MATCH REPORT: American Double Secures First Win of the Season",
-          "url": "https://newcastlejetsfc.com.au/news/alw-match-report-american-double-secures-first-win-of-the-season/",
-          "source": "Newcastle Jets"
-        },
-        {
-          "title": "‘We’ve really been hungry’: Jets end 258-day drought with comeback over Wanderers",
-          "url": "https://newy.com.au/2026/12/11/weve-really-been-hungry-jets-end-258-day-drought-with-comeback-over-wanderers/",
-          "source": "newy.com.au"
-        }
-      ]
-    },
-    {
-      "title": "arisan",
-      "published": "Sat, 12 Dec 2026 00:00:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "PodKop Arisan Ilmu Kembangkan Wirausaha Muda Adonara",
-          "url": "https://twaslnews1.twaslnews.com/9382918/",
-          "source": "شبكة تواصل الإخبارية"
-        },
-        {
-          "title": "PodKop Arisan Ilmu Dorong Wirausaha Muda di Adonara",
-          "url": "https://bsinews.id/podkop-wirausaha-muda-adonara",
-          "source": "bsinews.id"
-        },
-        {
-          "title": "PodKop Arisan Ilmu Bangun Budaya Berbagi Pengetahuan",
-          "url": "https://rri.co.id/ende/asta-cita/2971649/podkop-arisan-ilmu-bangun-budaya-berbagi-pengetahuan",
-          "source": "RRI.co.id"
-        }
-      ]
-    },
-    {
-      "title": "garuda indonesia",
-      "published": "Sat, 12 Dec 2026 00:00:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "10 Bandara Tersibuk Dunia 2026, Asia Sumbang 4 Wakil",
-          "url": "https://www.cnnindonesia.com/gaya-hidup/20261211133713-269-1437668/10-bandara-tersibuk-dunia-2026-asia-sumbang-4-wakil",
-          "source": "CNN Indonesia"
-        },
-        {
-          "title": "10 Maskapai Paling Tepat Waktu di Dunia, Garuda Indonesia Posisi 2",
-          "url": "https://travel.kompas.com/read/2026/12/12/110538927/10-maskapai-paling-tepat-waktu-di-dunia-garuda-indonesia-posisi-2",
-          "source": "Kompas.com"
-        },
-        {
-          "title": "10 Maskapai Paling Tepat Waktu di Dunia 2026, Garuda Indonesia Peringkat Kedua",
-          "url": "https://gadget.qoo10.co.id/news/10-maskapai-paling-tepat-waktu-dunia-2026-garuda-indonesia/",
-          "source": "gadget.qoo10.co.id"
-        }
-      ]
-    },
-    {
-      "title": "melbourne victory vs newcastle jets",
-      "published": "Fri, 11 Dec 2026 23:50:00 -0800",
-      "traffic": "5000+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Melbourne Victory Hadapi Newcastle di Tengah Rekor Tanpa Kemenangan",
-          "url": "https://twaslnews1.twaslnews.com/9380345/",
-          "source": "شبكة تواصل الإخبارية"
-        },
-        {
-          "title": "Melbourne Victory vs Newcastle Jets: Duel Pekan ke-8 A-League, Tuan Rumah Berambisi Akhiri Tren Imbang",
-          "url": "https://mistar.id/news/olahraga/melbourne-victory-vs-newcastle-jets-duel-pekan-ke8-aleague-tuan-rumah-berambisi-akhiri-tren-imbang",
-          "source": "HARIAN MISTAR"
-        },
-        {
-          "title": "Live Streaming Melbourne Victory vs Newcastle Jets – Link Nonton Bola A-League Australia Gratis HD | All Football",
-          "url": "https://m.dongqiudi.com/id/live/4590384",
-          "source": "懂球帝"
-        }
-      ]
-    },
-    {
-      "title": "punch monyet jepang",
-      "published": "Fri, 11 Dec 2026 23:50:00 -0800",
-      "traffic": "2000+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Punch, Monyet Pemeluk Boneka Orangutan Mati Usai Sempat Dirawat",
-          "url": "https://news.detik.com/berita/d-8794636/punch-monyet-pemeluk-boneka-orangutan-mati-usai-sempat-dirawat",
-          "source": "detikNews"
-        },
-        {
-          "title": "Akhir Perjuangan Punch, Si Monyet Lucu dari Jepang",
-          "url": "https://www.kompas.id/artikel/akhir-perjuangan-punch-si-monyet-lucu-dari-jepang",
-          "source": "Kompas.id"
-        },
-        {
-          "title": "Punch, Bayi Monyet yang Selalu Peluk Boneka Orangutan Mati di Usia 1 Tahun",
-          "url": "https://video.kompas.com/watch/1973640/punch-bayi-monyet-yang-selalu-peluk-boneka-orangutan-mati-di-usia-1-tahun",
+          "title": "Borneo FC vs Persebaya, Uston Nawawi Siapkan Perlawanan",
+          "url": "https://bola.kompas.com/read/2026/12/13/01274368/borneo-fc-vs-persebaya-uston-nawawi-siapkan-perlawanan",
           "source": "Kompas.com"
         }
       ]
     },
     {
-      "title": "madura united vs adhyaksa",
-      "published": "Fri, 11 Dec 2026 23:40:00 -0800",
-      "traffic": "20000+",
+      "title": "shio",
+      "published": "Sat, 12 Dec 2026 16:20:00 -0800",
+      "traffic": "200+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Mundari Pertahankan Komposisi Skuad Isenmulang Jelang Hadapi Madura United",
-          "url": "https://www.detik.com/kalimantan/sepakbola/d-8792884/mundari-pertahankan-komposisi-skuad-isenmulang-jelang-hadapi-madura-united",
+          "title": "5 Daftar Shio yang Akan Banjir Cuan di Tahun Kambing Api 2027",
+          "url": "https://www.beautynesia.id/life/5-daftar-shio-yang-akan-banjir-cuan-di-tahun-kambing-api-2027/b-328073",
+          "source": "Beautynesia"
+        },
+        {
+          "title": "4 Bulan Lahir Ini Diramalkan Beruntung dalam Cinta, Keuangan, & Kenangan pada Tahun Kambing Api 2027",
+          "url": "https://www.jawapos.com/zodiak/2612070397/4-bulan-lahir-ini-diramalkan-beruntung-dalam-cinta-keuangan-kenangan-pada-tahun-kambing-api-2027?page=all",
+          "source": "Jawa Pos"
+        },
+        {
+          "title": "Ramalan Astrologi Ungkap Enam Shio Berpeluang Beruntung pada 2027",
+          "url": "https://www.limapagi.id/enam-shio-beruntung-2027",
+          "source": "Limapagi"
+        }
+      ]
+    },
+    {
+      "title": "cuaca surabaya",
+      "published": "Sat, 12 Dec 2026 16:20:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Pagi Ini Jawa Timur Berpotensi Hujan Lebat Disertai Petir, BMKG Terbitkan Peringatan Dini, Mulai Pukul 06.30 WIB",
+          "url": "https://databoks.katadata.co.id/lingkungan/statistik/ec706c6fd4877fe/pagi-ini-jawa-timur-berpotensi-hujan-lebat-disertai-petir-bmkg-terbitkan-peringatan-dini-mulai-pukul-06-30-wib",
+          "source": "Databoks"
+        },
+        {
+          "title": "Cuaca Surabaya Berawan Hari Ini, Suhu Maksimum Tembus 35 Derajat Celcius",
+          "url": "https://jatimnow.com/baca-89711-cuaca-surabaya-berawan-hari-ini-suhu-maksimum-tembus-35-derajat-celcius",
+          "source": "jatimnow.com"
+        },
+        {
+          "title": "Cuaca Surabaya Hari Ini Udara Kabur tapi Suhu Tembus 34 Derajat",
+          "url": "https://www.detik.com/jatim/berita/d-8795013/cuaca-surabaya-hari-ini-udara-kabur-tapi-suhu-tembus-34-derajat",
           "source": "detikcom"
+        }
+      ]
+    },
+    {
+      "title": "scott mctominay",
+      "published": "Sat, 12 Dec 2026 16:10:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "McTominay Berpeluang Kembali ke Man United Usai Negosiasi dengan Napoli Buntu",
+          "url": "https://bola.kompas.com/read/2026/12/12/07490768/mctominay-berpeluang-kembali-ke-man-united-usai-negosiasi-dengan-napoli-buntu",
+          "source": "Kompas.com"
         },
         {
-          "title": "Ilhamsyah Optimistis Madura United Raih Poin Penuh saat Hadapi Isenmulang FC",
-          "url": "https://rri.co.id/sumenep/sepak-bola/2973025/ilhamsyah-optimistis-madura-united-raih-poin-penuh-saat-hadapi-isenmulang-fc",
-          "source": "RRI.co.id"
+          "title": "Man United Pantau Peluang Rekrut Kembali Scott McTominay",
+          "url": "https://demokratis.co.id/man-united-rekrut-scott-mctominay",
+          "source": "Demokratis.co.id"
         },
         {
-          "title": "Link Live Streaming Madura United vs Isenmulang BRI Super League 2026/27",
-          "url": "https://www.idntimes.com/tech/trend/link-live-streaming-madura-united-vs-isenmulang-bri-super-league-q9t01-00-9n2b6-flw481",
-          "source": "IDN Times"
+          "title": "Manchester United dan Aston Villa siaga tinggi setelah Napoli membuka peluang melepas Scott McTominay",
+          "url": "https://twaslnews1.twaslnews.com/9382885/",
+          "source": "شبكة تواصل الإخبارية"
+        }
+      ]
+    },
+    {
+      "title": "janice tjen",
+      "published": "Sat, 12 Dec 2026 16:10:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Evaluasi Janice Tjen dan Harapan Tenis Indonesia Tampil di Olimpiade Los Angeles 2028",
+          "url": "https://www.kompas.com/sports/read/2026/12/13/03181748/evaluasi-janice-tjen-dan-harapan-tenis-indonesia-tampil-di-olimpiade-los",
+          "source": "Kompas.com"
+        },
+        {
+          "title": "Janice Tjen manfaatkan jeda kompetisi untuk pulihkan kondisi",
+          "url": "https://www.antaranews.com/berita/5912843/janice-tjen-manfaatkan-jeda-kompetisi-untuk-pulihkan-kondisi",
+          "source": "ANTARA News"
+        },
+        {
+          "title": "Sebelum Berlaga di Australian Open, Janice Tjen Awali 2027 di Auckland dan Hobart",
+          "url": "https://www.jawapos.com/sports/2612120356/sebelum-berlaga-di-australian-open-janice-tjen-awali-2027-di-auckland-dan-hobart?page=all",
+          "source": "Jawa Pos"
         }
       ]
     }

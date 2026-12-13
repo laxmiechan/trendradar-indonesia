@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-12T09:21:12.344746+00:00",
-  "fetched_at": "2026-12-12T09:21:12.344746+00:00",
+  "updated_at": "2026-12-13T01:27:55.552252+00:00",
+  "fetched_at": "2026-12-13T01:27:55.552252+00:00",
   "latest_seen_at": "2026-12-12T08:30:00+00:00",
-  "search_window_hours": 3,
-  "total_news": 3,
+  "search_window_hours": 24,
+  "total_news": 6,
   "articles": [
     {
       "title": "Persib Resmi Masuk Pot 1 ACL 2 , AFC Umumkan Jadwal Drawing 16 Besar dan 3 Calon Lawan",
@@ -24,6 +24,27 @@
       "url": "https://www.jawapos.com/sepak-bola-indonesia/2612120218/prediksi-skor-persipura-vs-persela-laskar-joko-tingkir-berpeluang-rebut-puncak-klasemen-grup-b",
       "source": "jawapos.com",
       "published": "20261212T083000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Momentum 25 Tahun Berkarya , Integrasia Bawa Empat Solusi Digital Terintegrasi",
+      "url": "https://ameera.republika.co.id/berita/tpwqw5456/momentum-25-tahun-berkarya-integrasia-bawa-empat-solusi-digital-terintegrasi",
+      "source": "ameera.republika.co.id",
+      "published": "20261212T013000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Jakarta Diprediksi Hujan Hingga Lima Hari ke Depan , Pramono akan Modifikasi Cuaca",
+      "url": "https://news.republika.co.id/berita/tpwr6s483/jakarta-diprediksi-hujan-hingga-lima-hari-ke-depan-pramono-akan-modifikasi-cuaca",
+      "source": "news.republika.co.id",
+      "published": "20261212T013000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "KLB FFI Hari Ini , Farazandi Fidinansyah Jadi Calon Tunggal Ketum FFI 2026 - 2030 , Intip Profil dan Sepak Terjangnya",
+      "url": "https://www.viva.co.id/bola/1950219-klb-ffi-hari-ini-farazandi-fidinansyah-jadi-calon-tunggal-ketum-ffi-2026-2030-intip-profil-dan-sepak-terjangnya",
+      "source": "viva.co.id",
+      "published": "20261212T013000Z",
       "language": "Indonesian"
     }
   ]
