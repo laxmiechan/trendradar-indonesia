@@ -2,102 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-06T17:48:59.864147+00:00",
-      "trends_updated_at": "2026-12-06T17:46:34.407845+00:00",
-      "total_trends": 10,
-      "news_count": 41,
-      "topics": [
-        {
-          "title": "vinícius júnior",
-          "traffic": "200+"
-        },
-        {
-          "title": "copenhagen fc",
-          "traffic": "100+"
-        },
-        {
-          "title": "sporting gijon",
-          "traffic": "2000+"
-        },
-        {
-          "title": "arsenal f.c.",
-          "traffic": "200+"
-        },
-        {
-          "title": "carlos espí",
-          "traffic": "100+"
-        },
-        {
-          "title": "jan paul van hecke",
-          "traffic": "100+"
-        },
-        {
-          "title": "brest",
-          "traffic": "100+"
-        },
-        {
-          "title": "spurs",
-          "traffic": "200+"
-        },
-        {
-          "title": "estoril",
-          "traffic": "100+"
-        },
-        {
-          "title": "vfb stuttgart",
-          "traffic": "500+"
-        }
-      ]
-    },
-    {
-      "timestamp": "2026-12-07T00:06:28.888900+00:00",
-      "trends_updated_at": "2026-12-07T00:03:53.681551+00:00",
-      "total_trends": 10,
-      "news_count": 41,
-      "topics": [
-        {
-          "title": "knicks vs wizards",
-          "traffic": "200+"
-        },
-        {
-          "title": "marco palestra",
-          "traffic": "100+"
-        },
-        {
-          "title": "thunder vs lakers",
-          "traffic": "200+"
-        },
-        {
-          "title": "cuaca hari ini",
-          "traffic": "1000+"
-        },
-        {
-          "title": "hujan",
-          "traffic": "200+"
-        },
-        {
-          "title": "persipura jayapura",
-          "traffic": "1000+"
-        },
-        {
-          "title": "river plate",
-          "traffic": "100+"
-        },
-        {
-          "title": "jadwal krl",
-          "traffic": "100+"
-        },
-        {
-          "title": "troy parrott",
-          "traffic": "200+"
-        },
-        {
-          "title": "dani ceballos",
-          "traffic": "200+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-07T07:52:19.276497+00:00",
       "trends_updated_at": "2026-12-07T07:49:29.811659+00:00",
       "total_trends": 10,
@@ -669,6 +573,54 @@
         },
         {
           "title": "black clover season 2",
+          "traffic": "100+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-14T05:35:21.708084+00:00",
+      "trends_updated_at": "2026-12-14T05:32:46.307911+00:00",
+      "total_trends": 10,
+      "news_count": 6,
+      "topics": [
+        {
+          "title": "hasto kristiyanto",
+          "traffic": "500+"
+        },
+        {
+          "title": "whatsapp bisnis",
+          "traffic": "200+"
+        },
+        {
+          "title": "indosat",
+          "traffic": "100+"
+        },
+        {
+          "title": "drive",
+          "traffic": "2000+"
+        },
+        {
+          "title": "bahan bakar",
+          "traffic": "1000+"
+        },
+        {
+          "title": "trailer terikat janji hari ini",
+          "traffic": "500+"
+        },
+        {
+          "title": "we",
+          "traffic": "200+"
+        },
+        {
+          "title": "te",
+          "traffic": "100+"
+        },
+        {
+          "title": "komdigi",
+          "traffic": "100+"
+        },
+        {
+          "title": "abc",
           "traffic": "100+"
         }
       ]
