@@ -1,50 +1,22 @@
 {
-  "updated_at": "2026-12-13T01:27:55.552252+00:00",
-  "fetched_at": "2026-12-13T01:27:55.552252+00:00",
-  "latest_seen_at": "2026-12-12T08:30:00+00:00",
+  "updated_at": "2026-12-14T23:14:02.195873+00:00",
+  "fetched_at": "2026-12-14T23:14:02.195873+00:00",
+  "latest_seen_at": "2026-12-14T17:45:00+00:00",
   "search_window_hours": 24,
-  "total_news": 6,
+  "total_news": 2,
   "articles": [
     {
-      "title": "Persib Resmi Masuk Pot 1 ACL 2 , AFC Umumkan Jadwal Drawing 16 Besar dan 3 Calon Lawan",
-      "url": "https://www.viva.co.id/bola/1950270-persib-resmi-masuk-pot-1-acl-2-afc-umumkan-jadwal-drawing-16-besar-dan-3-calon-lawan",
-      "source": "viva.co.id",
-      "published": "20261212T083000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "YIPB libatkan ribuan anak penyandang disabilitas ikuti Inklusi Land",
-      "url": "https://www.antaranews.com/berita/5917119/yipb-libatkan-ribuan-anak-penyandang-disabilitas-ikuti-inklusi-land",
-      "source": "antaranews.com",
-      "published": "20261212T083000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Prediksi Skor Persipura vs Persela : Laskar Joko Tingkir Berpeluang Rebut Puncak Klasemen Grup B",
-      "url": "https://www.jawapos.com/sepak-bola-indonesia/2612120218/prediksi-skor-persipura-vs-persela-laskar-joko-tingkir-berpeluang-rebut-puncak-klasemen-grup-b",
-      "source": "jawapos.com",
-      "published": "20261212T083000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Momentum 25 Tahun Berkarya , Integrasia Bawa Empat Solusi Digital Terintegrasi",
-      "url": "https://ameera.republika.co.id/berita/tpwqw5456/momentum-25-tahun-berkarya-integrasia-bawa-empat-solusi-digital-terintegrasi",
-      "source": "ameera.republika.co.id",
-      "published": "20261212T013000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Jakarta Diprediksi Hujan Hingga Lima Hari ke Depan , Pramono akan Modifikasi Cuaca",
-      "url": "https://news.republika.co.id/berita/tpwr6s483/jakarta-diprediksi-hujan-hingga-lima-hari-ke-depan-pramono-akan-modifikasi-cuaca",
+      "title": "Kemhan Bekali 45 Jurnalis Keterampilan Bertahan di Daerah Rawan Konflik",
+      "url": "https://news.republika.co.id/berita/tq1okn4530000/kemhan-bekali-45-jurnalis-keterampilan-bertahan-di-daerah-rawan-konflik",
       "source": "news.republika.co.id",
-      "published": "20261212T013000Z",
+      "published": "20261214T174500Z",
       "language": "Indonesian"
     },
     {
-      "title": "KLB FFI Hari Ini , Farazandi Fidinansyah Jadi Calon Tunggal Ketum FFI 2026 - 2030 , Intip Profil dan Sepak Terjangnya",
-      "url": "https://www.viva.co.id/bola/1950219-klb-ffi-hari-ini-farazandi-fidinansyah-jadi-calon-tunggal-ketum-ffi-2026-2030-intip-profil-dan-sepak-terjangnya",
-      "source": "viva.co.id",
-      "published": "20261212T013000Z",
+      "title": "KAI Bandung : 86 Ribu Tiket Diskon 30 Persen Nataru Masih Tersedia",
+      "url": "https://news.republika.co.id/berita/tq1p9m3230000/kai-bandung-86-ribu-tiket-diskon-30-persen-nataru-masih-tersedia",
+      "source": "news.republika.co.id",
+      "published": "20261214T174500Z",
       "language": "Indonesian"
     }
   ]

@@ -2,102 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-07T07:52:19.276497+00:00",
-      "trends_updated_at": "2026-12-07T07:49:29.811659+00:00",
-      "total_trends": 10,
-      "news_count": 41,
-      "topics": [
-        {
-          "title": "jovial",
-          "traffic": "100+"
-        },
-        {
-          "title": "dewi",
-          "traffic": "100+"
-        },
-        {
-          "title": "mahkamah agung republik indonesia",
-          "traffic": "200+"
-        },
-        {
-          "title": "kapal perang",
-          "traffic": "200+"
-        },
-        {
-          "title": "gadi eizenkot",
-          "traffic": "100+"
-        },
-        {
-          "title": "pekerja",
-          "traffic": "500+"
-        },
-        {
-          "title": "indodax",
-          "traffic": "100+"
-        },
-        {
-          "title": "bangkalan",
-          "traffic": "200+"
-        },
-        {
-          "title": "cai",
-          "traffic": "200+"
-        },
-        {
-          "title": "robot",
-          "traffic": "200+"
-        }
-      ]
-    },
-    {
-      "timestamp": "2026-12-07T21:44:36.130941+00:00",
-      "trends_updated_at": "2026-12-07T21:42:32.681837+00:00",
-      "total_trends": 10,
-      "news_count": 41,
-      "topics": [
-        {
-          "title": "hibernian vs rangers",
-          "traffic": "200+"
-        },
-        {
-          "title": "klasemen al-hilal vs al ain",
-          "traffic": "5000+"
-        },
-        {
-          "title": "1",
-          "traffic": "100+"
-        },
-        {
-          "title": "fa cup",
-          "traffic": "200+"
-        },
-        {
-          "title": "almere city",
-          "traffic": "200+"
-        },
-        {
-          "title": "viborg vs sonderjyske",
-          "traffic": "500+"
-        },
-        {
-          "title": "sevilla vs málaga",
-          "traffic": "5000+"
-        },
-        {
-          "title": "rangers",
-          "traffic": "200+"
-        },
-        {
-          "title": "rans nusantara vs barito putera",
-          "traffic": "1000+"
-        },
-        {
-          "title": "al sadd vs al-quwa al-jawiya",
-          "traffic": "1000+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-08T07:34:39.938756+00:00",
       "trends_updated_at": "2026-12-08T07:32:07.350896+00:00",
       "total_trends": 10,
@@ -622,6 +526,54 @@
         {
           "title": "abc",
           "traffic": "100+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-14T23:16:07.346285+00:00",
+      "trends_updated_at": "2026-12-14T23:14:02.133043+00:00",
+      "total_trends": 10,
+      "news_count": 2,
+      "topics": [
+        {
+          "title": "juventus fc vs ac monza",
+          "traffic": "200+"
+        },
+        {
+          "title": "hujan",
+          "traffic": "200+"
+        },
+        {
+          "title": "iran",
+          "traffic": "200+"
+        },
+        {
+          "title": "liga utama inggris",
+          "traffic": "100+"
+        },
+        {
+          "title": "hasil liga italia",
+          "traffic": "500+"
+        },
+        {
+          "title": "gadi eizenkot",
+          "traffic": "100+"
+        },
+        {
+          "title": "biznet gio cloud",
+          "traffic": "200+"
+        },
+        {
+          "title": "indonesia",
+          "traffic": "500+"
+        },
+        {
+          "title": "juventus f.c.",
+          "traffic": "200+"
+        },
+        {
+          "title": "nick woltemade",
+          "traffic": "500+"
         }
       ]
     }
