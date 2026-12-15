@@ -1,9 +1,17 @@
 {
-  "updated_at": "2026-12-14T23:16:07.308613+00:00",
+  "updated_at": "2026-12-15T17:00:37.526287+00:00",
   "categories": {
     "Politik": [],
     "Ekonomi": [],
-    "Teknologi": [],
+    "Teknologi": [
+      {
+        "title": "Korea Selatan Luncurkan AI Gratis , Ini Fitur yang Ditawarkan",
+        "url": "https://ototekno.harianjogja.com/r-1282614/korea-selatan-luncurkan-ai-gratis-ini-fitur-yang-ditawarkan",
+        "source": "ototekno.harianjogja.com",
+        "published": "20261215T033000Z",
+        "category": "Teknologi"
+      }
+    ],
     "Olahraga": [],
     "Entertainment": []
   }
