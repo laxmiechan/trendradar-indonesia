@@ -2,102 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-08T19:44:54.245587+00:00",
-      "trends_updated_at": "2026-12-08T19:42:56.682658+00:00",
-      "total_trends": 10,
-      "news_count": 24,
-      "topics": [
-        {
-          "title": "carlos romero",
-          "traffic": "200+"
-        },
-        {
-          "title": "ayyoub bouaddi",
-          "traffic": "100+"
-        },
-        {
-          "title": "roma vs sporting cp",
-          "traffic": "1000+"
-        },
-        {
-          "title": "veljko simić",
-          "traffic": "100+"
-        },
-        {
-          "title": "man utd vs leipzig",
-          "traffic": "10000+"
-        },
-        {
-          "title": "ucl",
-          "traffic": "10000+"
-        },
-        {
-          "title": "bayern vs slavia praha",
-          "traffic": "2000+"
-        },
-        {
-          "title": "al-gharafa vs al-nassr standings",
-          "traffic": "1000+"
-        },
-        {
-          "title": "al ahli",
-          "traffic": "500+"
-        },
-        {
-          "title": "villarreal",
-          "traffic": "2000+"
-        }
-      ]
-    },
-    {
-      "timestamp": "2026-12-09T04:42:11.651693+00:00",
-      "trends_updated_at": "2026-12-09T04:39:57.709103+00:00",
-      "total_trends": 10,
-      "news_count": 24,
-      "topics": [
-        {
-          "title": "rupiah indonesia",
-          "traffic": "200+"
-        },
-        {
-          "title": "ratu prabu energi",
-          "traffic": "100+"
-        },
-        {
-          "title": "marc-andré ter stegen",
-          "traffic": "200+"
-        },
-        {
-          "title": "ruud gullit",
-          "traffic": "200+"
-        },
-        {
-          "title": "aus vs nz",
-          "traffic": "100+"
-        },
-        {
-          "title": "upah minimum di indonesia",
-          "traffic": "1000+"
-        },
-        {
-          "title": "dewan pertimbangan presiden republik indonesia",
-          "traffic": "500+"
-        },
-        {
-          "title": "dudut",
-          "traffic": "200+"
-        },
-        {
-          "title": "pagi pagi ambyar",
-          "traffic": "500+"
-        },
-        {
-          "title": "saham buat",
-          "traffic": "200+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-09T18:49:12.953141+00:00",
       "trends_updated_at": "2026-12-09T18:46:38.358403+00:00",
       "total_trends": 10,
@@ -573,6 +477,54 @@
         },
         {
           "title": "al hazem",
+          "traffic": "200+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-16T07:59:22.018160+00:00",
+      "trends_updated_at": "2026-12-16T07:57:03.875203+00:00",
+      "total_trends": 10,
+      "news_count": 2,
+      "topics": [
+        {
+          "title": "pio esposito",
+          "traffic": "200+"
+        },
+        {
+          "title": "sidney",
+          "traffic": "200+"
+        },
+        {
+          "title": "x men",
+          "traffic": "100+"
+        },
+        {
+          "title": "live sydney",
+          "traffic": "1000+"
+        },
+        {
+          "title": "steam replay 2026",
+          "traffic": "100+"
+        },
+        {
+          "title": "kalender 2027 lengkap dengan tanggal merah dan cuti bersama",
+          "traffic": "200+"
+        },
+        {
+          "title": "avengers endgame",
+          "traffic": "100+"
+        },
+        {
+          "title": "hugo ekitiké",
+          "traffic": "100+"
+        },
+        {
+          "title": "doomsday release date",
+          "traffic": "100+"
+        },
+        {
+          "title": "avengers secret wars",
           "traffic": "200+"
         }
       ]
