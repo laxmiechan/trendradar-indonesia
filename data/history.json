@@ -672,6 +672,54 @@
           "traffic": "200+"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-17T23:02:55.128163+00:00",
+      "trends_updated_at": "2026-12-17T22:59:51.398080+00:00",
+      "total_trends": 10,
+      "news_count": 21,
+      "topics": [
+        {
+          "title": "promo superindo",
+          "traffic": "100+"
+        },
+        {
+          "title": "andriy lunin",
+          "traffic": "500+"
+        },
+        {
+          "title": "klasemen as monaco fc vs lincoln red imps f.c.",
+          "traffic": "500+"
+        },
+        {
+          "title": "vinícius júnior",
+          "traffic": "200+"
+        },
+        {
+          "title": "dana",
+          "traffic": "200+"
+        },
+        {
+          "title": "korupsi",
+          "traffic": "500+"
+        },
+        {
+          "title": "europa conference league",
+          "traffic": "200+"
+        },
+        {
+          "title": "agf aarhus",
+          "traffic": "100+"
+        },
+        {
+          "title": "benfica vs tondela",
+          "traffic": "2000+"
+        },
+        {
+          "title": "madrid vs",
+          "traffic": "2000+"
+        }
+      ]
     }
   ]
 }
