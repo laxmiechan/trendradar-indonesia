@@ -624,6 +624,54 @@
           "traffic": "500+"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-17T19:16:32.089634+00:00",
+      "trends_updated_at": "2026-12-17T19:13:59.914695+00:00",
+      "total_trends": 10,
+      "news_count": 21,
+      "topics": [
+        {
+          "title": "u.d. leiria vs porto",
+          "traffic": "1000+"
+        },
+        {
+          "title": "al-hilal vs abha club",
+          "traffic": "500+"
+        },
+        {
+          "title": "nec nijmegen",
+          "traffic": "200+"
+        },
+        {
+          "title": "uefa conference league",
+          "traffic": "100+"
+        },
+        {
+          "title": "piala portugal",
+          "traffic": "100+"
+        },
+        {
+          "title": "cádiz vs gijon",
+          "traffic": "200+"
+        },
+        {
+          "title": "everton",
+          "traffic": "200+"
+        },
+        {
+          "title": "sporting gijon",
+          "traffic": "100+"
+        },
+        {
+          "title": "mu vs arsenal",
+          "traffic": "100+"
+        },
+        {
+          "title": "avengers doomsday post credit scene",
+          "traffic": "200+"
+        }
+      ]
     }
   ]
 }
