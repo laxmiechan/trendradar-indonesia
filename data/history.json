@@ -528,6 +528,54 @@
           "traffic": "200+"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-17T00:53:55.150672+00:00",
+      "trends_updated_at": "2026-12-17T00:51:25.737333+00:00",
+      "total_trends": 10,
+      "news_count": 21,
+      "topics": [
+        {
+          "title": "adly fairuz jaringan narkoba",
+          "traffic": "100+"
+        },
+        {
+          "title": "bi pintar",
+          "traffic": "200+"
+        },
+        {
+          "title": "celtics vs wizards",
+          "traffic": "200+"
+        },
+        {
+          "title": "ssc napoli vs acf fiorentina",
+          "traffic": "100+"
+        },
+        {
+          "title": "bank indonesia",
+          "traffic": "5000+"
+        },
+        {
+          "title": "singapura",
+          "traffic": "200+"
+        },
+        {
+          "title": "sergio ramos",
+          "traffic": "100+"
+        },
+        {
+          "title": "pacers vs warriors",
+          "traffic": "1000+"
+        },
+        {
+          "title": "marvel avengers doomsday",
+          "traffic": "5000+"
+        },
+        {
+          "title": "jakarta bhayangkara presisi",
+          "traffic": "500+"
+        }
+      ]
     }
   ]
 }
