@@ -768,6 +768,54 @@
           "traffic": "200+"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-18T14:53:30.477043+00:00",
+      "trends_updated_at": "2026-12-18T14:51:51.224423+00:00",
+      "total_trends": 10,
+      "news_count": 16,
+      "topics": [
+        {
+          "title": "west bromwich albion",
+          "traffic": "100+"
+        },
+        {
+          "title": "dune 1",
+          "traffic": "200+"
+        },
+        {
+          "title": "bayern vs bremen",
+          "traffic": "100+"
+        },
+        {
+          "title": "amed sk",
+          "traffic": "100+"
+        },
+        {
+          "title": "frosinone vs lazio",
+          "traffic": "100+"
+        },
+        {
+          "title": "telstar",
+          "traffic": "200+"
+        },
+        {
+          "title": "alexis mac allister",
+          "traffic": "100+"
+        },
+        {
+          "title": "dion markx",
+          "traffic": "200+"
+        },
+        {
+          "title": "masayoshi yokoyama",
+          "traffic": "200+"
+        },
+        {
+          "title": "irjen. pol.",
+          "traffic": "1000+"
+        }
+      ]
     }
   ]
 }
