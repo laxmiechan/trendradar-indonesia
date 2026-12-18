@@ -816,6 +816,54 @@
           "traffic": "200+"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-18T23:33:11.383660+00:00",
+      "trends_updated_at": "2026-12-18T23:30:51.096354+00:00",
+      "total_trends": 10,
+      "news_count": 16,
+      "topics": [
+        {
+          "title": "jepang",
+          "traffic": "2000+"
+        },
+        {
+          "title": "frosinone calcio vs lazio",
+          "traffic": "200+"
+        },
+        {
+          "title": "petir",
+          "traffic": "200+"
+        },
+        {
+          "title": "kejuaraan klub asean",
+          "traffic": "5000+"
+        },
+        {
+          "title": "bayern munich vs sv werder bremen standings",
+          "traffic": "500+"
+        },
+        {
+          "title": "rating avengers doomsday",
+          "traffic": "100+"
+        },
+        {
+          "title": "u.s. lecce vs inter milan standings",
+          "traffic": "500+"
+        },
+        {
+          "title": "pospay bsu 2026",
+          "traffic": "500+"
+        },
+        {
+          "title": "paolo maldini",
+          "traffic": "200+"
+        },
+        {
+          "title": "davide frattesi",
+          "traffic": "100+"
+        }
+      ]
     }
   ]
 }
