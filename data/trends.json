@@ -1,11 +1,179 @@
 {
-  "updated_at": "2026-12-17T22:59:51.398080+00:00",
+  "updated_at": "2026-12-18T02:03:06.054567+00:00",
   "total_trends": 10,
   "trends": [
     {
-      "title": "promo superindo",
-      "published": "Thu, 17 Dec 2026 14:20:00 -0800",
+      "title": "sudaryono",
+      "published": "Thu, 17 Dec 2026 17:50:00 -0800",
       "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Waka Komisi IX DPR Harap Sudaryono Tetap Kepala BGN di Tengah Isu Jadi Mentan",
+          "url": "https://news.detik.com/berita/d-8803125/waka-komisi-ix-dpr-harap-sudaryono-tetap-kepala-bgn-di-tengah-isu-jadi-mentan",
+          "source": "detikNews"
+        },
+        {
+          "title": "GMPK DKI Usulkan Sudaryono Jadi Menteri Pertanian, Rekam Jejaknya Khatam dari Hulu ke Hilir",
+          "url": "https://terasmedia.co/jakarta/46079/gmpk-dki-usulkan-sudaryono-jadi-menteri-pertanian-rekam-jejaknya-khatam-dari-hulu-ke-hilir/",
+          "source": "Teras Media"
+        },
+        {
+          "title": "Rusman Patawari Soroti Rekam Jejak Sudaryono di Tengah Pengisian Jabatan Menteri Pertanian",
+          "url": "https://www.siaranindonesia.com/baca/20261216/rusman-patawari-soroti-rekam-jejak-sudaryono-di-tengah-pengisian-jabatan-menteri-pertanian.html",
+          "source": "Siaran Indonesia"
+        }
+      ]
+    },
+    {
+      "title": "promo indomaret",
+      "published": "Thu, 17 Dec 2026 17:40:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": []
+    },
+    {
+      "title": "bts",
+      "published": "Thu, 17 Dec 2026 17:40:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "BTS dan Jakarta yang Bersiap Ungu",
+          "url": "https://megapolitan.kompas.com/read/2026/12/18/07452051/bts-dan-jakarta-yang-bersiap-ungu",
+          "source": "Kompas.com"
+        },
+        {
+          "title": "Soal BTS Jalan-jalan ke Balai Kota, Pramono Sebut Cuma Penawaran",
+          "url": "https://www.detik.com/pop/korean-wave/d-8802955/soal-bts-jalan-jalan-ke-balai-kota-pramono-sebut-cuma-penawaran",
+          "source": "detikcom"
+        },
+        {
+          "title": "Pramono Anung Bakal Ikut Nonton Konser BTS 29 Desember: Saya Termasuk ARMY Walau Gadungan - kumparan.com",
+          "url": "https://kumparan.com/kumparannews/pramono-anung-bakal-ikut-nonton-konser-bts-29-desember-saya-termasuk-army-walau-gadungan-28mZPQjgNsp",
+          "source": "Kumparan.com"
+        }
+      ]
+    },
+    {
+      "title": "arsul sani",
+      "published": "Thu, 17 Dec 2026 17:30:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Sidang Dugaan Ijazah S3 Palsu Arsul Sani, Pelapor Bacakan Bukti Email Otoritas Polandia",
+          "url": "https://nasional.kompas.com/read/2026/12/17/12085871/sidang-dugaan-ijazah-s3-palsu-arsul-sani-pelapor-bacakan-bukti-email?page=all",
+          "source": "Kompas.com"
+        },
+        {
+          "title": "Arsul Sani Diadukan Lagi ke MKMK soal Keabsahan Gelar Doktor, Pelapor Sebut Ada Novum - kumparan.com",
+          "url": "https://kumparan.com/kumparannews/arsul-sani-diadukan-lagi-ke-mkmk-soal-keabsahan-gelar-doktor-pelapor-sebut-ada-novum-28lo0nqbfqf",
+          "source": "Kumparan.com"
+        },
+        {
+          "title": "Mengabarkan dengan Cepat dan Akurat",
+          "url": "https://riaumandiri.co/article/132793/alumni-pendidikan-tinggi-polandia-subhan-yusuf-yakin-gelar-doktor-hakim-mk-arsul-sani-sah",
+          "source": "Riau Mandiri"
+        }
+      ]
+    },
+    {
+      "title": "bupati",
+      "published": "Thu, 17 Dec 2026 17:30:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Apkasi Outlook 2027",
+          "url": "https://www.antarafoto.com/id/view/2931995/apkasi-outlook-2027",
+          "source": "ANTARA Foto"
+        },
+        {
+          "title": "Wamendagri Bima Ajak Bupati Kolaborasi Majukan Daerah",
+          "url": "https://news.detik.com/berita/d-8802994/wamendagri-bima-ajak-bupati-kolaborasi-majukan-daerah",
+          "source": "detikNews"
+        },
+        {
+          "title": "Wamen Dalam Negeri Bima Arya serap aspirasi Apkasi terkait TKD",
+          "url": "https://bali.antaranews.com/berita/421973/wamen-dalam-negeri-bima-arya-serap-aspirasi-apkasi-terkait-tkd",
+          "source": "ANTARA News Bali"
+        }
+      ]
+    },
+    {
+      "title": "pacers vs blazers",
+      "published": "Thu, 17 Dec 2026 17:10:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "All Aboard the Struggle Bus as Trail Blazers Take on the Pacers",
+          "url": "https://www.blazersedge.com/gameday-coverage/119882/portland-trail-blazers-indiana-pacers-time-tv-streaming-injury-report",
+          "source": "Blazer's Edge"
+        },
+        {
+          "title": "Portland takes on Indiana on 4-game losing streak",
+          "url": "https://abcnews.com/Sports/wireStory/portland-takes-indiana-4-game-losing-streak-138998433",
+          "source": "ABC News - Breaking News, Latest News and Videos"
+        },
+        {
+          "title": "Polymarket Promo Code: Get a $25 Bonus on Portland Trail Blazers at Indiana Pacers",
+          "url": "https://www.oddschecker.com/us/insight/nba/cng205-20261217-polymarket-promo-code-get-a-$25-bonus-on-portland-trail-blazers-at-indiana-pacers",
+          "source": "Oddschecker"
+        }
+      ]
+    },
+    {
+      "title": "tiket kereta api",
+      "published": "Thu, 17 Dec 2026 17:10:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Sambut angkutan Nataru, KAI Sumut gelar pemeriksaan NAPZA bagi petugas",
+          "url": "https://sumut.antaranews.com/video/5926322/sambut-angkutan-nataru-kai-sumut-gelar-pemeriksaan-napza-bagi-petugas",
+          "source": "ANTARA News Sumatera Utara"
+        },
+        {
+          "title": "Tiket Kereta Diskon 30% saat Nataru, Ini Cara Mendapatkannya",
+          "url": "https://ekbis.harianjogja.com/r-1282964/tiket-kereta-diskon-30-saat-nataru-ini-cara-mendapatkannya",
+          "source": "Harianjogja.com"
+        },
+        {
+          "title": "Mudik Gratis Nataru, KAI Sumut Siapkan 424 Kursi Kereta Api Medan-Rantauprapat",
+          "url": "https://sumatra.bisnis.com/read/20261216/533/2029935/mudik-gratis-nataru-kai-sumut-siapkan-424-kursi-kereta-api-medan-rantauprapat",
+          "source": "Bisnis.com - Semarang"
+        }
+      ]
+    },
+    {
+      "title": "promo jsm alfamart",
+      "published": "Thu, 17 Dec 2026 16:50:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Promo JSM Alfamart Hari Ini 18 Desember 2026, Minyak Goreng Hemat mulai Rp 31.900",
+          "url": "https://www.kompas.com/food/read/2026/12/18/063000175/promo-jsm-alfamart-hari-ini-18-desember-2026-minyak-goreng-hemat-mulai-rp",
+          "source": "Kompas.com"
+        },
+        {
+          "title": "Promo PSM Alfamart Periode 14-15 Desember 2026, Kahf Face Wash Diskon Rp 11.400",
+          "url": "https://momsmoney.kontan.co.id/news/promo-psm-alfamart-periode-14-15-desember-2026-kahf-face-wash-diskon-rp-11400",
+          "source": "kontan.co.id"
+        },
+        {
+          "title": "Alfamart Tawarkan Promo PSM Susu SGM Mulai Rp80.900",
+          "url": "https://www.mediakompeten.co.id/promo-psm-alfamart-susu-sgm",
+          "source": "MediaKompeten"
+        }
+      ]
+    },
+    {
+      "title": "promo jsm superindo",
+      "published": "Thu, 17 Dec 2026 16:50:00 -0800",
+      "traffic": "200+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
@@ -14,9 +182,9 @@
           "source": "Kompas.com"
         },
         {
-          "title": "Superindo Gelar Promo JSM 16 Oktober 2026 dengan Diskon 55 Persen",
-          "url": "https://www.mediakompeten.co.id/promo-jsm-superindo-16-oktober-2026",
-          "source": "MediaKompeten"
+          "title": "Promo JSM Superindo Terbaru Minggu Ini 18-20 Desember 2026, Diskon Natal Beli Tropical Minyak Goreng Rp32 Ribu - disway.id",
+          "url": "https://disway.id/read/985231/promo-jsm-superindo-terbaru-minggu-ini-18-20-desember-2026-diskon-natal-beli-tropical-minyak-goreng-rp32-ribu",
+          "source": "Disway"
         },
         {
           "title": "Superindo Tawarkan Promo Super Festa 14 Desember 2026",
@@ -26,209 +194,25 @@
       ]
     },
     {
-      "title": "andriy lunin",
-      "published": "Thu, 17 Dec 2026 14:10:00 -0800",
+      "title": "francesco bagnaia",
+      "published": "Thu, 17 Dec 2026 16:40:00 -0800",
       "traffic": "500+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Darius: \"El gol es mío, da igual\"",
-          "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261217/1004264437/darius-gol-da-igual.html",
-          "source": "Mundo Deportivo"
+          "title": "Pecco Bagnaia given Marco Bezzecchi warning ahead of 2027 Aprilia switch",
+          "url": "https://www.crash.net/motogp/news/1112258/1/pecco-bagnaia-given-marco-bezzecchi-warning-ahead-2027-aprilia-switch",
+          "source": "Crash.net"
         },
         {
-          "title": "Real Madrid sufrió al minuto con Ávila, pero Lunin se la tapó a Antonio Molina",
-          "url": "https://www.vermouth-deportivo.com.ar/real-madrid-sufrio-al-minuto-con-avila-pero-lunin-se-la-tapo-a-antonio-molina/",
-          "source": "Vermouth Deportivo"
+          "title": "MotoGP, Rivola and the day Aprilia became Rocky to take on Ducati",
+          "url": "https://www.gpone.com/en/2026/12/17/motogp/rivola-and-the-day-aprilia-became-rocky-to-take-on-ducati.html",
+          "source": "GPOne.com"
         },
         {
-          "title": "Lunin marca para el Real Ávila",
-          "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261217/1004264427/lunin-marca-real-avila.html",
-          "source": "Mundo Deportivo"
-        }
-      ]
-    },
-    {
-      "title": "klasemen as monaco fc vs lincoln red imps f.c.",
-      "published": "Thu, 17 Dec 2026 14:10:00 -0800",
-      "traffic": "500+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Monaco vs Lincoln Red Imps: UEFA Conference League stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cqx2x55g45gxt",
-          "source": "BBC"
-        },
-        {
-          "title": "ASM – LRI: A stroll to top spot",
-          "url": "https://onefootball.com/en/news/asm-lri-a-stroll-to-top-spot-43980963",
-          "source": "OneFootball"
-        },
-        {
-          "title": "« I Am a Better Coach Than I Was a Year Ago » : AS Monaco Head Coach Filipe Luís Reflects on His Year Ahead of Thursday’s Final Conference League League-Phase Match Against Lincoln",
-          "url": "https://www.nicematin.com/en/sports/football/i-am-a-better-coach-than-i-was-a-year-ago-as-monaco-head-coach-filipe-luis-reflects-on-his-year-ahead-of-thursday-s-final-conference-league-league-phase-match-against-lincoln-10776637",
-          "source": "Nice-Matin"
-        }
-      ]
-    },
-    {
-      "title": "vinícius júnior",
-      "published": "Thu, 17 Dec 2026 14:10:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Ex-PSG diz que Luis Enrique 'adora' Vini Jr e abre portas do clube: 'Jogador de primeira linha'",
-          "url": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17649820/ex-psg-luis-enrique-adora-vini-jr-abre-portas-clube-jogador-primeira-linha",
-          "source": "ESPN Brasil"
-        },
-        {
-          "title": "Oportunidade de ouro: o PSG vai atrás de Vinicius Júnior na janela de inverno?",
-          "url": "https://www.goal.com/br/not%C3%ADcias/oportunidade-de-ouro-o-psg-vai-atras-de-vinicius-junior-na-janela-de-inverno/blt45cc3793a9677d3c",
-          "source": "Goal.com"
-        },
-        {
-          "title": "Ex-PSG vê Vini Jr. como oportunidade para o clube francês e garante: “Luis Enrique o adora”",
-          "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/17/ex-psg-ve-vini-jr-como-oportunidade-para-o-clube-frances-e-garante-luis-enrique-o-adora.ghtml",
-          "source": "ge"
-        }
-      ]
-    },
-    {
-      "title": "dana",
-      "published": "Thu, 17 Dec 2026 14:00:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Dana White not sold Conor McGregor actually comes back for another fight",
-          "url": "https://www.mmafighting.com/ufc/526750/dana-white-not-sold-conor-mcgregor-actually-comes-back-for-another-fight",
-          "source": "MMA Fighting"
-        },
-        {
-          "title": "Dana White addresses Conor McGregor’s UFC return: ‘A lot harder the richer you get’",
-          "url": "https://sports.yahoo.com/mma/articles/dana-white-addresses-conor-mcgregor-141055480.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Dana White unsure Conor McGregor can find 'that head space' for another UFC comeback",
-          "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/17/dana-white-has-reservations-about-another-conor-mcgregor-ufc-comeback/93275134007/",
-          "source": "MMA Junkie"
-        }
-      ]
-    },
-    {
-      "title": "korupsi",
-      "published": "Thu, 17 Dec 2026 13:20:00 -0800",
-      "traffic": "500+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Tersangka soal Aliran Fee Proyek DJKA ke Anggota DPR: Sebagian Benar",
-          "url": "https://nasional.kompas.com/read/2026/12/18/05160751/tersangka-soal-aliran-fee-proyek-djka-ke-anggota-dpr-sebagian-benar",
-          "source": "Kompas.com"
-        },
-        {
-          "title": "KPK Tahan Eks Pejabat Kemenhub Tersangka Kasus Korupsi Proyek Jalur KA",
-          "url": "https://news.detik.com/berita/d-8802912/kpk-tahan-eks-pejabat-kemenhub-tersangka-kasus-korupsi-proyek-jalur-ka",
-          "source": "detikNews"
-        },
-        {
-          "title": "Tersangka Mantan Terpidana Harno Trimadi Janji Bongkar Keterlibatan Belasan Anggota Komisi V DPR",
-          "url": "https://www.inilah.com/tersangka-mantan-terpidana-harno-trimadi-janji-bongkar-keterlibatan-belasan-anggota-komisi-v-dpr",
-          "source": "Inilah.com"
-        }
-      ]
-    },
-    {
-      "title": "europa conference league",
-      "published": "Thu, 17 Dec 2026 13:10:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Licensable picture: Real Madrid v Valencia Basket - Euroleague in Madrid, Spain.",
-          "url": "https://www.reutersconnect.com/item/real-madrid-v-valencia-basket-euroleague-in-madrid-spain/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBCWjE4VkY",
-          "source": "Reuters Connect"
-        },
-        {
-          "title": "Licensable picture: Real Madrid v Valencia Basket - Euroleague in Madrid, Spain.",
-          "url": "https://www.reutersconnect.com/item/real-madrid-v-valencia-basket-euroleague-in-madrid-spain/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBCWjE4QlI",
-          "source": "Reuters Connect"
-        },
-        {
-          "title": "Licensable picture: Real Madrid v Valencia Basket - Euroleague in Madrid, Spain.",
-          "url": "https://www.reutersconnect.com/item/real-madrid-v-valencia-basket-euroleague-in-madrid-spain/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBCWjE4WDc",
-          "source": "Reuters Connect"
-        }
-      ]
-    },
-    {
-      "title": "agf aarhus",
-      "published": "Thu, 17 Dec 2026 13:00:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Inter Club d'Escaldes vs AGF: UEFA Conference League stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cqn0dnnlzew8t",
-          "source": "BBC"
-        },
-        {
-          "title": "IC Escaldes vs Aarhus",
-          "url": "https://www.coinbase.com/predictions/event/KXUECLGAME-26DEC17ESCAGF?marketTicker=KXUECLGAME-26DEC17ESCAGF-TIE-KALSHI",
-          "source": "Coinbase"
-        },
-        {
-          "title": "Inter Club d’Escaldes v AGF: preview, betting tips and best odds",
-          "url": "https://www.toffeeweb.com/inter-club-d-escaldes-v-agf-betting-tips-europa-conference-league-17-12/",
-          "source": "ToffeeWeb"
-        }
-      ]
-    },
-    {
-      "title": "benfica vs tondela",
-      "published": "Thu, 17 Dec 2026 12:40:00 -0800",
-      "traffic": "2000+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Prestianni entrou e fez estragos: o golo do empate do Benfica (vídeo)",
-          "url": "https://www.abola.pt/noticias/prestianni-entrou-e-fez-estragos-o-golo-do-empate-do-benfica-video-2026121722041457549",
-          "source": "A Bola"
-        },
-        {
-          "title": "FOTOS: as melhores imagens do duelo para a Taça de Portugal entre Benfica e Tondela",
-          "url": "https://cnnportugal.iol.pt/fotos/fotos-as-melhores-imagens-do-duelo-para-a-taca-de-portugal-entre-benfica-e-tondela/6b246066d34e08e17ee2e144",
-          "source": "CNN Portugal"
-        },
-        {
-          "title": "Surpresa: foi com este golo que o Tondela se apanhou a vencer o Benfica na Luz",
-          "url": "https://www.record.pt/multimedia/videos/detalhe/surpresa-foi-com-este-golo-que-o-tondela-se-apanhou-a-vencer-o-benfica-na-luz?ref=Capas_Ultimas",
-          "source": "Record"
-        }
-      ]
-    },
-    {
-      "title": "madrid vs",
-      "published": "Thu, 17 Dec 2026 12:40:00 -0800",
-      "traffic": "2000+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Real Ávila 1-3 Real Madrid (Dec 17, 2026) Game Analysis",
-          "url": "https://www.espn.com/soccer/report/_/gameId/401938083",
-          "source": "ESPN"
-        },
-        {
-          "title": "Immediate Reaction: Real Avilés 1-3 Real Madrid",
-          "url": "https://www.managingmadrid.com/real-madrid-cf-domestic-cups/116836/immediate-reaction-real-aviles-1-3-real-madrid",
-          "source": "Managing Madrid"
-        },
-        {
-          "title": "Ávila-Real Madrid: Copa del Rey begins",
-          "url": "https://www.realmadrid.com/en-US/news/football/first-team/fixtures/avila-real-madrid-arranca-la-copa-del-rey-17-12-2026",
-          "source": "Real Madrid CF | Web Oficial"
+          "title": "Aprilia sets date to unveil Bagnaia and Bezzecchi’s radical new 850cc MotoGP bike",
+          "url": "https://grandepremio.com/en/motogp/aprilia-sets-date-to-unveil-bagnaia-and-bezzecchis-radical-new-850cc-motogp-bike/",
+          "source": "Grande Prêmio"
         }
       ]
     }

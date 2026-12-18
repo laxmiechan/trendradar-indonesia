@@ -1,155 +1,120 @@
 {
-  "updated_at": "2026-12-16T18:49:28.686185+00:00",
-  "fetched_at": "2026-12-16T18:49:28.686185+00:00",
-  "latest_seen_at": "2026-12-16T07:30:00+00:00",
+  "updated_at": "2026-12-18T02:03:06.138229+00:00",
+  "fetched_at": "2026-12-18T02:03:06.138229+00:00",
+  "latest_seen_at": "2026-12-17T10:00:00+00:00",
   "search_window_hours": 24,
-  "total_news": 21,
+  "total_news": 16,
   "articles": [
     {
-      "title": "BIM proyeksikan penumpang Natal dan Tahun Baru 2026 / 2027 naik 4 persen",
-      "url": "https://www.antaranews.com/berita/5923604/bim-proyeksikan-penumpang-natal-dan-tahun-baru-2026-2027-naik-4-persen",
-      "source": "antaranews.com",
-      "published": "20261216T073000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Persaingan Himpun Dana Makin Ketat , Belanja Promosi Bank Besar Beda Strategi",
-      "url": "https://keuangan.kontan.co.id/news/persaingan-himpun-dana-makin-ketat-belanja-promosi-bank-besar-beda-strategi",
-      "source": "keuangan.kontan.co.id",
-      "published": "20261216T073000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Reaktor Baru Beroperasi , China Salip AS sebagai Pemilik PLTN Terbesar Dunia",
-      "url": "https://www.liputan6.com/bisnis/read/8355185/reaktor-baru-beroperasi-china-salip-as-sebagai-pemilik-pltn-terbesar-dunia",
+      "title": "Cara Menjaga Pertemanan Tetap Sehat , Bangun Hubungan yang Saling Menguatkan",
+      "url": "https://www.liputan6.com/citizen6/read/8355898/cara-menjaga-pertemanan-tetap-sehat-bangun-hubungan-yang-saling-menguatkan",
       "source": "liputan6.com",
-      "published": "20261216T073000Z",
+      "published": "20261217T100000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Wapres Amran Awali Rapat Jam 05 . 00 , Kumpulkan Pejabat Hingga Bahas Papua",
-      "url": "https://news.republika.co.id/berita/tq4mpe377/wapres-amran-awali-rapat-jam-0500-kumpulkan-pejabat-hingga-bahas-papua",
-      "source": "news.republika.co.id",
-      "published": "20261216T073000Z",
+      "title": "Tempat Makan yang Pernah Didatangi Member BTS di Jakarta : Okezone Women",
+      "url": "https://women.okezone.com/read/2026/12/17/25/3260416/tempat-makan-yang-pernah-didatangi-member-bts-di-jakarta",
+      "source": "women.okezone.com",
+      "published": "20261217T100000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Harga Pangan 16 Desember 2026 : Cabai Rawit Merah Tembus Rp 111 . 200 per Kg",
-      "url": "https://www.liputan6.com/bisnis/read/8355048/harga-pangan-16-desember-2026-cabai-rawit-merah-tembus-rp-111200-per-kg",
+      "title": "Pillbox Hat Jadi Tren Lagi , Intip Gaya Jennie BLACKPINK hingga Kwon Eun - bi : Okezone Women",
+      "url": "https://women.okezone.com/read/2026/12/17/194/3260406/pillbox-hat-jadi-tren-lagi-intip-gaya-jennie-blackpink-hingga-kwon-eun-bi",
+      "source": "women.okezone.com",
+      "published": "20261217T100000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Spesial HUT BRI ke - 131 , Cek Promo Blibli BRI Bank Day dengan Hemat hingga Rp2 Juta",
+      "url": "https://www.liputan6.com/bisnis/read/8355982/spesial-hut-bri-ke-131-cek-promo-blibli-bri-bank-day-dengan-hemat-hingga-rp2-juta",
       "source": "liputan6.com",
-      "published": "20261216T073000Z",
+      "published": "20261217T100000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Warga Bogor Rasakan Manfaat Jargas , Memasak Lebih Praktis dan Hemat",
-      "url": "https://www.liputan6.com/bisnis/read/8355109/warga-bogor-rasakan-manfaat-jargas-memasak-lebih-praktis-dan-hemat",
+      "title": "Tingkatkan Literasi , MNC Peduli Gelar Aktivitas Kreatif dan Literasi Anak di RPTRA Amir Hamzah : Okezone Women",
+      "url": "https://women.okezone.com/read/2026/12/17/612/3260417/tingkatkan-literasi-mnc-peduli-gelar-aktivitas-kreatif-dan-literasi-anak-di-rptra-amir-hamzah",
+      "source": "women.okezone.com",
+      "published": "20261217T100000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Kaki dan Tangan Adly Fairuz Diborgol , Praktisi Hukum : Dia Penjahat Besar",
+      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1951263-kaki-dan-tangan-adly-fairuz-diborgol-praktisi-hukum-dia-penjahat-besar",
+      "source": "viva.co.id",
+      "published": "20261217T100000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Laba bersih LPEI melesat 214 persen capai Rp226 miliar per kuartal III",
+      "url": "https://www.antaranews.com/berita/5925758/laba-bersih-lpei-melesat-214-persen-capai-rp226-miliar-per-kuartal-iii",
+      "source": "antaranews.com",
+      "published": "20261217T100000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Dirjen Pajak Bantah Omongan Mahfud MD soal Menagih Pajak : Itu Bukan Resmi dari Kami",
+      "url": "https://www.viva.co.id/berita/nasional/1951277-dirjen-pajak-bantah-omongan-mahfud-md-soal-menagih-pajak-itu-bukan-resmi-dari-kami",
+      "source": "viva.co.id",
+      "published": "20261217T100000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Lurah Pegangsaan Apresiasi Aktivitas Kreatif dan Literasi Anak dari MNC Peduli di RPTRA Amir Hamzah : Okezone Women",
+      "url": "https://women.okezone.com/read/2026/12/17/612/3260410/lurah-pegangsaan-apresiasi-aktivitas-kreatif-dan-literasi-anak-dari-mnc-peduli-di-rptra-amir-hamzah",
+      "source": "women.okezone.com",
+      "published": "20261217T100000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "DJP himpun Rp327 miliar lewat pengingat tunggakan pajak di WhatsApp",
+      "url": "https://www.antaranews.com/berita/5925776/djp-himpun-rp327-miliar-lewat-pengingat-tunggakan-pajak-di-whatsapp",
+      "source": "antaranews.com",
+      "published": "20261217T100000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Jasa Marga Siapkan 4 Tol Fungsional hingga SPKLU Antisipasi Perjalanan Nataru",
+      "url": "https://www.liputan6.com/bisnis/read/8355993/jasa-marga-siapkan-4-tol-fungsional-hingga-spklu-antisipasi-perjalanan-nataru",
       "source": "liputan6.com",
-      "published": "20261216T073000Z",
+      "published": "20261217T100000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Keluar Tol Bisa Istirahat Tanpa Tambahan Tarif , Jasa Marga Siapkan 9 Lokasi",
-      "url": "https://www.liputan6.com/bisnis/read/8355103/keluar-tol-bisa-istirahat-tanpa-tambahan-tarif-jasa-marga-siapkan-9-lokasi",
-      "source": "liputan6.com",
-      "published": "20261216T073000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Window Dressing Jadi Harapan Sekuritas di Tengah Perlambatan Transaksi Saham",
-      "url": "https://keuangan.kontan.co.id/news/window-dressing-jadi-harapan-sekuritas-di-tengah-perlambatan-transaksi-saham",
-      "source": "keuangan.kontan.co.id",
-      "published": "20261216T073000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Badillo tantang Vargas demi rebut sabuk juara WBC Silver",
-      "url": "https://www.antaranews.com/berita/5923598/badillo-tantang-vargas-demi-rebut-sabuk-juara-wbc-silver",
+      "title": "Spesifikasi lengkap Motorola Razr Flex 27 terungkap jelang debut",
+      "url": "https://www.antaranews.com/berita/5925770/spesifikasi-lengkap-motorola-razr-flex-27-terungkap-jelang-debut",
       "source": "antaranews.com",
-      "published": "20261216T073000Z",
+      "published": "20261217T100000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Indonesia amankan akses pasar AS lewat amendemen perjanjian dagang",
-      "url": "https://www.antaranews.com/berita/5923595/indonesia-amankan-akses-pasar-as-lewat-amendemen-perjanjian-dagang",
+      "title": "KAI Divre II Sumbar dan BNN gelar tes urine petugas jelang Natal",
+      "url": "https://www.antaranews.com/berita/5925773/kai-divre-ii-sumbar-dan-bnn-gelar-tes-urine-petugas-jelang-natal",
       "source": "antaranews.com",
-      "published": "20261216T073000Z",
+      "published": "20261217T100000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Jelang Lawan Persib , Johor Darul Takzim Pernah Dipermalukan Persija dan PSMS",
-      "url": "https://skor.id/posts/798225/jelang-lawan-persib-johor-darul-takzim-pernah-dipermalukan-persija-dan-psms",
-      "source": "skor.id",
-      "published": "20261216T073000Z",
+      "title": "Mendunia , Rektor UIN SMH Banten Prof Muhammad Ishom Sabet Penghargaan Internasional Pengabdian Bahasa Arab 2026",
+      "url": "https://banten.viva.co.id/berita/9928-mendunia-rektor-uin-smh-banten-prof-muhammad-ishom-sabet-penghargaan-internasional-pengabdian-bahasa-arab-2026",
+      "source": "banten.viva.co.id",
+      "published": "20261217T100000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Pemerintah tegaskan upaya jaga stabilitas harga pangan jelang Nataru",
-      "url": "https://www.antaranews.com/berita/5923607/pemerintah-tegaskan-upaya-jaga-stabilitas-harga-pangan-jelang-nataru",
+      "title": "Ribka Haluk Minta Pemda Garap Ekonomi Kreatif , Target Pertumbuhan 8 Persen Jadi Sorotan",
+      "url": "https://www.viva.co.id/berita/nasional/1951272-ribka-haluk-minta-pemda-garap-ekonomi-kreatif-target-pertumbuhan-8-persen-jadi-sorotan",
+      "source": "viva.co.id",
+      "published": "20261217T100000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "BP BUMN perkuat layanan publik melalui transformasi perum",
+      "url": "https://www.antaranews.com/berita/5925761/bp-bumn-perkuat-layanan-publik-melalui-transformasi-perum",
       "source": "antaranews.com",
-      "published": "20261216T073000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Bandara SSK II lepas perdana penerbangan rute Pekanbaru - Bandung",
-      "url": "https://www.antaranews.com/berita/5923610/bandara-ssk-ii-lepas-perdana-penerbangan-rute-pekanbaru-bandung",
-      "source": "antaranews.com",
-      "published": "20261216T073000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Kementrans bahas model administrasi terpadu amankan lahan transmigran",
-      "url": "https://www.antaranews.com/berita/5923592/kementrans-bahas-model-administrasi-terpadu-amankan-lahan-transmigran",
-      "source": "antaranews.com",
-      "published": "20261216T073000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "SAPA 129 : Dari layanan aduan menjadi garda perlindungan perempuan - anak",
-      "url": "https://www.antaranews.com/berita/5923601/sapa-129-dari-layanan-aduan-menjadi-garda-perlindungan-perempuan-anak",
-      "source": "antaranews.com",
-      "published": "20261216T073000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Profil Yenny Wahid , Putri Gus Dur yang Diduga Disandera dengan Pintu Digembok di Kowani",
-      "url": "https://www.jawapos.com/jabodetabek/2612160113/profil-yenny-wahid-putri-gus-dur-yang-diduga-disandera-dengan-pintu-digembok-di-kowani",
-      "source": "jawapos.com",
-      "published": "20261216T053000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "I . League Tegaskan Hadiah Juara Persib Sudah Dibayar Sebelum Somasi Dilayangkan",
-      "url": "https://www.jawapos.com/sepak-bola-indonesia/2612160095/ileague-tegaskan-hadiah-juara-persib-sudah-dibayar-sebelum-somasi-dilayangkan",
-      "source": "jawapos.com",
-      "published": "20261216T053000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "BI Diprediksi Naikkan Suku Bunga Lagi , Efek Rupiah Melemah dan Potensi Inflasi",
-      "url": "https://www.jawapos.com/ekonomi/2612160093/bi-diprediksi-naikkan-suku-bunga-lagi-efek-rupiah-melemah-dan-potensi-inflasi",
-      "source": "jawapos.com",
-      "published": "20261216T053000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Respons Pernyataan Presiden , FEB UI Tegaskan Komitmen Independensi Akademik",
-      "url": "https://www.jawapos.com/pendidikan/2612160096/respons-pernyataan-presiden-feb-ui-tegaskan-komitmen-independensi-akademik",
-      "source": "jawapos.com",
-      "published": "20261216T053000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Top 3 Citizen : Tips Mengatasi Gugup Interview , Cara Mendidik Anak Sukses , hingga Kebiasaan Jalan Pagi",
-      "url": "https://www.liputan6.com/citizen6/read/8354964/top-3-citizen-tips-mengatasi-gugup-interview-cara-mendidik-anak-sukses-hingga-kebiasaan-jalan-pagi",
-      "source": "liputan6.com",
-      "published": "20261216T053000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Bea Cukai Dorong Penguatan Pengawasan Rokok Elektronik , BRIN Tekankan Pentingnya Penegakan Regulasi",
-      "url": "https://www.jawapos.com/ekonomi/2612160115/bea-cukai-dorong-penguatan-pengawasan-rokok-elektronik-brin-tekankan-pentingnya-penegakan-regulasi",
-      "source": "jawapos.com",
-      "published": "20261216T053000Z",
+      "published": "20261217T100000Z",
       "language": "Indonesian"
     }
   ]

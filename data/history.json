@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-11T01:56:32.867282+00:00",
-      "trends_updated_at": "2026-12-11T01:54:10.885950+00:00",
-      "total_trends": 10,
-      "news_count": 33,
-      "topics": [
-        {
-          "title": "cruz azul vs guadalajara",
-          "traffic": "200+"
-        },
-        {
-          "title": "khutbah jumat bulan rajab",
-          "traffic": "100+"
-        },
-        {
-          "title": "nets vs pelicans",
-          "traffic": "100+"
-        },
-        {
-          "title": "cek desil",
-          "traffic": "2000+"
-        },
-        {
-          "title": "wizards vs pacers",
-          "traffic": "200+"
-        },
-        {
-          "title": "wapres terpilih",
-          "traffic": "100+"
-        },
-        {
-          "title": "cesc fàbregas",
-          "traffic": "100+"
-        },
-        {
-          "title": "heat vs cavaliers",
-          "traffic": "200+"
-        },
-        {
-          "title": "uang",
-          "traffic": "500+"
-        },
-        {
-          "title": "gadi eizenkot",
-          "traffic": "1000+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-11T17:59:22.292799+00:00",
       "trends_updated_at": "2026-12-11T17:57:00.999464+00:00",
       "total_trends": 10,
@@ -718,6 +670,54 @@
         {
           "title": "madrid vs",
           "traffic": "2000+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-18T02:05:40.651899+00:00",
+      "trends_updated_at": "2026-12-18T02:03:06.054567+00:00",
+      "total_trends": 10,
+      "news_count": 16,
+      "topics": [
+        {
+          "title": "sudaryono",
+          "traffic": "100+"
+        },
+        {
+          "title": "promo indomaret",
+          "traffic": "100+"
+        },
+        {
+          "title": "bts",
+          "traffic": "100+"
+        },
+        {
+          "title": "arsul sani",
+          "traffic": "100+"
+        },
+        {
+          "title": "bupati",
+          "traffic": "100+"
+        },
+        {
+          "title": "pacers vs blazers",
+          "traffic": "200+"
+        },
+        {
+          "title": "tiket kereta api",
+          "traffic": "100+"
+        },
+        {
+          "title": "promo jsm alfamart",
+          "traffic": "200+"
+        },
+        {
+          "title": "promo jsm superindo",
+          "traffic": "200+"
+        },
+        {
+          "title": "francesco bagnaia",
+          "traffic": "500+"
         }
       ]
     }
