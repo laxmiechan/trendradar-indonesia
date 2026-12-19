@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-12T09:23:05.831600+00:00",
-      "trends_updated_at": "2026-12-12T09:21:12.250975+00:00",
-      "total_trends": 10,
-      "news_count": 3,
-      "topics": [
-        {
-          "title": "persipura jayapura",
-          "traffic": "200+"
-        },
-        {
-          "title": "psps",
-          "traffic": "100+"
-        },
-        {
-          "title": "live china",
-          "traffic": "200+"
-        },
-        {
-          "title": "krisis",
-          "traffic": "200+"
-        },
-        {
-          "title": "a-league",
-          "traffic": "200+"
-        },
-        {
-          "title": "arisan",
-          "traffic": "200+"
-        },
-        {
-          "title": "garuda indonesia",
-          "traffic": "100+"
-        },
-        {
-          "title": "melbourne victory vs newcastle jets",
-          "traffic": "5000+"
-        },
-        {
-          "title": "punch monyet jepang",
-          "traffic": "2000+"
-        },
-        {
-          "title": "madura united vs adhyaksa",
-          "traffic": "20000+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-13T01:29:45.342590+00:00",
       "trends_updated_at": "2026-12-13T01:27:55.497040+00:00",
       "total_trends": 10,
@@ -958,6 +910,54 @@
         {
           "title": "dalai lama",
           "traffic": "200+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-19T14:33:30.431246+00:00",
+      "trends_updated_at": "2026-12-19T14:30:54.628479+00:00",
+      "total_trends": 10,
+      "news_count": 17,
+      "topics": [
+        {
+          "title": "persiku vs persikad depok",
+          "traffic": "200+"
+        },
+        {
+          "title": "starhub",
+          "traffic": "100+"
+        },
+        {
+          "title": "man city vs hull city",
+          "traffic": "10000+"
+        },
+        {
+          "title": "elversberg vs hamburger",
+          "traffic": "200+"
+        },
+        {
+          "title": "penyuapan",
+          "traffic": "100+"
+        },
+        {
+          "title": "as roma vs juventus",
+          "traffic": "2000+"
+        },
+        {
+          "title": "persiraja vs psms",
+          "traffic": "1000+"
+        },
+        {
+          "title": "mainz 05 vs koln",
+          "traffic": "500+"
+        },
+        {
+          "title": "bundesliga 2",
+          "traffic": "200+"
+        },
+        {
+          "title": "vfl wolfsburg",
+          "traffic": "100+"
         }
       ]
     }

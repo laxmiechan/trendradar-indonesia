@@ -1,10 +1,73 @@
 {
-  "updated_at": "2026-12-19T02:31:01.799097+00:00",
-  "fetched_at": "2026-12-19T02:31:01.799097+00:00",
-  "latest_seen_at": "2026-12-19T01:00:00+00:00",
-  "search_window_hours": 3,
-  "total_news": 8,
+  "updated_at": "2026-12-19T14:30:54.688322+00:00",
+  "fetched_at": "2026-12-19T14:30:54.688322+00:00",
+  "latest_seen_at": "2026-12-19T08:30:00+00:00",
+  "search_window_hours": 24,
+  "total_news": 17,
   "articles": [
+    {
+      "title": "Anggota DPR minta Polri usut tuntas kematian bos showroom di Depok",
+      "url": "https://www.antaranews.com/berita/5928734/anggota-dpr-minta-polri-usut-tuntas-kematian-bos-showroom-di-depok",
+      "source": "antaranews.com",
+      "published": "20261219T083000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Jill Gladys Maafkan Suami di Tengah Proses Cerai , Sepakat Jalani Co - Parenting",
+      "url": "https://lifestyle.sindonews.com/read/1785159/187/jill-gladys-maafkan-suami-di-tengah-proses-cerai-sepakat-jalani-co-parenting-1797660725",
+      "source": "lifestyle.sindonews.com",
+      "published": "20261219T083000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Chery Bakal Setop Jual Mobil Bensin di RI , Mulai 2027 Fokus ke Elektrifikasi",
+      "url": "https://www.viva.co.id/otomotif/1951580-chery-bakal-setop-jual-mobil-bensin-di-ri-mulai-2027-fokus-ke-elektrifikasi",
+      "source": "viva.co.id",
+      "published": "20261219T083000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "13 Spot Ungu di Jakarta Sambut Konser BTS , Monas hingga Kota Tua Wajib Dikunjungi ARMY",
+      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1951528-13-spot-ungu-di-jakarta-sambut-konser-bts-monas-hingga-kota-tua-wajib-dikunjungi-army",
+      "source": "viva.co.id",
+      "published": "20261219T083000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Enam Agenda Menanti Timnas Indonesia , John Herdman Dituntut Siap",
+      "url": "https://bandung.viva.co.id/bola/60599-enam-agenda-menanti-timnas-indonesia-john-herdman-dituntut-siap",
+      "source": "bandung.viva.co.id",
+      "published": "20261219T083000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Mitchell Baker Bikin Klub Eropa Melirik , Striker Timnas Ini Jadi Rebutan ?",
+      "url": "https://bandung.viva.co.id/bola/60618-mitchell-baker-bikin-klub-eropa-melirik-striker-timnas-ini-jadi-rebutan",
+      "source": "bandung.viva.co.id",
+      "published": "20261219T083000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Waspada Akun Palsu Mengatasnamakan BRI ! Masyarakat Diimbau Hati - Hati Atas Modus Penipuan di Medsos",
+      "url": "https://www.viva.co.id/bisnis/1951587-waspada-akun-palsu-mengatasnamakan-bri-masyarakat-diimbau-hati-hati-atas-modus-penipuan-di-medsos",
+      "source": "viva.co.id",
+      "published": "20261219T083000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Cetak lulusan terampil , SMK bukan satuan pendidikan kelas dua",
+      "url": "https://www.antaranews.com/berita/5928752/cetak-lulusan-terampil-smk-bukan-satuan-pendidikan-kelas-dua",
+      "source": "antaranews.com",
+      "published": "20261219T083000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Kapolri Suyudi terima penganugerahan Bintang Bhayangkara Utama",
+      "url": "https://www.antaranews.com/berita/5928767/kapolri-suyudi-terima-penganugerahan-bintang-bhayangkara-utama",
+      "source": "antaranews.com",
+      "published": "20261219T083000Z",
+      "language": "Indonesian"
+    },
     {
       "title": "Reshuffle Kabinet Perlu Besar - besaran , Geng Makar Harus Dibersihkan",
       "url": "https://nasional.sindonews.com/read/1785043/12/reshuffle-kabinet-perlu-besar-besaran-geng-makar-harus-dibersihkan-1797631948",
