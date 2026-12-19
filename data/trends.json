@@ -1,234 +1,224 @@
 {
-  "updated_at": "2026-12-19T18:42:41.881494+00:00",
+  "updated_at": "2026-12-19T21:58:30.427283+00:00",
   "total_trends": 10,
   "trends": [
     {
-      "title": "waldemar anton",
-      "published": "Sat, 19 Dec 2026 10:30:00 -0800",
+      "title": "dominik livaković",
+      "published": "Sat, 19 Dec 2026 13:30:00 -0800",
       "traffic": "200+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Tätlichkeit! Waldemar Anton fliegt gegen Leipzig mit vom Platz",
-          "url": "https://www.sport1.de/news/fussball/bundesliga/2026/12/taetlichkeit-waldemar-anton-fliegt-gegen-leipzig-vom-platz",
-          "source": "SPORT1"
-        },
-        {
-          "title": "1:0! BVB-Rot nach Tätlichkeit! RB Leipzig – Borussia Dortmund im LIVE-Ticker",
-          "url": "https://sportbild.bild.de/fussball/1-bundesliga/1-0-bvb-rot-nach-taetlichkeit-rb-leipzig-borussia-dortmund-im-live-ticker-6b26b23b5b72af4e45edab5e",
-          "source": "Sport Bild"
-        },
-        {
-          "title": "BVB-Verteidiger wird im Titel-Showdown vom Helden zum Sündenbock 🟥",
-          "url": "https://onefootball.com/de/news/bvb-verteidiger-wird-im-titel-showdown-vom-helden-zum-suendenbock-43992749",
-          "source": "OneFootball"
-        }
-      ]
-    },
-    {
-      "title": "fortuna sittard",
-      "published": "Sat, 19 Dec 2026 10:20:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Sparta op bezoek bij Fortuna (0-0) • Prachtig eerbetoon Sparta aan Jules Deelder",
-          "url": "https://nos.nl/liveblog/2644643-sparta-op-bezoek-bij-fortuna-0-0-prachtig-eerbetoon-sparta-aan-jules-deelder",
-          "source": "NOS"
-        },
-        {
-          "title": "LIVE Eredivisie | Invallers bezorgen AZ overwinning bij Excelsior, Fortuna en Sparta trappen af",
-          "url": "https://www.telegraaf.nl/sport/voetbal/live-eredivisie-invallers-bezorgen-az-overwinning-bij-excelsior-fortuna-en-sparta-trappen-af/166444985.html",
-          "source": "De Telegraaf"
-        },
-        {
-          "title": "Liveblog Fortuna Sittard – Sparta Rotterdam",
-          "url": "https://www.sparta-rotterdam.nl/liveblog-fortuna-sittard-sparta-rotterdam-3/?wereld=clubliefde",
-          "source": "Sparta Rotterdam"
-        }
-      ]
-    },
-    {
-      "title": "cng",
-      "published": "Sat, 19 Dec 2026 10:20:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "CNG Pengganti LPG 3 Kg Meluncur Tahun Depan",
-          "url": "https://finance.detik.com/energi/d-8804268/cng-pengganti-lpg-3-kg-meluncur-tahun-depan",
-          "source": "detikFinance"
-        },
-        {
-          "title": "Apa Kabar Proyek CNG 3 Kg yang Disiapkan Jadi Alternatif Pengganti LPG 3 Kg? - kumparan.com",
-          "url": "https://kumparan.com/kumparanbisnis/apa-kabar-proyek-cng-3-kg-yang-disiapkan-jadi-alternatif-pengganti-lpg-3-kg-28nDRFEMaOu",
-          "source": "Kumparan.com"
-        },
-        {
-          "title": "Impor LPG Indonesia Capai 81%, DEN Dorong Diversifikasi Energi",
-          "url": "https://ekonomi.bisnis.com/read/20261217/44/2030598/impor-lpg-indonesia-capai-81-den-dorong-diversifikasi-energi",
-          "source": "Bisnis.com - Ekonomi"
-        }
-      ]
-    },
-    {
-      "title": "liverpool",
-      "published": "Sat, 19 Dec 2026 10:00:00 -0800",
-      "traffic": "2000+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Liverpool vs Tottenham Hotspur: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c6174j4jk17xt",
-          "source": "BBC"
-        },
-        {
-          "title": "Team news: Confirmed Liverpool line-up v Tottenham Hotspur",
-          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-tottenham-hotspur",
-          "source": "Liverpool FC"
-        },
-        {
-          "title": "Confirmed line-ups | Liverpool vs Spurs",
-          "url": "https://www.tottenhamhotspur.com/news/1271835/confirmed-line-ups-liverpool-vs-spurs",
-          "source": "Tottenham Hotspur"
-        }
-      ]
-    },
-    {
-      "title": "osasuna",
-      "published": "Sat, 19 Dec 2026 10:00:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Osasuna vs Villarreal: Tempat menonton, saluran TV, live streaming, dan waktu kick-off | Goal.com Indonesia",
-          "url": "https://www.goal.com/id/berita/saksikan-osasuna-vs-villarreal-secara-langsung-hari-ini-siapa-yang-menyiarkan-laga-ini-di-tv-dan-melalui-live-streaming/bltcb26e0efe9adc876",
+          "title": "Not Balde: Barcelona star considering exit after Flick decision",
+          "url": "https://www.goal.com/en/news/not-balde-barcelona-star-considering-exit-after-flick-decision/blt82f51a5b7ceb295b",
           "source": "Goal.com"
         },
         {
-          "title": "Prediksi Skor Osasuna vs Villarreal, Head to Head Statistik La Liga",
-          "url": "https://jambi.tribunnews.com/superball/1213586/prediksi-skor-osasuna-vs-villarreal-head-to-head-statistik-la-liga",
-          "source": "Tribunjambi.com"
-        },
-        {
-          "title": "Villarreal Hadapi Osasuna dengan Empat Pemain Absen",
-          "url": "https://centralbatam.co.id/villarreal-empat-pemain-absen-osasuna",
-          "source": "CentralBatam"
-        }
-      ]
-    },
-    {
-      "title": "mario gila",
-      "published": "Sat, 19 Dec 2026 10:00:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Milan, l’infortunio di Gila da brividi: dolore straziante, barella, poi gli applausi. Tifosi furiosi con Marinelli: “Caqueret impunito”",
-          "url": "https://www.virgilio.it/sport/milan-infortunio-gila-infiammazione-ginocchio-recupero-amorim-985018",
-          "source": "Virgilio"
-        },
-        {
-          "title": "TRIBUNA.COM * SERIE A: «È AMORIM-BALL! UN'AZIONE DA APPLAUSI SBLOCCA MILAN-COMO: PULISIC FA 50 IN ROSSONERO, L'ASSISTMAN È INSOSPETTABILE",
-          "url": "https://www.agenziagiornalisticaopinione.it/opinionmix/tribuna-com-serie-a-e-amorim-ball-unazione-da-applausi-sblocca-milan-como-pulisic-fa-50-in-rossonero-lassistman-e-insospettabile/",
-          "source": "www.agenziagiornalisticaopinione.it"
-        },
-        {
-          "title": "Pulisic, 50° gol con il Milan: rossoneri avanti sul Como",
-          "url": "https://www.tufutbolero.com/it/notizie/pulisic-50-gol-con-il-milan-rossoneri-avanti-sul-como-72981e",
+          "title": "Livakovic's agent denies the Barça keeper wants to leave in January",
+          "url": "https://www.tufutbolero.com/en/news/livakovic-s-agent-denies-the-barca-keeper-wants-to-leave-in-2d4697",
           "source": "Tu Futbolero"
+        },
+        {
+          "title": "He didn't even start in the King's Cup, Livakovic is considering leaving Barcelona",
+          "url": "https://www.gazetaexpress.com/en/He-didn%27t-even-start-in-the-King%27s-Cup--Livakovic-is-considering-leaving-Barcelona./",
+          "source": "Gazeta Express"
         }
       ]
     },
     {
-      "title": "ac milan",
-      "published": "Sat, 19 Dec 2026 09:40:00 -0800",
-      "traffic": "2000+",
+      "title": "gus iqdam banyuwangi",
+      "published": "Sat, 19 Dec 2026 13:30:00 -0800",
+      "traffic": "100+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Tempat Nonton AC Milan vs Como – Serie A 2026/27: Duel Papan Atas di San Siro pada Pekan ke-16",
-          "url": "https://www.vidio.com/blog/ac-milan-vs-como-serie-a-2026-27/",
-          "source": "Vidio"
+          "title": "Bertepatan Harjaba ke-255, Bupati Ipuk Resmikan Masjid Baabussalam Kantor Bupati Banyuwangi",
+          "url": "https://banyuwangikab.go.id/berita/bertepatan-harjaba-ke-255-bupati-ipuk-resmikan-masjid-baabussalam-kantor-bupati-banyuwangi",
+          "source": "Portal Banyuwangi"
         },
         {
-          "title": "“Orang bilang Leicester akan tersisih” - Cesc Fabregas bicara peluang Lazio meraih Scudetto dan puji AC Milan asuhan Ruben Amorim jelang duel Serie A",
-          "url": "https://www.goal.com/id/berita/orang-bilang-leicester-akan-tersisih-cesc-fabregas-bicara-peluang-lazio-meraih-scudetto-dan-puji-ac-milan-asuhan-ruben-amorim-jelang-duel-serie-a/bltcd5915e9fadfb76a",
-          "source": "Goal.com"
+          "title": "HUT ke-255 Banyuwangi, Relawan Angkut 6,8 Ton Sampah dari Sungai",
+          "url": "https://www.detik.com/jatim/berita/d-8804008/hut-ke-255-banyuwangi-relawan-angkut-6-8-ton-sampah-dari-sungai",
+          "source": "detikcom"
         },
         {
-          "title": "Link Live Streaming Liga Italia: AC Milan Vs Como",
-          "url": "https://www.bola.com/dunia/read/8357147/link-live-streaming-liga-italia-ac-milan-vs-como",
-          "source": "Bola.com"
+          "title": "Ancak Agung Meriahkan Hari Jadi ke-255 Kabupaten Banyuwangi",
+          "url": "https://www.suara.com/foto/2026/12/18/100000/ancak-agung-meriahkan-hari-jadi-ke-255-kabupaten-banyuwangi",
+          "source": "Suara.com"
         }
       ]
     },
     {
-      "title": "galatasaray",
-      "published": "Sat, 19 Dec 2026 09:40:00 -0800",
+      "title": "hasil liga italia",
+      "published": "Sat, 19 Dec 2026 13:20:00 -0800",
       "traffic": "1000+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Galatasaray'da Lucas Torreira sakatlandı",
-          "url": "https://www.ntvspor.net/futbol/galeri-galatasarayda-lucas-torreira-sakatlandi-435091",
-          "source": "NTVSpor"
+          "title": "Hajar Lecce 5-1, Inter Milan terus bayangi Lazio di puncak",
+          "url": "https://sulteng.antaranews.com/berita/405080/hajar-lecce-5-1-inter-milan-terus-bayangi-lazio-di-puncak",
+          "source": "ANTARA News Sulteng"
         },
         {
-          "title": "Uğur Uçar tarihe geçti! Süper Lig’de bir ilki başardı",
-          "url": "https://www.alanyapostasi.com.tr/ugur-ucar-tarihe-gecti-super-ligde-bir-ilki-basardi",
-          "source": "Alanya Postası"
+          "title": "Inter, trio pencetak 30 gol yang layak dipuji menutupi statistik mengkhawatirkan: Chivu memberi contoh lewat kemarahannya",
+          "url": "https://www.goal.com/id/berita/inter-trio-pencetak-30-gol-yang-layak-dipuji-menutupi-statistik-mengkhawatirkan-chivu-memberi-contoh-lewat-kemarahannya/blt121b9733d8fa7af0",
+          "source": "Goal.com"
         },
         {
-          "title": "Atamazsan kazanamazsın",
-          "url": "https://www.fotospor.com.tr/galatasaray/atamazsan-kazanamazsin-719648",
-          "source": "Fotospor"
+          "title": "Chivu-Barella Satu Suara: Kalahkan Lazio!",
+          "url": "https://bola.kompas.com/read/2026/12/19/11462098/chivu-barella-satu-suara-kalahkan-lazio",
+          "source": "Kompas.com"
         }
       ]
     },
     {
-      "title": "paok",
-      "published": "Sat, 19 Dec 2026 09:40:00 -0800",
+      "title": "klasemen fc barcelona vs real sociedad",
+      "published": "Sat, 19 Dec 2026 13:20:00 -0800",
       "traffic": "100+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "PAOK Ungkap Desain Stadion Toumba Baru Berkapasitas 35000 Kursi",
-          "url": "https://peradaban.id/paok-stadion-toumba-baru",
-          "source": "Peradaban.id"
-        },
-        {
-          "title": "PAOK Ungkap Desain Stadion Toumba dan Bidik Chris Jones",
-          "url": "https://beritajejaring.co.id/paok-stadion-toumba-chris-jones",
-          "source": "BeritaJejaring.co.id"
-        },
-        {
-          "title": "PAOK FC Unveils New Images of Populous-Designed Stadium",
-          "url": "https://populous.com/article/paok-fc-unveils-new-images-of-populous-designed-stadium",
-          "source": "Populous"
+          "title": "Persita Bidik Kemenangan Lawan Bhayangkara FC demi Kembali ke Puncak",
+          "url": "https://www.beritasatu.com/sport/3047872/persita-bidik-kemenangan-lawan-bhayangkara-fc-demi-kembali-ke-puncak",
+          "source": "BeritaSatu.com"
         }
       ]
     },
     {
-      "title": "vfl bochum",
-      "published": "Sat, 19 Dec 2026 09:30:00 -0800",
+      "title": "mikel oyarzabal",
+      "published": "Sat, 19 Dec 2026 13:20:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Reus se rindió al campeón del Mundo",
+          "url": "https://www.marca.com/futbol/copa-rey/2026/12/17/reus-rindio-campeon-mundo.html",
+          "source": "MARCA"
+        },
+        {
+          "title": "El alcalde de Antequera quiere hacer un homenaje a Mikel Oyarzabal",
+          "url": "https://www.noticiasdegipuzkoa.eus/reala/2026/12/19/alcalde-antequera-quiere-homenaje-mikel-11874140.html",
+          "source": "Noticias de Gipuzkoa"
+        },
+        {
+          "title": "El campeón del mundo de fútbol con España que acabó ovacionado en el Estadi Municipal de Reus",
+          "url": "https://www.diaridetarragona.com/deportes/reus-fc-reddis/278486/campeon-mundo-futbol-espana-acabo-ovacionado-estadi-municipal-reus.html",
+          "source": "Diari de Tarragona"
+        }
+      ]
+    },
+    {
+      "title": "arsenal vs manchester united",
+      "published": "Sat, 19 Dec 2026 13:20:00 -0800",
       "traffic": "200+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Topspiel in Liga 2: FCM in Bochum! Petrik Sander hat in einer Sache kein Verständnis für Rösler",
-          "url": "https://www.bild.de/sport/fussball/topspiel-in-liga-2-fcm-in-bochum-petrik-sander-hat-in-einer-sache-kein-verstaendnis-fuer-roesler-6b242cadc696b5361dcb2f5a",
-          "source": "BILD"
+          "title": "Head-to-Head Arsenal vs Manchester United 2026/27",
+          "url": "https://www.vidio.com/blog/head-to-head-arsenal-vs-manchester-united/",
+          "source": "Vidio"
         },
         {
-          "title": "Zweitligist bärenstark - Legionär träumt mit Kult-Klub vom ganz großen Coup",
-          "url": "https://www.krone.at/4419186",
-          "source": "Kronen Zeitung"
+          "title": "Peluang Besar Arteta Perpanjang Nestapa MU",
+          "url": "https://www.kompas.id/artikel/peluang-besar-arteta-perpanjang-nestapa-pochettino?open_from=Olahraga_Page",
+          "source": "Kompas.id"
         },
         {
-          "title": "Jahresabschluss im Ruhrgebiet",
-          "url": "https://1.fc-magdeburg.de/news/detail/jahresabschluss-im-ruhrgebiet",
-          "source": "FC Magdeburg"
+          "title": "Jadwal Liga Inggris Malam Ini: Man City dan Liverpool Main",
+          "url": "https://www.detik.com/jabar/sepakbola/d-8804903/jadwal-liga-inggris-malam-ini-man-city-dan-liverpool-main",
+          "source": "detikcom"
+        }
+      ]
+    },
+    {
+      "title": "nick woltemade",
+      "published": "Sat, 19 Dec 2026 13:10:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Carnevali schließt Spalletti-Wechsel vor Roma-Juventus aus",
+          "url": "https://www.tufutbolero.com/de/nachrichten/carnevali-schlie-t-spalletti-wechsel-vor-roma-juventus-aus-ea5c4c",
+          "source": "Tu Futbolero"
+        },
+        {
+          "title": "Spalletti, Trinkspruch ohne Geschenke: „Die Rentiere haben etwas den Weg verloren... Aber Turin ist mein Zuhause“",
+          "url": "https://www.gazzetta.it/de/fussball/mannschaften/juventus/news/18-12-2026/spalletti-beim-weihnachtstoast-juve-nichts-ist-verloren-turin-ist-mein-zuhause.shtml",
+          "source": "La Gazzetta dello Sport"
+        },
+        {
+          "title": "Prognose für das Spiel AS Rom gegen Juventus: Heimvorteil",
+          "url": "https://www.vietnam.vn/de/nhan-dinh-as-roma-vs-juventus-diem-tua-san-nha",
+          "source": "Vietnam.vn"
+        }
+      ]
+    },
+    {
+      "title": "gerard martín",
+      "published": "Sat, 19 Dec 2026 12:50:00 -0800",
+      "traffic": "500+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Expulsión de Gerard Martín, que se pierde el derbi",
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004265090/expulsion-gerard-martin-pierde-derbi.html",
+          "source": "Mundo Deportivo"
+        },
+        {
+          "title": "📸 ¡Antes Dortmund, ahora Barça! Roja a un crack por patada en la cara",
+          "url": "https://es-us.noticias.yahoo.com/deportes/dortmund-bar%C3%A7a-roja-crack-patada-211300101.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Roja directa: así fue la expulsión de Gerard Martin en el Barca vs Real Sociedad",
+          "url": "https://www.365scores.com/es/news/roja-directa-barca-gerard-martin/",
+          "source": "365Scores"
+        }
+      ]
+    },
+    {
+      "title": "juventus",
+      "published": "Sat, 19 Dec 2026 12:30:00 -0800",
+      "traffic": "5000+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Roma-Juventus, le pagelle dei bianconeri: gigante Woltemade, Kolo è ovunque. Sorpresa Cambiaso",
+          "url": "https://www.sportmediaset.mediaset.it/calcio/roma-juventus-le-pagelle-dei-bianconeri-gigante-woltemade-kolo-e-ovunque-sorpresa-cambiaso_120332852-202602k.shtml",
+          "source": "Sportmediaset"
+        },
+        {
+          "title": "Roma: Rensch convocato per la Juve, tifosi contro Figc e Aia",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/roma-rensch-convocato-per-la-juve-tifosi-contro-figc-e-aia_2bf38e1f-78fb-4498-a45c-53a617643c69.html",
+          "source": "ANSA"
+        },
+        {
+          "title": "Roma, l’Olimpico esplode per Gasp. Fischi assordanti per Spalletti",
+          "url": "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/19-153414118/roma_lolimpico_esplode_per_gasp_fischi_assordanti_per_spalletti",
+          "source": "Corriere dello Sport"
+        }
+      ]
+    },
+    {
+      "title": "raphinha",
+      "published": "Sat, 19 Dec 2026 12:20:00 -0800",
+      "traffic": "2000+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Tempat Nonton Pekan Ke-17 La Liga 2026/27: Barcelona Hadapi Sociedad, Madrid Tantang Deportivo",
+          "url": "https://www.vidio.com/blog/pekan-ke-17-la-liga-2026-27/",
+          "source": "Vidio"
+        },
+        {
+          "title": "Pratinjau Barcelona vs Real Sociedad di LaLiga: Barcelona pertaruhkan rekor sempurna di kandang",
+          "url": "https://www.goal.com/id/berita/pratinjau-barcelona-vs-real-sociedad-di-laliga-barcelona-pertaruhkan-rekor-sempurna-di-kandang/blt5929385ddecfb96f",
+          "source": "Goal.com"
+        },
+        {
+          "title": "Jadwal dan Klasemen Liga Spanyol: Barcelona 8 Poin di Atas Real Madrid",
+          "url": "https://sport.detik.com/sepakbola/liga-spanyol/d-8803972/jadwal-dan-klasemen-liga-spanyol-barcelona-8-poin-di-atas-real-madrid",
+          "source": "detikSport"
         }
       ]
     }
