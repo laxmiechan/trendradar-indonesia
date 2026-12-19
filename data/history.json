@@ -960,6 +960,54 @@
           "traffic": "100+"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-19T18:44:56.897227+00:00",
+      "trends_updated_at": "2026-12-19T18:42:41.881494+00:00",
+      "total_trends": 10,
+      "news_count": 17,
+      "topics": [
+        {
+          "title": "waldemar anton",
+          "traffic": "200+"
+        },
+        {
+          "title": "fortuna sittard",
+          "traffic": "200+"
+        },
+        {
+          "title": "cng",
+          "traffic": "100+"
+        },
+        {
+          "title": "liverpool",
+          "traffic": "2000+"
+        },
+        {
+          "title": "osasuna",
+          "traffic": "200+"
+        },
+        {
+          "title": "mario gila",
+          "traffic": "100+"
+        },
+        {
+          "title": "ac milan",
+          "traffic": "2000+"
+        },
+        {
+          "title": "galatasaray",
+          "traffic": "1000+"
+        },
+        {
+          "title": "paok",
+          "traffic": "100+"
+        },
+        {
+          "title": "vfl bochum",
+          "traffic": "200+"
+        }
+      ]
     }
   ]
 }
