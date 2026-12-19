@@ -864,6 +864,54 @@
           "traffic": "100+"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-19T02:32:43.976871+00:00",
+      "trends_updated_at": "2026-12-19T02:31:01.462154+00:00",
+      "total_trends": 10,
+      "news_count": 8,
+      "topics": [
+        {
+          "title": "msci",
+          "traffic": "100+"
+        },
+        {
+          "title": "tanggal merah desember 2026",
+          "traffic": "200+"
+        },
+        {
+          "title": "dario baccin",
+          "traffic": "100+"
+        },
+        {
+          "title": "sekuritas",
+          "traffic": "500+"
+        },
+        {
+          "title": "gsw",
+          "traffic": "100+"
+        },
+        {
+          "title": "megaspeed",
+          "traffic": "100+"
+        },
+        {
+          "title": "whitecaps vs new england",
+          "traffic": "500+"
+        },
+        {
+          "title": "spurs vs bulls",
+          "traffic": "200+"
+        },
+        {
+          "title": "banjir",
+          "traffic": "500+"
+        },
+        {
+          "title": "hornets vs thunder",
+          "traffic": "200+"
+        }
+      ]
     }
   ]
 }

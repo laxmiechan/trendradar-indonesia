@@ -1,120 +1,64 @@
 {
-  "updated_at": "2026-12-18T02:03:06.138229+00:00",
-  "fetched_at": "2026-12-18T02:03:06.138229+00:00",
-  "latest_seen_at": "2026-12-17T10:00:00+00:00",
-  "search_window_hours": 24,
-  "total_news": 16,
+  "updated_at": "2026-12-19T02:31:01.799097+00:00",
+  "fetched_at": "2026-12-19T02:31:01.799097+00:00",
+  "latest_seen_at": "2026-12-19T01:00:00+00:00",
+  "search_window_hours": 3,
+  "total_news": 8,
   "articles": [
     {
-      "title": "Cara Menjaga Pertemanan Tetap Sehat , Bangun Hubungan yang Saling Menguatkan",
-      "url": "https://www.liputan6.com/citizen6/read/8355898/cara-menjaga-pertemanan-tetap-sehat-bangun-hubungan-yang-saling-menguatkan",
+      "title": "Reshuffle Kabinet Perlu Besar - besaran , Geng Makar Harus Dibersihkan",
+      "url": "https://nasional.sindonews.com/read/1785043/12/reshuffle-kabinet-perlu-besar-besaran-geng-makar-harus-dibersihkan-1797631948",
+      "source": "nasional.sindonews.com",
+      "published": "20261219T010000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Jimly Usul Wapres Dipilih MPR , Johan Rosihan PKS : Perlu Kajian Mendalam",
+      "url": "https://nasional.sindonews.com/read/1785051/12/jimly-usul-wapres-dipilih-mpr-johan-rosihan-pks-perlu-kajian-mendalam-1797635575",
+      "source": "nasional.sindonews.com",
+      "published": "20261219T010000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "16 Pemain Keturunan Belanda Masuk Pantauan John Herdman",
+      "url": "https://bandung.viva.co.id/olahraga/60570-16-pemain-keturunan-belanda-masuk-pantauan-john-herdman",
+      "source": "bandung.viva.co.id",
+      "published": "20261219T010000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "IHSG Melemah 0 , 06 % dalam Sepekan , Aksi Jual Investor Asing Sentuh Rp1 , 35 Triliun",
+      "url": "https://ekbis.sindonews.com/read/1785053/178/ihsg-melemah-006-dalam-sepekan-aksi-jual-investor-asing-sentuh-rp135-triliun-1797639143",
+      "source": "ekbis.sindonews.com",
+      "published": "20261219T010000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Perundungan Bukan Kenakalan Biasa , Anak Butuh Lingkungan Aman dan Peduli",
+      "url": "https://kesehatan.liputan6.com/psikologi/read/8356440/perundungan-bukan-kenakalan-biasa-anak-butuh-lingkungan-aman-dan-peduli",
+      "source": "kesehatan.liputan6.com",
+      "published": "20261219T010000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "KPK Raup Rp52 , 3 Miliar dari Lelang Barang Rampasan Koruptor Sepanjang 2026",
+      "url": "https://nasional.sindonews.com/read/1785055/13/kpk-raup-rp523-miliar-dari-lelang-barang-rampasan-koruptor-sepanjang-2026-1797639134",
+      "source": "nasional.sindonews.com",
+      "published": "20261219T010000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Perbandingan Bek Manchester United dan Rekan Cristiano Ronaldo yang Diincar Setan Merah",
+      "url": "https://www.liputan6.com/bola/read/8356884/perbandingan-bek-manchester-united-dan-rekan-cristiano-ronaldo-yang-diincar-setan-merah",
       "source": "liputan6.com",
-      "published": "20261217T100000Z",
+      "published": "20261219T010000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Tempat Makan yang Pernah Didatangi Member BTS di Jakarta : Okezone Women",
-      "url": "https://women.okezone.com/read/2026/12/17/25/3260416/tempat-makan-yang-pernah-didatangi-member-bts-di-jakarta",
-      "source": "women.okezone.com",
-      "published": "20261217T100000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Pillbox Hat Jadi Tren Lagi , Intip Gaya Jennie BLACKPINK hingga Kwon Eun - bi : Okezone Women",
-      "url": "https://women.okezone.com/read/2026/12/17/194/3260406/pillbox-hat-jadi-tren-lagi-intip-gaya-jennie-blackpink-hingga-kwon-eun-bi",
-      "source": "women.okezone.com",
-      "published": "20261217T100000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Spesial HUT BRI ke - 131 , Cek Promo Blibli BRI Bank Day dengan Hemat hingga Rp2 Juta",
-      "url": "https://www.liputan6.com/bisnis/read/8355982/spesial-hut-bri-ke-131-cek-promo-blibli-bri-bank-day-dengan-hemat-hingga-rp2-juta",
-      "source": "liputan6.com",
-      "published": "20261217T100000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Tingkatkan Literasi , MNC Peduli Gelar Aktivitas Kreatif dan Literasi Anak di RPTRA Amir Hamzah : Okezone Women",
-      "url": "https://women.okezone.com/read/2026/12/17/612/3260417/tingkatkan-literasi-mnc-peduli-gelar-aktivitas-kreatif-dan-literasi-anak-di-rptra-amir-hamzah",
-      "source": "women.okezone.com",
-      "published": "20261217T100000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Kaki dan Tangan Adly Fairuz Diborgol , Praktisi Hukum : Dia Penjahat Besar",
-      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1951263-kaki-dan-tangan-adly-fairuz-diborgol-praktisi-hukum-dia-penjahat-besar",
-      "source": "viva.co.id",
-      "published": "20261217T100000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Laba bersih LPEI melesat 214 persen capai Rp226 miliar per kuartal III",
-      "url": "https://www.antaranews.com/berita/5925758/laba-bersih-lpei-melesat-214-persen-capai-rp226-miliar-per-kuartal-iii",
-      "source": "antaranews.com",
-      "published": "20261217T100000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Dirjen Pajak Bantah Omongan Mahfud MD soal Menagih Pajak : Itu Bukan Resmi dari Kami",
-      "url": "https://www.viva.co.id/berita/nasional/1951277-dirjen-pajak-bantah-omongan-mahfud-md-soal-menagih-pajak-itu-bukan-resmi-dari-kami",
-      "source": "viva.co.id",
-      "published": "20261217T100000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Lurah Pegangsaan Apresiasi Aktivitas Kreatif dan Literasi Anak dari MNC Peduli di RPTRA Amir Hamzah : Okezone Women",
-      "url": "https://women.okezone.com/read/2026/12/17/612/3260410/lurah-pegangsaan-apresiasi-aktivitas-kreatif-dan-literasi-anak-dari-mnc-peduli-di-rptra-amir-hamzah",
-      "source": "women.okezone.com",
-      "published": "20261217T100000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "DJP himpun Rp327 miliar lewat pengingat tunggakan pajak di WhatsApp",
-      "url": "https://www.antaranews.com/berita/5925776/djp-himpun-rp327-miliar-lewat-pengingat-tunggakan-pajak-di-whatsapp",
-      "source": "antaranews.com",
-      "published": "20261217T100000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Jasa Marga Siapkan 4 Tol Fungsional hingga SPKLU Antisipasi Perjalanan Nataru",
-      "url": "https://www.liputan6.com/bisnis/read/8355993/jasa-marga-siapkan-4-tol-fungsional-hingga-spklu-antisipasi-perjalanan-nataru",
-      "source": "liputan6.com",
-      "published": "20261217T100000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Spesifikasi lengkap Motorola Razr Flex 27 terungkap jelang debut",
-      "url": "https://www.antaranews.com/berita/5925770/spesifikasi-lengkap-motorola-razr-flex-27-terungkap-jelang-debut",
-      "source": "antaranews.com",
-      "published": "20261217T100000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "KAI Divre II Sumbar dan BNN gelar tes urine petugas jelang Natal",
-      "url": "https://www.antaranews.com/berita/5925773/kai-divre-ii-sumbar-dan-bnn-gelar-tes-urine-petugas-jelang-natal",
-      "source": "antaranews.com",
-      "published": "20261217T100000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Mendunia , Rektor UIN SMH Banten Prof Muhammad Ishom Sabet Penghargaan Internasional Pengabdian Bahasa Arab 2026",
-      "url": "https://banten.viva.co.id/berita/9928-mendunia-rektor-uin-smh-banten-prof-muhammad-ishom-sabet-penghargaan-internasional-pengabdian-bahasa-arab-2026",
-      "source": "banten.viva.co.id",
-      "published": "20261217T100000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Ribka Haluk Minta Pemda Garap Ekonomi Kreatif , Target Pertumbuhan 8 Persen Jadi Sorotan",
-      "url": "https://www.viva.co.id/berita/nasional/1951272-ribka-haluk-minta-pemda-garap-ekonomi-kreatif-target-pertumbuhan-8-persen-jadi-sorotan",
-      "source": "viva.co.id",
-      "published": "20261217T100000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "BP BUMN perkuat layanan publik melalui transformasi perum",
-      "url": "https://www.antaranews.com/berita/5925761/bp-bumn-perkuat-layanan-publik-melalui-transformasi-perum",
-      "source": "antaranews.com",
-      "published": "20261217T100000Z",
+      "title": "BMKG Prediksi Seluruh Wilayah Jakarta Diguyur Hujan Sabtu 19 Desember , Waspada Petir !",
+      "url": "https://daerah.sindonews.com/read/1785045/6/bmkg-prediksi-seluruh-wilayah-jakarta-diguyur-hujan-sabtu-19-desember-waspada-petir-1797631954",
+      "source": "daerah.sindonews.com",
+      "published": "20261219T010000Z",
       "language": "Indonesian"
     }
   ]
