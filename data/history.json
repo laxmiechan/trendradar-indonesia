@@ -1104,6 +1104,54 @@
           "traffic": "200+"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-20T11:58:01.924847+00:00",
+      "trends_updated_at": "2026-12-20T11:56:09.408038+00:00",
+      "total_trends": 10,
+      "news_count": 17,
+      "topics": [
+        {
+          "title": "harga bbm hari ini",
+          "traffic": "200+"
+        },
+        {
+          "title": "sara duterte",
+          "traffic": "100+"
+        },
+        {
+          "title": "gianluigi donnarumma",
+          "traffic": "500+"
+        },
+        {
+          "title": "torino vs cagliari",
+          "traffic": "100+"
+        },
+        {
+          "title": "bali",
+          "traffic": "200+"
+        },
+        {
+          "title": "fiorentina bologna",
+          "traffic": "5000+"
+        },
+        {
+          "title": "sunderland vs crystal palace",
+          "traffic": "2000+"
+        },
+        {
+          "title": "klasemen bri",
+          "traffic": "100+"
+        },
+        {
+          "title": "torino",
+          "traffic": "100+"
+        },
+        {
+          "title": "ramalan shio hari ini",
+          "traffic": "2000+"
+        }
+      ]
     }
   ]
 }
