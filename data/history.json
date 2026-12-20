@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-13T01:29:45.342590+00:00",
-      "trends_updated_at": "2026-12-13T01:27:55.497040+00:00",
-      "total_trends": 10,
-      "news_count": 6,
-      "topics": [
-        {
-          "title": "s-400",
-          "traffic": "100+"
-        },
-        {
-          "title": "mu vs palace",
-          "traffic": "200+"
-        },
-        {
-          "title": "cavaliers vs warriors",
-          "traffic": "500+"
-        },
-        {
-          "title": "76ers vs magic",
-          "traffic": "500+"
-        },
-        {
-          "title": "wizards vs hornets",
-          "traffic": "200+"
-        },
-        {
-          "title": "cedera",
-          "traffic": "500+"
-        },
-        {
-          "title": "shio",
-          "traffic": "200+"
-        },
-        {
-          "title": "cuaca surabaya",
-          "traffic": "200+"
-        },
-        {
-          "title": "scott mctominay",
-          "traffic": "100+"
-        },
-        {
-          "title": "janice tjen",
-          "traffic": "100+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-13T14:59:03.209874+00:00",
       "trends_updated_at": "2026-12-13T14:57:06.670845+00:00",
       "total_trends": 10,
@@ -1102,6 +1054,54 @@
         {
           "title": "rodri",
           "traffic": "100+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-20T06:04:39.977703+00:00",
+      "trends_updated_at": "2026-12-20T06:01:47.383094+00:00",
+      "total_trends": 10,
+      "news_count": 17,
+      "topics": [
+        {
+          "title": "pln batam",
+          "traffic": "100+"
+        },
+        {
+          "title": "kip kuliah",
+          "traffic": "100+"
+        },
+        {
+          "title": "lebaran 2027 tanggal berapa",
+          "traffic": "200+"
+        },
+        {
+          "title": "kasus enji baskoro",
+          "traffic": "1000+"
+        },
+        {
+          "title": "austin reaves",
+          "traffic": "100+"
+        },
+        {
+          "title": "bank",
+          "traffic": "2000+"
+        },
+        {
+          "title": "quentin grimes",
+          "traffic": "200+"
+        },
+        {
+          "title": "fabio quartararo",
+          "traffic": "200+"
+        },
+        {
+          "title": "marco bezzecchi",
+          "traffic": "500+"
+        },
+        {
+          "title": "brigadir jenderal polisi",
+          "traffic": "200+"
         }
       ]
     }
