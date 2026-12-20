@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-13T14:59:03.209874+00:00",
-      "trends_updated_at": "2026-12-13T14:57:06.670845+00:00",
-      "total_trends": 10,
-      "news_count": 6,
-      "topics": [
-        {
-          "title": "everton",
-          "traffic": "500+"
-        },
-        {
-          "title": "kick",
-          "traffic": "500+"
-        },
-        {
-          "title": "torino",
-          "traffic": "100+"
-        },
-        {
-          "title": "lorient",
-          "traffic": "100+"
-        },
-        {
-          "title": "parma vs fiorentina",
-          "traffic": "100+"
-        },
-        {
-          "title": "deportivo vs bilbao",
-          "traffic": "1000+"
-        },
-        {
-          "title": "evanilson",
-          "traffic": "200+"
-        },
-        {
-          "title": "barca vs mu",
-          "traffic": "100+"
-        },
-        {
-          "title": "ricardo pepi",
-          "traffic": "100+"
-        },
-        {
-          "title": "black clover season 2",
-          "traffic": "100+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-14T05:35:21.708084+00:00",
       "trends_updated_at": "2026-12-14T05:32:46.307911+00:00",
       "total_trends": 10,
@@ -1149,6 +1101,54 @@
         },
         {
           "title": "ramalan shio hari ini",
+          "traffic": "2000+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-20T17:10:22.251545+00:00",
+      "trends_updated_at": "2026-12-20T17:08:15.392421+00:00",
+      "total_trends": 10,
+      "news_count": 17,
+      "topics": [
+        {
+          "title": "ajax",
+          "traffic": "2000+"
+        },
+        {
+          "title": "streaming bola",
+          "traffic": "2000+"
+        },
+        {
+          "title": "atletico madrid vs",
+          "traffic": "100+"
+        },
+        {
+          "title": "alavés vs elche",
+          "traffic": "500+"
+        },
+        {
+          "title": "alaves vs elche",
+          "traffic": "100+"
+        },
+        {
+          "title": "pascal groß",
+          "traffic": "100+"
+        },
+        {
+          "title": "yalla kora",
+          "traffic": "200+"
+        },
+        {
+          "title": "palermo vs entella",
+          "traffic": "100+"
+        },
+        {
+          "title": "christos tzolis",
+          "traffic": "5000+"
+        },
+        {
+          "title": "genoa vs",
           "traffic": "2000+"
         }
       ]
