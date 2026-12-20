@@ -1056,6 +1056,54 @@
           "traffic": "2000+"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-20T00:43:51.408639+00:00",
+      "trends_updated_at": "2026-12-20T00:41:22.288112+00:00",
+      "total_trends": 10,
+      "news_count": 17,
+      "topics": [
+        {
+          "title": "once caldas vs américa de cali",
+          "traffic": "200+"
+        },
+        {
+          "title": "presiden",
+          "traffic": "200+"
+        },
+        {
+          "title": "marvel avengers doomsday movie",
+          "traffic": "100+"
+        },
+        {
+          "title": "river plate",
+          "traffic": "200+"
+        },
+        {
+          "title": "endrick",
+          "traffic": "200+"
+        },
+        {
+          "title": "pendaftaran cpns 2026",
+          "traffic": "1000+"
+        },
+        {
+          "title": "fc barcelona vs real sociedad standings",
+          "traffic": "5000+"
+        },
+        {
+          "title": "klasemen fc utrecht vs sc heerenveen",
+          "traffic": "2000+"
+        },
+        {
+          "title": "persipura jayapura",
+          "traffic": "200+"
+        },
+        {
+          "title": "rodri",
+          "traffic": "100+"
+        }
+      ]
     }
   ]
 }
