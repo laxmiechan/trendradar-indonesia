@@ -1152,6 +1152,54 @@
           "traffic": "2000+"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-20T20:41:47.442600+00:00",
+      "trends_updated_at": "2026-12-20T20:39:47.887662+00:00",
+      "total_trends": 10,
+      "news_count": 13,
+      "topics": [
+        {
+          "title": "susunan pemain deportivo vs real madrid",
+          "traffic": "200+"
+        },
+        {
+          "title": "napoli vs",
+          "traffic": "100+"
+        },
+        {
+          "title": "neel nanda ai",
+          "traffic": "200+"
+        },
+        {
+          "title": "psv vs",
+          "traffic": "100+"
+        },
+        {
+          "title": "pierre-emerick aubameyang",
+          "traffic": "200+"
+        },
+        {
+          "title": "cd santa clara",
+          "traffic": "100+"
+        },
+        {
+          "title": "atalanta",
+          "traffic": "500+"
+        },
+        {
+          "title": "santa clara vs",
+          "traffic": "100+"
+        },
+        {
+          "title": "deportivo vs madrid",
+          "traffic": "20000+"
+        },
+        {
+          "title": "napoli vs atalanta",
+          "traffic": "200+"
+        }
+      ]
     }
   ]
 }

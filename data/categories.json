@@ -1,9 +1,17 @@
 {
-  "updated_at": "2026-12-20T17:10:22.206155+00:00",
+  "updated_at": "2026-12-20T20:41:47.405456+00:00",
   "categories": {
     "Politik": [],
     "Ekonomi": [],
-    "Teknologi": [],
+    "Teknologi": [
+      {
+        "title": "Edukasi Talenta Keamanan Siber , Zentara Luncurkan Platform Pembelajaran Tryhards",
+        "url": "https://momsmoney.kontan.co.id/news/edukasi-talenta-keamanan-siber-zentara-luncurkan-platform-pembelajaran-tryhards",
+        "source": "momsmoney.kontan.co.id",
+        "published": "20261220T174500Z",
+        "category": "Teknologi"
+      }
+    ],
     "Olahraga": [],
     "Entertainment": []
   }
