@@ -1296,6 +1296,54 @@
           "traffic": "200+"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-21T22:57:34.947058+00:00",
+      "trends_updated_at": "2026-12-21T22:55:12.222794+00:00",
+      "total_trends": 10,
+      "news_count": 18,
+      "topics": [
+        {
+          "title": "juventus f.c.",
+          "traffic": "100+"
+        },
+        {
+          "title": "chelsea f.c. vs aston villa standings",
+          "traffic": "2000+"
+        },
+        {
+          "title": "msci",
+          "traffic": "200+"
+        },
+        {
+          "title": "ipswich town f.c.",
+          "traffic": "100+"
+        },
+        {
+          "title": "klasemen chelsea vs aston villa",
+          "traffic": "20000+"
+        },
+        {
+          "title": "porto fc",
+          "traffic": "100+"
+        },
+        {
+          "title": "iñaki williams",
+          "traffic": "100+"
+        },
+        {
+          "title": "hasil liga inggris",
+          "traffic": "1000+"
+        },
+        {
+          "title": "paris saint-germain f.c.",
+          "traffic": "500+"
+        },
+        {
+          "title": "layanan google down",
+          "traffic": "10000+"
+        }
+      ]
     }
   ]
 }
