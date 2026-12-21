@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20T20:39:47.946476+00:00",
-  "fetched_at": "2026-12-20T20:39:47.946476+00:00",
+  "updated_at": "2026-12-21T00:19:41.950423+00:00",
+  "fetched_at": "2026-12-21T00:19:41.950423+00:00",
   "latest_seen_at": "2026-12-20T17:45:00+00:00",
-  "search_window_hours": 3,
-  "total_news": 13,
+  "search_window_hours": 24,
+  "total_news": 21,
   "articles": [
     {
       "title": "Edukasi Talenta Keamanan Siber , Zentara Luncurkan Platform Pembelajaran Tryhards",
@@ -94,6 +94,62 @@
       "url": "https://momsmoney.kontan.co.id/news/waspada-rob-di-3-provinsi-ini-begini-peringatan-dini-bmkg",
       "source": "momsmoney.kontan.co.id",
       "published": "20261220T174500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Kemenhub perkuat kesiapan Pelabuhan Ketapang hadapi Nataru 2027",
+      "url": "https://www.antaranews.com/berita/5929802/kemenhub-perkuat-kesiapan-pelabuhan-ketapang-hadapi-nataru-2027",
+      "source": "antaranews.com",
+      "published": "20261220T121500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "BNN tetapkan dua tersangka baru pada kasus TPPU terkait pesohor AF",
+      "url": "https://www.antaranews.com/berita/5929811/bnn-tetapkan-dua-tersangka-baru-pada-kasus-tppu-terkait-pesohor-af",
+      "source": "antaranews.com",
+      "published": "20261220T121500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Pemira Sumsel Dukung Kapolda Usut 20 Korporasi Diduga Terlibat Karhutla",
+      "url": "https://www.jawapos.com/berita-daerah/2612200344/pemira-sumsel-dukung-kapolda-usut-20-korporasi-diduga-terlibat-karhutla",
+      "source": "jawapos.com",
+      "published": "20261220T121500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Menteri LH tanam pohon untuk memulihkan Gunung Cikuray di Garut",
+      "url": "https://www.antaranews.com/berita/5929814/menteri-lh-tanam-pohon-untuk-memulihkan-gunung-cikuray-di-garut",
+      "source": "antaranews.com",
+      "published": "20261220T121500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "ESDM Proyeksikan Efisiensi Energi Sekitar 37 Persen pada 2030 : Okezone Economy",
+      "url": "https://economy.okezone.com/read/2026/12/20/320/3261005/esdm-proyeksikan-efisiensi-energi-sekitar-37-persen-pada-2030",
+      "source": "economy.okezone.com",
+      "published": "20261220T121500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Libur Nataru , Kendaraan Menuju Timur Trans Jawa Naik 17 , 93 Persen",
+      "url": "https://www.jawapos.com/nasional/2612200348/libur-nataru-kendaraan-menuju-timur-trans-jawa-naik-1793-persen",
+      "source": "jawapos.com",
+      "published": "20261220T121500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Tiga Hari Dicari , Remaja yang Tenggelam di Sungai Cigede Bandung Ditemukan Meninggal",
+      "url": "https://www.viva.co.id/berita/nasional/1951811-tiga-hari-dicari-remaja-yang-tenggelam-di-sungai-cigede-bandung-ditemukan-meninggal",
+      "source": "viva.co.id",
+      "published": "20261220T121500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Pengusaha Minta Penyesuaian Pembatasan Truk Nataru , Ini Alasannya : Okezone Economy",
+      "url": "https://economy.okezone.com/read/2026/12/20/320/3260987/pengusaha-minta-penyesuaian-pembatasan-truk-nataru-ini-alasannya",
+      "source": "economy.okezone.com",
+      "published": "20261220T121500Z",
       "language": "Indonesian"
     }
   ]
