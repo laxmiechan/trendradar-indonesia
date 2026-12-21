@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-14T05:35:21.708084+00:00",
-      "trends_updated_at": "2026-12-14T05:32:46.307911+00:00",
-      "total_trends": 10,
-      "news_count": 6,
-      "topics": [
-        {
-          "title": "hasto kristiyanto",
-          "traffic": "500+"
-        },
-        {
-          "title": "whatsapp bisnis",
-          "traffic": "200+"
-        },
-        {
-          "title": "indosat",
-          "traffic": "100+"
-        },
-        {
-          "title": "drive",
-          "traffic": "2000+"
-        },
-        {
-          "title": "bahan bakar",
-          "traffic": "1000+"
-        },
-        {
-          "title": "trailer terikat janji hari ini",
-          "traffic": "500+"
-        },
-        {
-          "title": "we",
-          "traffic": "200+"
-        },
-        {
-          "title": "te",
-          "traffic": "100+"
-        },
-        {
-          "title": "komdigi",
-          "traffic": "100+"
-        },
-        {
-          "title": "abc",
-          "traffic": "100+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-14T23:16:07.346285+00:00",
       "trends_updated_at": "2026-12-14T23:14:02.133043+00:00",
       "total_trends": 10,
@@ -1246,6 +1198,54 @@
         {
           "title": "harga tepung tapioka",
           "traffic": "200+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-21T06:10:56.012832+00:00",
+      "trends_updated_at": "2026-12-21T06:08:14.020680+00:00",
+      "total_trends": 10,
+      "news_count": 21,
+      "topics": [
+        {
+          "title": "bts jakarta",
+          "traffic": "500+"
+        },
+        {
+          "title": "berita",
+          "traffic": "1000+"
+        },
+        {
+          "title": "kepolisian daerah metropolitan jakarta raya",
+          "traffic": "500+"
+        },
+        {
+          "title": "disney",
+          "traffic": "100+"
+        },
+        {
+          "title": "opera",
+          "traffic": "200+"
+        },
+        {
+          "title": "otoritas jasa keuangan",
+          "traffic": "100+"
+        },
+        {
+          "title": "harga bbm",
+          "traffic": "2000+"
+        },
+        {
+          "title": "irjen ribut hari wibowo",
+          "traffic": "2000+"
+        },
+        {
+          "title": "januari 2027",
+          "traffic": "100+"
+        },
+        {
+          "title": "clippers vs pacers",
+          "traffic": "1000+"
         }
       ]
     }
