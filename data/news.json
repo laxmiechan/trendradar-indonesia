@@ -1,155 +1,134 @@
 {
-  "updated_at": "2026-12-21T00:19:41.950423+00:00",
-  "fetched_at": "2026-12-21T00:19:41.950423+00:00",
-  "latest_seen_at": "2026-12-20T17:45:00+00:00",
-  "search_window_hours": 24,
-  "total_news": 21,
+  "updated_at": "2026-12-21T16:01:31.696957+00:00",
+  "fetched_at": "2026-12-21T16:01:31.696957+00:00",
+  "latest_seen_at": "2026-12-21T13:15:00+00:00",
+  "search_window_hours": 3,
+  "total_news": 18,
   "articles": [
     {
-      "title": "Edukasi Talenta Keamanan Siber , Zentara Luncurkan Platform Pembelajaran Tryhards",
-      "url": "https://momsmoney.kontan.co.id/news/edukasi-talenta-keamanan-siber-zentara-luncurkan-platform-pembelajaran-tryhards",
-      "source": "momsmoney.kontan.co.id",
-      "published": "20261220T174500Z",
+      "title": "Stok CBP Akhir Tahun Diproyeksi 4 , 03 Juta Ton",
+      "url": "https://www.jpnn.com/news/stok-cbp-akhir-tahun-diproyeksi-403-juta-ton",
+      "source": "jpnn.com",
+      "published": "20261221T131500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Virus MERS Kembali Muncul di China setelah 11 Tahun , Satu Orang Tewas",
-      "url": "https://www.viva.co.id/berita/dunia/1951853-virus-mers-kembali-muncul-di-china-setelah-11-tahun-satu-orang-tewas",
+      "title": "Seusai Geledah Rujab , Tim Kejaksaan Bergerak ke Gedung B Kantor Gubernur Kaltim",
+      "url": "https://www.jpnn.com/news/seusai-geledah-rujab-tim-kejaksaan-bergerak-ke-gedung-b-kantor-gubernur-kaltim",
+      "source": "jpnn.com",
+      "published": "20261221T131500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Sinopsis Sinetron  Terikat Janji  Eps 248 : Pengakuan Novan dalam Jurnal Menghancurkan Hati Davina dan Memicu Amarah Sena",
+      "url": "https://lifestyle.sindonews.com/read/1785855/158/sinopsis-sinetron-terikat-janji-eps-248-pengakuan-novan-dalam-jurnal-menghancurkan-hati-davina-dan-memicu-amarah-sena-1797851563",
+      "source": "lifestyle.sindonews.com",
+      "published": "20261221T131500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Catatan Akhir Tahun WALHI Sumut : 82 Kasus Lingkungan Terjadi Sepanjang 2026 , Pemulihan Warga Lamban",
+      "url": "https://analisadaily.com/berita/baca/2026/12/21/1080800/catatan-akhir-tahun-walhi-sumut-82-kasus-lingkungan-terjadi-sepanjang-2026-pemulihan-warga-lamban/",
+      "source": "analisadaily.com",
+      "published": "20261221T131500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Presiden Prabowo Panggil Tim Ekonomi ke Hambalang , Minta Kebijakan 2027 Matang dan Pro Rakyat",
+      "url": "https://www.viva.co.id/berita/nasional/1952091-presiden-prabowo-panggil-tim-ekonomi-ke-hambalang-minta-kebijakan-2027-matang-dan-pro-rakyat",
       "source": "viva.co.id",
-      "published": "20261220T174500Z",
+      "published": "20261221T131500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Ayah Bos Showroom Buka Peluang Autopsi Ulang Jika Ada Kejanggalan",
-      "url": "https://www.viva.co.id/berita/nasional/1951859-ayah-bos-showroom-buka-peluang-autopsi-ulang-jika-ada-kejanggalan",
-      "source": "viva.co.id",
-      "published": "20261220T174500Z",
+      "title": "Breaking News ! Jonathan Frizzy Ditangkap terkait Kasus Narkoba",
+      "url": "https://nasional.sindonews.com/read/1785883/13/breaking-news-jonathan-frizzy-ditangkap-terkait-kasus-narkoba-1797855151",
+      "source": "nasional.sindonews.com",
+      "published": "20261221T131500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Gus Falah Minta Polda Jatim Telusuri Rantai Distribusi Beras Tipu - tipu",
-      "url": "https://beritajatim.com/gus-falah-minta-polda-jatim-telusuri-rantai-distribusi-beras-tipu-tipu",
-      "source": "beritajatim.com",
-      "published": "20261220T174500Z",
+      "title": "Memasuki 2027 , Barantin Perkuat Pengawasan Berbasis Risiko dan Bidik 3 . 000 Desa Mitra",
+      "url": "https://www.jpnn.com/news/memasuki-2027-barantin-perkuat-pengawasan-berbasis-risiko-dan-bidik-3000-desa-mitra",
+      "source": "jpnn.com",
+      "published": "20261221T131500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Bupati Sidoarjo Buka Kejuaraan Pencak Silat Jayandaru Open 2 , Juara Dijanjikan Kemudahan Masuk SMP Negeri",
-      "url": "https://beritajatim.com/bupati-sidoarjo-buka-kejuaraan-pencak-silat-jayandaru-open-2-juara-dijanjikan-kemudahan-masuk-smp-negeri",
-      "source": "beritajatim.com",
-      "published": "20261220T174500Z",
+      "title": "Breaking News ! Eks Kapolda Jateng Irjen Pol Ribut Hari Wibowo Dipecat terkait Senpi Ilegal",
+      "url": "https://nasional.sindonews.com/read/1785843/13/breaking-news-eks-kapolda-jateng-irjen-pol-ribut-hari-wibowo-dipecat-terkait-senpi-ilegal-1797851560",
+      "source": "nasional.sindonews.com",
+      "published": "20261221T131500Z",
       "language": "Indonesian"
     },
     {
-      "title": "SIER Jadikan Penghargaan BUMN Branding & Marketing Award 2026 Motivasi Perkuat Transformasi dan Inovasi",
-      "url": "https://jatim.viva.co.id/kabar/29713-sier-jadikan-penghargaan-bumn-branding-marketing-award-2026-motivasi-perkuat-transformasi-dan-inovasi",
-      "source": "jatim.viva.co.id",
-      "published": "20261220T174500Z",
+      "title": "XCMG Bangun Pusat Pelatihan Tenaga Kerja Lokal di Tanah Bumbu Kalimantan Selatan",
+      "url": "https://ekonomi.republika.co.id/berita/tqdok0370/xcmg-bangun-pusat-pelatihan-tenaga-kerja-lokal-di-tanah-bumbu-kalimantan-selatan",
+      "source": "ekonomi.republika.co.id",
+      "published": "20261221T131500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Kabar Terbaru Enji Usai Jadi Tersangka Senpi Ilegal , Polisi Ungkap Perkembangan Kasus Kematian Bos Showroom di Depok",
-      "url": "https://www.viva.co.id/berita/metro/1951872-kabar-terbaru-enji-usai-jadi-tersangka-senpi-ilegal-polisi-ungkap-perkembangan-kasus-kematian-bos-showroom-di-depok",
-      "source": "viva.co.id",
-      "published": "20261220T174500Z",
+      "title": "Profil Idham Holik , Komisioner KPU yang Dipecat terkait Pencalonan Gibran",
+      "url": "https://www.merdeka.com/peristiwa/read/8358022/profil-idham-holik-komisioner-kpu-yang-dipecat-terkait-pencalonan-gibran",
+      "source": "merdeka.com",
+      "published": "20261221T131500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Nikita Mirzani Endus Kejanggalan Bos Showroom Tewas di Rumah Enji : Kalau Mau Bunuh Diri , Ngapain ke Rumah Orang ?",
-      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1951810-nikita-mirzani-endus-kejanggalan-bos-showroom-tewas-di-rumah-enji-kalau-mau-bunuh-diri-ngapain-ke-rumah-orang",
-      "source": "viva.co.id",
-      "published": "20261220T174500Z",
+      "title": "Cyber University Cetak Generasi Muda sebagai Pemimpin Digital Masa Depan",
+      "url": "https://news.republika.co.id/berita/tqe5os423/cyber-university-cetak-generasi-muda-sebagai-pemimpin-digital-masa-depan",
+      "source": "news.republika.co.id",
+      "published": "20261221T131500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Hendak Menyeberang Sungai , Warga Klabang Bondowoso Hilang Terseret Arus Sampean Baru",
-      "url": "https://beritajatim.com/hendak-menyeberang-sungai-warga-klabang-bondowoso-hilang-terseret-arus-sampean-baru",
-      "source": "beritajatim.com",
-      "published": "20261220T174500Z",
+      "title": "Pupuk Indonesia Permudah Akses Pupuk Subsidi di Perbatasan Malaysia",
+      "url": "https://ekonomi.republika.co.id/berita/tqeb1y423/pupuk-indonesia-permudah-akses-pupuk-subsidi-di-perbatasan-malaysia",
+      "source": "ekonomi.republika.co.id",
+      "published": "20261221T131500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Kolonel Bagus Arianto Pimpin Porserosi Jatim 2026 - 2030 , Siapkan Pembenahan Organisasi",
-      "url": "https://beritajatim.com/kolonel-bagus-arianto-pimpin-porserosi-jatim-2026-2030-siapkan-pembenahan-organisasi",
-      "source": "beritajatim.com",
-      "published": "20261220T174500Z",
+      "title": "Prabowo Panggil Tim Ekonomi ke Hambalang Bahas Persiapan 2027",
+      "url": "https://ekonomi.republika.co.id/berita/tqebvf328/prabowo-panggil-tim-ekonomi-ke-hambalang-bahas-persiapan-2027",
+      "source": "ekonomi.republika.co.id",
+      "published": "20261221T131500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Honda ADV Indonesia Surabaya Chapter Rayakan Anniversary Ke - 7 , Ketua Umum : Dulu Eksklusif , Kini Guyub",
-      "url": "https://beritajatim.com/honda-adv-indonesia-surabaya-chapter-rayakan-anniversary-ke-7-ketua-umum-dulu-eksklusif-kini-guyub",
-      "source": "beritajatim.com",
-      "published": "20261220T174500Z",
+      "title": "Irjen Ribut Hari Dipecat , Polri Sita Delapan Senpi Nonorganik",
+      "url": "https://news.republika.co.id/berita/tqebbb484/irjen-ribut-hari-dipecat-polri-sita-delapan-senpi-nonorganik",
+      "source": "news.republika.co.id",
+      "published": "20261221T131500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Eks Direktur Teknik Klub Egy dan Witan Tertarik dengan Mitchell Baker",
-      "url": "https://bandung.viva.co.id/olahraga/60695-eks-direktur-teknik-klub-egy-dan-witan-tertarik-dengan-mitchell-baker",
-      "source": "bandung.viva.co.id",
-      "published": "20261220T174500Z",
+      "title": "Jasa Marga Mulai Berlakukan Diskon Tarif Tol 30 Persen di Sembilan Ruas pada Libur Nataru , Catat Ruasnya",
+      "url": "https://www.merdeka.com/uang/read/8358044/jasa-marga-mulai-berlakukan-diskon-tarif-tol-30-persen-di-sembilan-ruas-pada-libur-nataru-catat-ruasnya",
+      "source": "merdeka.com",
+      "published": "20261221T131500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Waspada Rob di 3 Provinsi Ini , Begini Peringatan Dini BMKG",
-      "url": "https://momsmoney.kontan.co.id/news/waspada-rob-di-3-provinsi-ini-begini-peringatan-dini-bmkg",
-      "source": "momsmoney.kontan.co.id",
-      "published": "20261220T174500Z",
+      "title": "98 Resolution Network Salurkan 100 Ribu Paket Banpres Prabowo untuk Tali Kasih Natal 2026",
+      "url": "https://www.jpnn.com/news/98-resolution-network-salurkan-100-ribu-paket-banpres-prabowo-untuk-tali-kasih-natal-2026",
+      "source": "jpnn.com",
+      "published": "20261221T131500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Kemenhub perkuat kesiapan Pelabuhan Ketapang hadapi Nataru 2027",
-      "url": "https://www.antaranews.com/berita/5929802/kemenhub-perkuat-kesiapan-pelabuhan-ketapang-hadapi-nataru-2027",
-      "source": "antaranews.com",
-      "published": "20261220T121500Z",
+      "title": "Ilaria Meloni , Perempuan Italia yang Jatuh Cinta pada Gamelan Jawa",
+      "url": "https://ameera.republika.co.id/berita/tqeav9328/ilaria-meloni-perempuan-italia-yang-jatuh-cinta-pada-gamelan-jawa",
+      "source": "ameera.republika.co.id",
+      "published": "20261221T131500Z",
       "language": "Indonesian"
     },
     {
-      "title": "BNN tetapkan dua tersangka baru pada kasus TPPU terkait pesohor AF",
-      "url": "https://www.antaranews.com/berita/5929811/bnn-tetapkan-dua-tersangka-baru-pada-kasus-tppu-terkait-pesohor-af",
-      "source": "antaranews.com",
-      "published": "20261220T121500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Pemira Sumsel Dukung Kapolda Usut 20 Korporasi Diduga Terlibat Karhutla",
-      "url": "https://www.jawapos.com/berita-daerah/2612200344/pemira-sumsel-dukung-kapolda-usut-20-korporasi-diduga-terlibat-karhutla",
-      "source": "jawapos.com",
-      "published": "20261220T121500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Menteri LH tanam pohon untuk memulihkan Gunung Cikuray di Garut",
-      "url": "https://www.antaranews.com/berita/5929814/menteri-lh-tanam-pohon-untuk-memulihkan-gunung-cikuray-di-garut",
-      "source": "antaranews.com",
-      "published": "20261220T121500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "ESDM Proyeksikan Efisiensi Energi Sekitar 37 Persen pada 2030 : Okezone Economy",
-      "url": "https://economy.okezone.com/read/2026/12/20/320/3261005/esdm-proyeksikan-efisiensi-energi-sekitar-37-persen-pada-2030",
-      "source": "economy.okezone.com",
-      "published": "20261220T121500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Libur Nataru , Kendaraan Menuju Timur Trans Jawa Naik 17 , 93 Persen",
-      "url": "https://www.jawapos.com/nasional/2612200348/libur-nataru-kendaraan-menuju-timur-trans-jawa-naik-1793-persen",
-      "source": "jawapos.com",
-      "published": "20261220T121500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Tiga Hari Dicari , Remaja yang Tenggelam di Sungai Cigede Bandung Ditemukan Meninggal",
-      "url": "https://www.viva.co.id/berita/nasional/1951811-tiga-hari-dicari-remaja-yang-tenggelam-di-sungai-cigede-bandung-ditemukan-meninggal",
-      "source": "viva.co.id",
-      "published": "20261220T121500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Pengusaha Minta Penyesuaian Pembatasan Truk Nataru , Ini Alasannya : Okezone Economy",
-      "url": "https://economy.okezone.com/read/2026/12/20/320/3260987/pengusaha-minta-penyesuaian-pembatasan-truk-nataru-ini-alasannya",
-      "source": "economy.okezone.com",
-      "published": "20261220T121500Z",
+      "title": "Rakerda PWI Tebingtinggi 2026 , Tetapkan Lima Poin Penting",
+      "url": "https://analisadaily.com/berita/baca/2026/12/21/1080808/rakerda-pwi-tebingtinggi-2026-tetapkan-lima-poin-penting/",
+      "source": "analisadaily.com",
+      "published": "20261221T131500Z",
       "language": "Indonesian"
     }
   ]
