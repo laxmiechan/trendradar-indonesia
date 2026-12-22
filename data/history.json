@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-15T17:00:37.561234+00:00",
-      "trends_updated_at": "2026-12-15T16:58:06.628552+00:00",
-      "total_trends": 10,
-      "news_count": 2,
-      "topics": [
-        {
-          "title": "al-ahli saudi vs al-ettifaq",
-          "traffic": "500+"
-        },
-        {
-          "title": "hongkong",
-          "traffic": "200+"
-        },
-        {
-          "title": "palmer",
-          "traffic": "100+"
-        },
-        {
-          "title": "hk hongkong",
-          "traffic": "200+"
-        },
-        {
-          "title": "shio hari ini",
-          "traffic": "200+"
-        },
-        {
-          "title": "julián quiñones",
-          "traffic": "100+"
-        },
-        {
-          "title": "levski sofia",
-          "traffic": "100+"
-        },
-        {
-          "title": "barnsley",
-          "traffic": "100+"
-        },
-        {
-          "title": "oxford united",
-          "traffic": "200+"
-        },
-        {
-          "title": "al hazem",
-          "traffic": "200+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-16T07:59:22.018160+00:00",
       "trends_updated_at": "2026-12-16T07:57:03.875203+00:00",
       "total_trends": 10,
@@ -1390,6 +1342,54 @@
         {
           "title": "bali",
           "traffic": "500+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-22T18:13:14.768125+00:00",
+      "trends_updated_at": "2026-12-22T18:11:08.150086+00:00",
+      "total_trends": 10,
+      "news_count": 100,
+      "topics": [
+        {
+          "title": "fenerbahce",
+          "traffic": "500+"
+        },
+        {
+          "title": "youtube.com",
+          "traffic": "100+"
+        },
+        {
+          "title": "hongkong",
+          "traffic": "100+"
+        },
+        {
+          "title": "milos kerkez",
+          "traffic": "100+"
+        },
+        {
+          "title": "zendaya",
+          "traffic": "100+"
+        },
+        {
+          "title": "notts county",
+          "traffic": "200+"
+        },
+        {
+          "title": "sumgayit vs kapaz",
+          "traffic": "100+"
+        },
+        {
+          "title": "braga vs",
+          "traffic": "100+"
+        },
+        {
+          "title": "gardu listrik sentul bogor",
+          "traffic": "500+"
+        },
+        {
+          "title": "egypt premier league",
+          "traffic": "200+"
         }
       ]
     }
