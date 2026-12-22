@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-14T23:16:07.346285+00:00",
-      "trends_updated_at": "2026-12-14T23:14:02.133043+00:00",
-      "total_trends": 10,
-      "news_count": 2,
-      "topics": [
-        {
-          "title": "juventus fc vs ac monza",
-          "traffic": "200+"
-        },
-        {
-          "title": "hujan",
-          "traffic": "200+"
-        },
-        {
-          "title": "iran",
-          "traffic": "200+"
-        },
-        {
-          "title": "liga utama inggris",
-          "traffic": "100+"
-        },
-        {
-          "title": "hasil liga italia",
-          "traffic": "500+"
-        },
-        {
-          "title": "gadi eizenkot",
-          "traffic": "100+"
-        },
-        {
-          "title": "biznet gio cloud",
-          "traffic": "200+"
-        },
-        {
-          "title": "indonesia",
-          "traffic": "500+"
-        },
-        {
-          "title": "juventus f.c.",
-          "traffic": "200+"
-        },
-        {
-          "title": "nick woltemade",
-          "traffic": "500+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-15T17:00:37.561234+00:00",
       "trends_updated_at": "2026-12-15T16:58:06.628552+00:00",
       "total_trends": 10,
@@ -1342,6 +1294,54 @@
         {
           "title": "layanan google down",
           "traffic": "10000+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-22T03:49:27.829376+00:00",
+      "trends_updated_at": "2026-12-22T03:46:58.257788+00:00",
+      "total_trends": 10,
+      "news_count": 18,
+      "topics": [
+        {
+          "title": "konser bts kapan",
+          "traffic": "200+"
+        },
+        {
+          "title": "lhkpn",
+          "traffic": "100+"
+        },
+        {
+          "title": "perlinsos",
+          "traffic": "1000+"
+        },
+        {
+          "title": "tim nasional sepak bola indonesia",
+          "traffic": "100+"
+        },
+        {
+          "title": "lakers vs pacers",
+          "traffic": "1000+"
+        },
+        {
+          "title": "mahkamah agung",
+          "traffic": "100+"
+        },
+        {
+          "title": "dividen",
+          "traffic": "500+"
+        },
+        {
+          "title": "manchester city f.c.",
+          "traffic": "500+"
+        },
+        {
+          "title": "magic vs kings",
+          "traffic": "200+"
+        },
+        {
+          "title": "spurs vs bucks",
+          "traffic": "1000+"
         }
       ]
     }
