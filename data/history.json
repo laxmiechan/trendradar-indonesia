@@ -1344,6 +1344,54 @@
           "traffic": "1000+"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-22T11:20:28.431314+00:00",
+      "trends_updated_at": "2026-12-22T11:18:23.802738+00:00",
+      "total_trends": 10,
+      "news_count": 100,
+      "topics": [
+        {
+          "title": "brpt",
+          "traffic": "100+"
+        },
+        {
+          "title": "hasil liga 1",
+          "traffic": "2000+"
+        },
+        {
+          "title": "satgas pkh",
+          "traffic": "100+"
+        },
+        {
+          "title": "undang-undang cipta kerja",
+          "traffic": "100+"
+        },
+        {
+          "title": "pertandingan liga 1",
+          "traffic": "2000+"
+        },
+        {
+          "title": "bangkok united",
+          "traffic": "100+"
+        },
+        {
+          "title": "konyaspor",
+          "traffic": "100+"
+        },
+        {
+          "title": "bbri",
+          "traffic": "200+"
+        },
+        {
+          "title": "java united fc vs pss sleman",
+          "traffic": "5000+"
+        },
+        {
+          "title": "bali",
+          "traffic": "500+"
+        }
+      ]
     }
   ]
 }
