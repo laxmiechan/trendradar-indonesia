@@ -1,218 +1,149 @@
 {
-  "updated_at": "2026-12-23T10:46:26.052623+00:00",
+  "updated_at": "2026-12-23T17:49:06.901932+00:00",
   "total_trends": 10,
   "trends": [
     {
-      "title": "martin palermo",
-      "published": "Wed, 23 Dec 2026 02:30:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Milei se emocionó al encontrarse casualmente con Martín Palermo en Vicente López",
-          "url": "https://www.lanacion.com.ar/politica/milei-se-emociono-al-encontrarse-casualmente-con-martin-palermo-en-vicente-lopez-nid22122026/",
-          "source": "La Nación"
-        },
-        {
-          "title": "LA DESPEDIDA DE TÉVEZ, LA BODA DE TINI Y DE PAUL Y LAS POLÉMICAS DE PÁRENSE DE MANOS",
-          "url": "https://resumido.info/post/11747-la-despedida-de-tevez-la-boda-de-tini-y-de-paul-y-las-polemi?red=1",
-          "source": "Resumido.info"
-        },
-        {
-          "title": "La foto del día de Tato Young: “Es una foto que une dos momentos muy importante de estas últimas horas”",
-          "url": "https://radiomitre.cienradios.com/videos/la-foto-del-dia-de-tato-young-es-una-foto-que-une-dos-momentos-muy-importante-de-estas-ultimas-horas/",
-          "source": "Radio Mitre"
-        }
-      ]
-    },
-    {
-      "title": "apple",
-      "published": "Wed, 23 Dec 2026 02:30:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
-          "url": "https://www.reuters.com/technology/apple-says-security-flaw-exploited-extremely-sophisticated-attack-2026-12-22/",
-          "source": "Reuters"
-        },
-        {
-          "title": "iOS 27.3.1: Apple Pushes Unprecedented Pre-Holiday iPhone Update With 3 Key Fixes",
-          "url": "https://www.forbes.com/sites/davidphelan/2026/12/23/ios-2731-apple-pushes-unprecedented-pre-holiday-iphone-update-with-3-key-fixes/",
-          "source": "Forbes"
-        },
-        {
-          "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-          "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-          "source": "The Hacker News"
-        }
-      ]
-    },
-    {
-      "title": "pariwisata",
-      "published": "Wed, 23 Dec 2026 02:20:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "7 Tren Wisata 2027, dari Berburu Gerhana hingga Mengenang Masa Kecil",
-          "url": "https://www.cnnindonesia.com/gaya-hidup/20261222092617-269-1441728/7-tren-wisata-2027-dari-berburu-gerhana-hingga-mengenang-masa-kecil",
-          "source": "CNN Indonesia"
-        },
-        {
-          "title": "Zurich Catat Pertumbuhan Premi Asuransi Perjalanan 30% Sepanjang 2026",
-          "url": "https://keuangan.kontan.co.id/news/zurich-catat-pertumbuhan-premi-asuransi-perjalanan-30-sepanjang-2026",
-          "source": "kontan.co.id"
-        },
-        {
-          "title": "Jakarta dan Bali Jadi Pintu Masuk Utama Turis Asing ke Indonesia",
-          "url": "https://travel.kompas.com/read/2026/12/21/151935927/jakarta-dan-bali-jadi-pintu-masuk-utama-turis-asing-ke-indonesia",
-          "source": "Kompas.com"
-        }
-      ]
-    },
-    {
-      "title": "badan gizi nasional",
-      "published": "Wed, 23 Dec 2026 02:00:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Masalah Baru di Balik Rencana Perubahan Skema Mitra MBG",
-          "url": "https://www.tempo.co/politik/perubahan-skema-mitra-bgn-proyek-mbg-2311563",
-          "source": "Tempo.co"
-        },
-        {
-          "title": "Dampak Ekonomi MBG, BGN Catat 86 Persen Bahan Baku Berasal dari Pemasok Lokal",
-          "url": "https://nasional.kompas.com/read/2026/12/23/10371631/dampak-ekonomi-mbg-bgn-catat-86-persen-bahan-baku-berasal-dari-pemasok-lokal",
-          "source": "Kompas.com"
-        },
-        {
-          "title": "BGN Batasi Jarak SPPG ke Sekolah Mulai 2027, Ubah Distribusi MBG",
-          "url": "https://health.detik.com/berita-detikhealth/d-8807988/bgn-batasi-jarak-sppg-ke-sekolah-mulai-2027-ubah-distribusi-mbg",
-          "source": "detikHealth"
-        }
-      ]
-    },
-    {
-      "title": "cctv",
-      "published": "Wed, 23 Dec 2026 02:00:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "GTA 6: Security Cameras – Cloud CCTV Timer and How to Destroy Footage",
-          "url": "https://www.keengamer.com/articles/guides/gta-6-security-cameras-cloud-cctv-timer-and-how-to-destroy-footage/",
-          "source": "KeenGamer"
-        },
-        {
-          "title": "How Does Cloud CCTV Work in GTA 6?",
-          "url": "https://gamerant.com/gta-6-cloud-cctv-explained/",
-          "source": "GameRant"
-        },
-        {
-          "title": "GTA 6 Cloud CCTV Guide: How Security Cameras Work, Alarm Timers, and the Best Heist Counterplay",
-          "url": "https://www.mmoexp.com/News/gta-6-cloud-cctv-guide-how-security-cameras-work-alarm-timers-and-the-best-heist-counterplay.html",
-          "source": "MMOexp"
-        }
-      ]
-    },
-    {
-      "title": "zelensky",
-      "published": "Wed, 23 Dec 2026 01:30:00 -0800",
-      "traffic": "1000+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Ukraine war briefing: Kyiv strikes Russia with first locally made ballistic missile; IMF warns of mounting debt",
-          "url": "https://www.theguardian.com/world/2026/dec/23/ukraine-war-briefing-kyiv-strikes-russia-with-first-locally-made-ballistic-missile-imf-warns-of-mounting-debt",
-          "source": "The Guardian"
-        },
-        {
-          "title": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
-          "url": "https://apnews.com/article/ukraine-russia-war-fp-7-ballistic-missile-6780ecf6eed37dc81bbe8c2d88cee46b",
-          "source": "AP News"
-        },
-        {
-          "title": "Ukraine claims first successful FP-7 ballistic missile strike",
-          "url": "https://www.reuters.com/business/aerospace-defense/ukraine-claims-first-successful-fp-7-ballistic-missile-strike-2026-12-22/",
-          "source": "Reuters"
-        }
-      ]
-    },
-    {
-      "title": "prabowo ke malang",
-      "published": "Wed, 23 Dec 2026 00:50:00 -0800",
-      "traffic": "1000+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Presiden Prabowo Resmikan Akad Massal 71.000 KPR Rumah Subsidi dan KUR Perumahan Rp1 Triliun, Wujudkan Impian Keluarga Miliki Hunian Layak",
-          "url": "https://www.menpan.go.id/posts/presiden-prabowo-resmikan-akad-massal-71000-kpr-rumah-subsidi-dan-kur-perumahan-rp1-triliun-wujudkan-impian-keluarga-miliki-hunian-layak",
-          "source": "Menpan"
-        },
-        {
-          "title": "Hadiri Akad Massal KPR Subsidi Bersama Presiden, Bupati Ipuk: Permudah Akses Hunian Layak",
-          "url": "https://banyuwangikab.go.id/berita/hadiri-akad-massal-kpr-subsidi-bersama-presiden-bupati-ipuk-permudah-akses-hunian-layak",
-          "source": "Portal Banyuwangi"
-        },
-        {
-          "title": "Sebut Banyak yang Iri dengan Kekayaan RI, Prabowo: Saya Bangga Jadi Presiden Indonesia!",
-          "url": "https://video.kompas.com/watch/1975742/sebut-banyak-yang-iri-dengan-kekayaan-ri-prabowo-saya-bangga-jadi-presiden-indonesia",
-          "source": "Kompas.com"
-        }
-      ]
-    },
-    {
-      "title": "informasi",
-      "published": "Wed, 23 Dec 2026 00:10:00 -0800",
+      "title": "galatasaray vs muş 1984 muşspor",
+      "published": "Wed, 23 Dec 2026 09:20:00 -0800",
       "traffic": "500+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Daftar Lengkap Penerima Penghargaan Humas Kemenag Award 2026",
-          "url": "https://bimasislam.kemenag.go.id/en/artikel/daftar-lengkap-penerima-penghargaan-humas-kemenag-award-2026",
-          "source": "Bimas Islam"
+          "title": "Galatasaray's cup ambitions battle Muşspor's giant-killing hopes | Daily Sabah",
+          "url": "https://www.dailysabah.com/sports/football/galatasarays-cup-ambitions-battle-musspors-giant-killing-hopes",
+          "source": "Daily Sabah"
         },
         {
-          "title": "Konsisten terbaik! Komunikasi publik UIN Walisongo melesat di rakernas Kemenag 2026, sabet tiga penghargaan sekaligus",
-          "url": "https://jateng.antaranews.com/berita/659825/konsisten-terbaik-komunikasi-publik-uin-walisongo-melesat-di-rakernas-kemenag-2026-sabet-tiga-penghargaan-sekaligus",
-          "source": "ANTARA News Jateng"
+          "title": "Galatasaray vs Mus Spor prediction and betting tips 23 December 2026",
+          "url": "https://dailysports.net/predictions/galatasaray-begin-their-quest-for-silverware-galatasaray-vs-musspor-prediction/",
+          "source": "Dailysports"
         },
         {
-          "title": "KUA Mapilli Raih Terbaik III Kampanye Layanan Berdampak di Humas Kemenag Award 2026",
-          "url": "https://sulsel.pojoksatu.id/daerah/kua-mapilli-raih-terbaik-iii-kampanye-layanan-berdampak-di-humas-kemenag-award-2026",
-          "source": "Pojok Sulsel"
+          "title": "Work on laying the turf at Rams Park has picked up pace: Here’s the latest look at Galatasaray’s new playing surface",
+          "url": "https://www.fanatik.com.tr/en/work-on-laying-the-turf-at-rams-park-has-picked-up-pace-heres-the-latest-look-at-galatasarays-new-playing-surface-2649286",
+          "source": "Fanatik"
         }
       ]
     },
     {
-      "title": "snbp",
-      "published": "Wed, 23 Dec 2026 00:00:00 -0800",
-      "traffic": "1000+",
+      "title": "joão félix",
+      "published": "Wed, 23 Dec 2026 09:10:00 -0800",
+      "traffic": "100+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Nilai Rapor Bagus Belum Tentu Aman, Ini yang Perlu Diketahui Calon Peserta SNBP 2027",
-          "url": "https://piradio.jabarprov.go.id/detail_artikel/nilai-rapor-bagus-belum-tentu-aman-ini-yang-perlu-diketahui-calon-peserta-snbp-2027",
-          "source": "Jabar Prov."
+          "title": "Joao Felix: List of all trophies and individual honours",
+          "url": "https://khelnow.com/football/joao-felix-list-of-all-trophies-individual-honours",
+          "source": "Khel Now"
         },
         {
-          "title": "SNBP 2027 Wajib Punya Nilai TKA, Ini Ketentuan Lengkapnya",
-          "url": "https://www.detik.com/jatim/berita/d-8810153/snbp-2027-wajib-punya-nilai-tka-ini-ketentuan-lengkapnya",
-          "source": "detikcom"
+          "title": "Tempat Nonton Al-Ahli vs Al-Nassr – Final Saudi Super Cup: Perebutan Trofi Pertama Musim 2026/27 di Kuwait",
+          "url": "https://www.vidio.com/blog/al-ahli-vs-al-nassr-final-saudi-super-cup/",
+          "source": "Vidio"
         },
         {
-          "title": "Aturan Memilih Prodi SNBP 2027: Ketentuan Pilihan Jurusan dan PTN",
-          "url": "https://www.cnnindonesia.com/edukasi/20261218094753-561-1440340/aturan-memilih-prodi-snbp-2027-ketentuan-pilihan-jurusan-dan-ptn",
-          "source": "CNN Indonesia"
+          "title": "Ronaldo Punya Kans Angkat Trofi Malam Ini",
+          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8811350/ronaldo-punya-kans-angkat-trofi-malam-ini",
+          "source": "detikSport"
         }
       ]
     },
     {
-      "title": "tiket ancol gratis 2026",
-      "published": "Tue, 22 Dec 2026 23:50:00 -0800",
+      "title": "mohamed simakan",
+      "published": "Wed, 23 Dec 2026 08:50:00 -0800",
       "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Romano: Inter mengincar Mohamed Simakan, menghubungi Al-Nassr, dan mendapat jawaban dari klub Cristiano Ronaldo",
+          "url": "https://www.goal.com/id/berita/romano-inter-mengincar-mohamed-simakan-menghubungi-al-nassr-dan-mendapat-jawaban-dari-klub-cristiano-ronaldo/blte631a4feeb6d22ac",
+          "source": "Goal.com"
+        },
+        {
+          "title": "Bintangnya Diincar MU, Al-Nassr: Maaf, Gak Dulu!",
+          "url": "https://www.bola.net/inggris/bintangnya-diincar-mu-al-nassr-maaf-gak-dulu-c6beb6.html",
+          "source": "Bola.net"
+        },
+        {
+          "title": "MU Bidik Rekan Setim Cristiano Ronaldo, Siapa Dia?",
+          "url": "https://www.detik.com/sumut/sepakbola/d-8803651/mu-bidik-rekan-setim-cristiano-ronaldo-siapa-dia",
+          "source": "detikcom"
+        }
+      ]
+    },
+    {
+      "title": "edouard mendy",
+      "published": "Wed, 23 Dec 2026 08:40:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Dari Latihan Al-Ahli: Video Pastikan Status Mendy di Final Piala Super",
+          "url": "https://www.goal.com/id/berita/dari-latihan-al-ahli-video-pastikan-status-mendy-di-final-piala-super/bltbe7d1514c01ff8d9",
+          "source": "Goal.com"
+        },
+        {
+          "title": "Brendan Rogers Pastikan Al Qadisiyah Siap Hadapi Al Ahli",
+          "url": "https://beritajejaring.co.id/rogers-al-qadisiyah-siap-semifinal",
+          "source": "BeritaJejaring.co.id"
+        },
+        {
+          "title": "Al Qadsiah vs Al Ahli 0-2, Toney Antar ke Final Super Cup",
+          "url": "https://journalarta.com/news/2026/12/20/al-qadsiah-vs-al-ahli-0-2-super-cup/",
+          "source": "JournalArta"
+        }
+      ]
+    },
+    {
+      "title": "ayr united",
+      "published": "Wed, 23 Dec 2026 08:40:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Preview: Ayr United vs Greenock Morton - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/ayr-united/preview/ayr-vs-greenock-morton-prediction-team-news-lineups_611615.html",
+          "source": "Sports Mole"
+        },
+        {
+          "title": "Morton urged to rediscover standards after back-to-back defeats ahead of Ayr test",
+          "url": "https://www.greenocktelegraph.co.uk/sport/football/26833750.callum-sandilands-urges-morton-regroup-ayr-clash/",
+          "source": "Greenock Telegraph"
+        },
+        {
+          "title": "Next Up: Ayr United (A)",
+          "url": "https://gmfc.net/next-up-ayr-united-a-5/",
+          "source": "Greenock Morton FC"
+        }
+      ]
+    },
+    {
+      "title": "florence pugh",
+      "published": "Wed, 23 Dec 2026 08:40:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Netflix drama leaves viewers hooked and 'binge-watching until last episode'",
+          "url": "https://www.examinerlive.co.uk/news/tv/netflix-drama-leaves-viewers-hooked-35084940",
+          "source": "Yorkshire Live"
+        },
+        {
+          "title": "Florence Pugh and Zoe Kazan on Their Version of 'East of Eden': 'Challenging the Limits of Empathy'",
+          "url": "https://www.thewrap.com/creative-content/tv-shows/florence-pugh-zoe-kazan-east-of-eden-interview/",
+          "source": "TheWrap"
+        },
+        {
+          "title": "The New York Times. . Our critics picked their favorite TV episodes of the year. For Caroline Darya Framke, “Cathy” from the streaming series “East of Eden,” adapted from the John Steinbeck novel, was one of the best.",
+          "url": "https://www.facebook.com/nytimes/videos/our-critics-picked-their-favorite-tv-episodes-of-the-year-for-caroline-darya-fra/1675732740900036/",
+          "source": "Facebook"
+        }
+      ]
+    },
+    {
+      "title": "ancol gratis",
+      "published": "Wed, 23 Dec 2026 08:30:00 -0800",
+      "traffic": "1000+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
@@ -229,6 +160,70 @@
           "title": "Gratis Masuk Ancol dan Diskon 50 Persen Unit Rekreasi Nataru 2026/2027, Ini Cara Reservasinya",
           "url": "https://www.kompas.tv/info-publik/709277/gratis-masuk-ancol-dan-diskon-50-persen-unit-rekreasi-nataru-2026-2027-ini-cara-reservasinya",
           "source": "Kompas.tv"
+        }
+      ]
+    },
+    {
+      "title": "el zamalek",
+      "published": "Wed, 23 Dec 2026 08:30:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "El Zamalek arrolla al Young Africans y el Maghreb de Fès aplasta al Horoya",
+          "url": "https://www.goal.com/es/noticias/el-zamalek-arrolla-al-young-africans-y-el-maghreb-de-fes-aplasta-al-horoya/blteb9282c7aefe5cf6",
+          "source": "Goal.com"
+        },
+        {
+          "title": "El Zamalek arrolla al Young Africans y el MC Alger frustra al Club Africain",
+          "url": "https://www.goal.com/es-mx/noticias/el-zamalek-arrolla-al-young-africans-y-el-mc-alger-frustra-al-club-africain/blteb9282c7aefe5cf6",
+          "source": "Goal.com"
+        },
+        {
+          "title": "El Zamalek arrolla al Young Africans y mantiene el pleno",
+          "url": "https://www.goal.com/es-mx/noticias/el-zamalek-arrolla-al-young-africans-y-mantiene-el-pleno/blteb9282c7aefe5cf6",
+          "source": "Goal.com"
+        }
+      ]
+    },
+    {
+      "title": "ângelo gabriel",
+      "published": "Wed, 23 Dec 2026 08:20:00 -0800",
+      "traffic": "500+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Cristiano Ronaldo awaits Postecoglou decision on Coman and Martinez ahead of Super Cup semifinal",
+          "url": "https://worldsoccertalk.com/news/cristiano-ronaldo-awaits-postecoglou-decision-on-coman-and-martinez-ahead-of-super-cup-semifinal/",
+          "source": "World Soccer Talk"
+        },
+        {
+          "title": "Al Nassr receive boost ahead of clash with Al Ahly… | Yalla Shoot",
+          "url": "https://www.ysscores.com/en/news/14130986/al-nassr-receive-boost-ahead-of-clash-with-al-ahly-in-super-cup-final",
+          "source": "YSscores"
+        },
+        {
+          "title": "Video: Angelo leaves in tears as the latest addition to Al-Nassr's treatment room before the Al-Hilal derby",
+          "url": "https://www.goal.com/en-in/news/video-angelo-leaves-in-tears-as-the-latest-addition-to-al-nassr-s-treatment-room-before-the-al-hilal-derby/blt6ed4bce2d64f70d7",
+          "source": "Goal.com"
+        }
+      ]
+    },
+    {
+      "title": "rakan khalid al-ghamdi",
+      "published": "Wed, 23 Dec 2026 08:10:00 -0800",
+      "traffic": "1000+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Video: Al-Nassr player makes Saudi Super Cup history with goal against Al-Ahli",
+          "url": "https://www.goal.com/en-in/news/video-al-nassr-player-makes-saudi-super-cup-history-with-goal-against-al-ahli/blt50cfb9ff834ae8e2",
+          "source": "Goal.com"
+        },
+        {
+          "title": "Who is Rakan Al-Ghamdi? Al Nassr youngster scores in Saudi Super Cup 2026 final",
+          "url": "https://khelnow.com/football/rakan-al-ghamdi-profile-al-nassr-202612",
+          "source": "Khel Now"
         }
       ]
     }

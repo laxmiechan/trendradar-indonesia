@@ -1488,6 +1488,54 @@
           "traffic": "200+"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-23T17:51:43.781002+00:00",
+      "trends_updated_at": "2026-12-23T17:49:06.901932+00:00",
+      "total_trends": 10,
+      "news_count": 100,
+      "topics": [
+        {
+          "title": "galatasaray vs muş 1984 muşspor",
+          "traffic": "500+"
+        },
+        {
+          "title": "joão félix",
+          "traffic": "100+"
+        },
+        {
+          "title": "mohamed simakan",
+          "traffic": "200+"
+        },
+        {
+          "title": "edouard mendy",
+          "traffic": "100+"
+        },
+        {
+          "title": "ayr united",
+          "traffic": "100+"
+        },
+        {
+          "title": "florence pugh",
+          "traffic": "100+"
+        },
+        {
+          "title": "ancol gratis",
+          "traffic": "1000+"
+        },
+        {
+          "title": "el zamalek",
+          "traffic": "100+"
+        },
+        {
+          "title": "ângelo gabriel",
+          "traffic": "500+"
+        },
+        {
+          "title": "rakan khalid al-ghamdi",
+          "traffic": "1000+"
+        }
+      ]
     }
   ]
 }
