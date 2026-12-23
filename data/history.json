@@ -1440,6 +1440,54 @@
           "traffic": "1000+"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-23T03:36:09.794086+00:00",
+      "trends_updated_at": "2026-12-23T03:33:39.272581+00:00",
+      "total_trends": 10,
+      "news_count": 100,
+      "topics": [
+        {
+          "title": "warriors vs mavericks",
+          "traffic": "500+"
+        },
+        {
+          "title": "seleksi cpns",
+          "traffic": "200+"
+        },
+        {
+          "title": "zelda",
+          "traffic": "100+"
+        },
+        {
+          "title": "karim benzema",
+          "traffic": "200+"
+        },
+        {
+          "title": "johann zarco",
+          "traffic": "200+"
+        },
+        {
+          "title": "clint eastwood",
+          "traffic": "2000+"
+        },
+        {
+          "title": "saifullah yusuf",
+          "traffic": "100+"
+        },
+        {
+          "title": "thunder vs pistons",
+          "traffic": "1000+"
+        },
+        {
+          "title": "kalender 2027 lengkap dengan tanggal merah dan cuti bersama",
+          "traffic": "1000+"
+        },
+        {
+          "title": "ollie watkins",
+          "traffic": "200+"
+        }
+      ]
     }
   ]
 }
