@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-17T19:16:32.089634+00:00",
-      "trends_updated_at": "2026-12-17T19:13:59.914695+00:00",
-      "total_trends": 10,
-      "news_count": 21,
-      "topics": [
-        {
-          "title": "u.d. leiria vs porto",
-          "traffic": "1000+"
-        },
-        {
-          "title": "al-hilal vs abha club",
-          "traffic": "500+"
-        },
-        {
-          "title": "nec nijmegen",
-          "traffic": "200+"
-        },
-        {
-          "title": "uefa conference league",
-          "traffic": "100+"
-        },
-        {
-          "title": "piala portugal",
-          "traffic": "100+"
-        },
-        {
-          "title": "cádiz vs gijon",
-          "traffic": "200+"
-        },
-        {
-          "title": "everton",
-          "traffic": "200+"
-        },
-        {
-          "title": "sporting gijon",
-          "traffic": "100+"
-        },
-        {
-          "title": "mu vs arsenal",
-          "traffic": "100+"
-        },
-        {
-          "title": "avengers doomsday post credit scene",
-          "traffic": "200+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-17T23:02:55.128163+00:00",
       "trends_updated_at": "2026-12-17T22:59:51.398080+00:00",
       "total_trends": 10,
@@ -1533,6 +1485,54 @@
         },
         {
           "title": "al ahly cairo",
+          "traffic": "200+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-24T22:11:44.612696+00:00",
+      "trends_updated_at": "2026-12-24T22:09:12.781035+00:00",
+      "total_trends": 10,
+      "news_count": 46,
+      "topics": [
+        {
+          "title": "alejandro balde",
+          "traffic": "100+"
+        },
+        {
+          "title": "subuh jakarta",
+          "traffic": "1000+"
+        },
+        {
+          "title": "listyo sigit prabowo",
+          "traffic": "200+"
+        },
+        {
+          "title": "home",
+          "traffic": "100+"
+        },
+        {
+          "title": "donyell malen",
+          "traffic": "200+"
+        },
+        {
+          "title": "robinho",
+          "traffic": "200+"
+        },
+        {
+          "title": "liga utama inggris",
+          "traffic": "200+"
+        },
+        {
+          "title": "gleison bremer",
+          "traffic": "200+"
+        },
+        {
+          "title": "beşiktaş vs eskişehirspor",
+          "traffic": "2000+"
+        },
+        {
+          "title": "al kuwait sc",
           "traffic": "200+"
         }
       ]
