@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-17T07:04:53.526203+00:00",
-      "trends_updated_at": "2026-12-17T07:02:12.523016+00:00",
-      "total_trends": 10,
-      "news_count": 21,
-      "topics": [
-        {
-          "title": "pemblokiran",
-          "traffic": "200+"
-        },
-        {
-          "title": "aparatur sipil negara",
-          "traffic": "1000+"
-        },
-        {
-          "title": "direktorat jenderal bea dan cukai",
-          "traffic": "100+"
-        },
-        {
-          "title": "grand theft auto vi",
-          "traffic": "200+"
-        },
-        {
-          "title": "universitas pembangunan nasional \"veteran\" jakarta",
-          "traffic": "200+"
-        },
-        {
-          "title": "buruh",
-          "traffic": "200+"
-        },
-        {
-          "title": "harga bbm subsidi",
-          "traffic": "500+"
-        },
-        {
-          "title": "bansos nasional",
-          "traffic": "200+"
-        },
-        {
-          "title": "haaland",
-          "traffic": "100+"
-        },
-        {
-          "title": "ekonomi",
-          "traffic": "200+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-17T14:09:59.979026+00:00",
       "trends_updated_at": "2026-12-17T14:07:53.071405+00:00",
       "total_trends": 10,
@@ -1534,6 +1486,54 @@
         {
           "title": "presiden prancis",
           "traffic": "200+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-24T10:10:04.203515+00:00",
+      "trends_updated_at": "2026-12-24T10:07:57.553036+00:00",
+      "total_trends": 10,
+      "news_count": 37,
+      "topics": [
+        {
+          "title": "gbk",
+          "traffic": "500+"
+        },
+        {
+          "title": "aaron chia",
+          "traffic": "100+"
+        },
+        {
+          "title": "bus",
+          "traffic": "500+"
+        },
+        {
+          "title": "mdtv",
+          "traffic": "200+"
+        },
+        {
+          "title": "kementerian kesehatan republik indonesia",
+          "traffic": "200+"
+        },
+        {
+          "title": "saifullah yusuf",
+          "traffic": "100+"
+        },
+        {
+          "title": "tobey maguire",
+          "traffic": "100+"
+        },
+        {
+          "title": "gta vi",
+          "traffic": "200+"
+        },
+        {
+          "title": "sbs gayo daejeon 2026 lineup day 1",
+          "traffic": "200+"
+        },
+        {
+          "title": "pattani fc",
+          "traffic": "100+"
         }
       ]
     }
