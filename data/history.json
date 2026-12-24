@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-17T14:09:59.979026+00:00",
-      "trends_updated_at": "2026-12-17T14:07:53.071405+00:00",
-      "total_trends": 10,
-      "news_count": 21,
-      "topics": [
-        {
-          "title": "pengumuman hasil seleksi administrasi",
-          "traffic": "200+"
-        },
-        {
-          "title": "deportasi",
-          "traffic": "100+"
-        },
-        {
-          "title": "nigeria",
-          "traffic": "200+"
-        },
-        {
-          "title": "asean cup",
-          "traffic": "200+"
-        },
-        {
-          "title": "ninh binh fc",
-          "traffic": "200+"
-        },
-        {
-          "title": "rans entertainment",
-          "traffic": "200+"
-        },
-        {
-          "title": "joko widodo",
-          "traffic": "500+"
-        },
-        {
-          "title": "boy arnez",
-          "traffic": "500+"
-        },
-        {
-          "title": "jadwal isya",
-          "traffic": "1000+"
-        },
-        {
-          "title": "msci",
-          "traffic": "500+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-17T19:16:32.089634+00:00",
       "trends_updated_at": "2026-12-17T19:13:59.914695+00:00",
       "total_trends": 10,
@@ -1534,6 +1486,54 @@
         {
           "title": "pattani fc",
           "traffic": "100+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-24T17:26:38.340410+00:00",
+      "trends_updated_at": "2026-12-24T17:24:36.244282+00:00",
+      "total_trends": 10,
+      "news_count": 46,
+      "topics": [
+        {
+          "title": "al kuwait sc",
+          "traffic": "100+"
+        },
+        {
+          "title": "hk hongkong",
+          "traffic": "100+"
+        },
+        {
+          "title": "paul blart",
+          "traffic": "100+"
+        },
+        {
+          "title": "al ahly",
+          "traffic": "200+"
+        },
+        {
+          "title": "eva yi xie princeton",
+          "traffic": "100+"
+        },
+        {
+          "title": "liga mesir",
+          "traffic": "500+"
+        },
+        {
+          "title": "trabzonspor vs sebat gençlikspor",
+          "traffic": "2000+"
+        },
+        {
+          "title": "al sharjah vs al ain",
+          "traffic": "2000+"
+        },
+        {
+          "title": "raja casablanca",
+          "traffic": "200+"
+        },
+        {
+          "title": "al ahly cairo",
+          "traffic": "200+"
         }
       ]
     }

@@ -1,10 +1,136 @@
 {
-  "updated_at": "2026-12-24T10:07:57.609617+00:00",
-  "fetched_at": "2026-12-24T10:07:57.609617+00:00",
-  "latest_seen_at": "2026-12-24T01:15:00+00:00",
+  "updated_at": "2026-12-24T17:24:36.328964+00:00",
+  "fetched_at": "2026-12-24T17:24:36.328964+00:00",
+  "latest_seen_at": "2026-12-24T16:45:00+00:00",
   "search_window_hours": 24,
-  "total_news": 37,
+  "total_news": 46,
   "articles": [
+    {
+      "title": "Dudung dan Kapolri Pastikan Perayaan Natal 2026 Berlangsung Aman dan Kondusif",
+      "url": "https://www.viva.co.id/berita/nasional/1952888-dudung-dan-kapolri-pastikan-perayaan-natal-2026-berlangsung-aman-dan-kondusif",
+      "source": "viva.co.id",
+      "published": "20261224T164500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Dikenal Luas Lewat Banyak Sinetron , Begini Kabar Terbaru Raslinna Rasidin di Usia 53 Tahun",
+      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1952887-dikenal-luas-lewat-banyak-sinetron-begini-kabar-terbaru-raslinna-rasidin-di-usia-53-tahun",
+      "source": "viva.co.id",
+      "published": "20261224T164500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Jamin Keamanan Malam Natal 2026 , Forkopimda Kota Bogor Perkuat Koordinasi Lintas Sektor",
+      "url": "https://bogor.viva.co.id/kabar-bogor/8715-jamin-keamanan-malam-natal-2026-forkopimda-kota-bogor-perkuat-koordinasi-lintas-sektor",
+      "source": "bogor.viva.co.id",
+      "published": "20261224T164500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Channing Tatum Diam - diam Nonton Avengers : Doomsday di Bali Bareng Pacar , Warganet Heboh !",
+      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1952879-channing-tatum-diam-diam-nonton-avengers-doomsday-di-bali-bareng-pacar-warganet-heboh",
+      "source": "viva.co.id",
+      "published": "20261224T164500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Susunan pembalap MotoGP 2027 : Raul gantikan Marc , Manuel promosi",
+      "url": "https://www.antaranews.com/berita/5936612/susunan-pembalap-motogp-2027-raul-gantikan-marc-manuel-promosi",
+      "source": "antaranews.com",
+      "published": "20261224T160000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Tren Makeup 2027 : Blush Natural dan Riasan Mata Lebih Ekspresif : Okezone Women",
+      "url": "https://women.okezone.com/read/2026/12/24/611/3261875/tren-makeup-2027-blush-natural-dan-riasan-mata-lebih-ekspresif",
+      "source": "women.okezone.com",
+      "published": "20261224T160000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Kemkomdigi minta penyelenggara layanan digital waspadai ancaman siber",
+      "url": "https://www.antaranews.com/berita/5936615/kemkomdigi-minta-penyelenggara-layanan-digital-waspadai-ancaman-siber",
+      "source": "antaranews.com",
+      "published": "20261224T160000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Prabowo gelar rapat ekonomi di Hambalang evaluasi rencana kerja 2027",
+      "url": "https://www.antaranews.com/berita/5936606/prabowo-gelar-rapat-ekonomi-di-hambalang-evaluasi-rencana-kerja-2027",
+      "source": "antaranews.com",
+      "published": "20261224T160000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Ada Instalasi Whalien 52 di Jakarta , ARMY Wajib Foto di Sini : Okezone Women",
+      "url": "https://women.okezone.com/read/2026/12/24/25/3261874/ada-instalasi-whalien-52-di-jakarta-army-wajib-foto-di-sini",
+      "source": "women.okezone.com",
+      "published": "20261224T160000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Konsumen LRT City Ciracas Terima Pengembalian Dana 100 Persen",
+      "url": "https://www.jawapos.com/jabodetabek/2612240539/konsumen-lrt-city-ciracas-terima-pengembalian-dana-100-persen",
+      "source": "jawapos.com",
+      "published": "20261224T160000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Menko Polkam hingga Panglima cek gereja pastikan Natal aman - nyaman",
+      "url": "https://www.antaranews.com/berita/5936600/menko-polkam-hingga-panglima-cek-gereja-pastikan-natal-aman-nyaman",
+      "source": "antaranews.com",
+      "published": "20261224T160000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Penumpang di Pelabuhan Merak bisa nikmati ruang bermain anak",
+      "url": "https://www.antaranews.com/berita/5936603/penumpang-di-pelabuhan-merak-bisa-nikmati-ruang-bermain-anak",
+      "source": "antaranews.com",
+      "published": "20261224T160000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Menko Polkam hingga Panglima cek gereja pastikan Natal aman - nyaman",
+      "url": "https://kaltara.antaranews.com/berita/526763/menko-polkam-hingga-panglima-cek-gereja-pastikan-natal-aman-nyaman",
+      "source": "kaltara.antaranews.com",
+      "published": "20261224T160000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "BMKG : Puncak Musim Hujan Berlangsung hingga Februari 2027 : Okezone News",
+      "url": "https://news.okezone.com/read/2026/12/24/337/3261897/bmkg-puncak-musim-hujan-berlangsung-hingga-februari-2027",
+      "source": "news.okezone.com",
+      "published": "20261224T160000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Siap Tampil Beda , ARMY Ini Bakal Padukan Hanbok dan Batik untuk Outfit Konser BTS : Okezone Women",
+      "url": "https://women.okezone.com/read/2026/12/24/194/3261870/siap-tampil-beda-army-ini-bakal-padukan-hanbok-dan-batik-untuk-outfit-konser-bts",
+      "source": "women.okezone.com",
+      "published": "20261224T160000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Trik Pakai Lipstik Merah agar Tampil Mempesona saat Natal : Okezone Women",
+      "url": "https://women.okezone.com/read/2026/12/24/611/3261861/trik-pakai-lipstik-merah-agar-tampil-mempesona-saat-natal",
+      "source": "women.okezone.com",
+      "published": "20261224T160000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Kapolri pastikan situasi kamtibmas malam Natal sejauh ini kondusif",
+      "url": "https://www.antaranews.com/berita/5936609/kapolri-pastikan-situasi-kamtibmas-malam-natal-sejauh-ini-kondusif",
+      "source": "antaranews.com",
+      "published": "20261224T160000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Squishy Jadi Mainan Pereda Stres , Kok Bisa ? Ini Kata Psikolog : Okezone Women",
+      "url": "https://women.okezone.com/read/2026/12/24/482/3261855/squishy-jadi-mainan-pereda-stres-kok-bisa-ini-kata-psikolog",
+      "source": "women.okezone.com",
+      "published": "20261224T160000Z",
+      "language": "Indonesian"
+    },
     {
       "title": "Harga Emas Hari Ini Menguat Terdampak Data Inflasi AS",
       "url": "https://www.liputan6.com/bisnis/read/8359539/harga-emas-hari-ini-menguat-terdampak-data-inflasi-as",
@@ -199,69 +325,6 @@
       "url": "https://www.viva.co.id/bola/1952681-terpopuler-ranking-fifa-timnas-indonesia-naik-6-peringkat-skuad-garuda-berpotensi-hadapi-rusia",
       "source": "viva.co.id",
       "published": "20261223T211500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "2 WNI Nyaris Jadi Tentara Bayaran Rusia , Modusnya Kerja di Turki",
-      "url": "https://daerah.sindonews.com/read/1786737/174/2-wni-nyaris-jadi-tentara-bayaran-rusia-modusnya-kerja-di-turki-1798035177",
-      "source": "daerah.sindonews.com",
-      "published": "20261223T143000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "KKP Gagalkan Penyelundupan 2 , 42 Juta Benih Lobster Ilegal",
-      "url": "https://www.merdeka.com/uang/read/8359233/kkp-gagalkan-penyelundupan-242-juta-benih-lobster-ilegal",
-      "source": "merdeka.com",
-      "published": "20261223T143000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "5 Settingan Kamera iPhone buat Fancam Konser agar Terlihat Lebih Tajam : Okezone Ototekno",
-      "url": "https://ototekno.okezone.com/read/2026/12/23/16/3261626/5-settingan-kamera-iphone-buat-fancam-konser-agar-terlihat-lebih-tajam",
-      "source": "ototekno.okezone.com",
-      "published": "20261223T143000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Bos Showroom Ditagih soal BMW M5 dan Range Rover Evoque sebelum Tewas di Rumah Enji ! Tulis Surat untuk Keluarga Juga",
-      "url": "https://www.viva.co.id/berita/metro/1952635-bos-showroom-ditagih-soal-bmw-m5-dan-range-rover-evoque-sebelum-tewas-di-rumah-enji-tulis-surat-untuk-keluarga-juga",
-      "source": "viva.co.id",
-      "published": "20261223T143000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "H - 3 Jelang Natal 2026 , 186 Ribu Kendaraan Tercatat Menuju Wilayah Timur Trans Jawa",
-      "url": "https://www.merdeka.com/uang/read/8359444/h-3-jelang-natal-2026-186-ribu-kendaraan-tercatat-menuju-wilayah-timur-trans-jawa",
-      "source": "merdeka.com",
-      "published": "20261223T143000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "H - 3 Konser BTS di GBK , Panggung Megah 360 Derajat Sudah Berdiri dan Siap Sambut ARMY !",
-      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1952567-h-3-konser-bts-di-gbk-panggung-megah-360-derajat-sudah-berdiri-dan-siap-sambut-army",
-      "source": "viva.co.id",
-      "published": "20261223T143000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Upaya OJK Menerapkan Reformasi Pasar Modal Indonesia",
-      "url": "https://www.liputan6.com/bisnis/read/8359430/upaya-ojk-menerapkan-reformasi-pasar-modal-indonesia",
-      "source": "liputan6.com",
-      "published": "20261223T143000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Ekspor Udang RI Mandek di 200 Ribu Ton , Kalah Jauh dari Ekuador",
-      "url": "https://www.merdeka.com/uang/read/8359204/ekspor-udang-ri-mandek-di-200-ribu-ton-kalah-jauh-dari-ekuador",
-      "source": "merdeka.com",
-      "published": "20261223T143000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Kemenhut siapkan prioritas aksi konservasi komodo 2027 - 2030",
-      "url": "https://www.antaranews.com/berita/5935103/kemenhut-siapkan-prioritas-aksi-konservasi-komodo-2027-2030",
-      "source": "antaranews.com",
-      "published": "20261223T143000Z",
       "language": "Indonesian"
     }
   ]
