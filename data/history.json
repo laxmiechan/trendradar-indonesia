@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-17T00:53:55.150672+00:00",
-      "trends_updated_at": "2026-12-17T00:51:25.737333+00:00",
-      "total_trends": 10,
-      "news_count": 21,
-      "topics": [
-        {
-          "title": "adly fairuz jaringan narkoba",
-          "traffic": "100+"
-        },
-        {
-          "title": "bi pintar",
-          "traffic": "200+"
-        },
-        {
-          "title": "celtics vs wizards",
-          "traffic": "200+"
-        },
-        {
-          "title": "ssc napoli vs acf fiorentina",
-          "traffic": "100+"
-        },
-        {
-          "title": "bank indonesia",
-          "traffic": "5000+"
-        },
-        {
-          "title": "singapura",
-          "traffic": "200+"
-        },
-        {
-          "title": "sergio ramos",
-          "traffic": "100+"
-        },
-        {
-          "title": "pacers vs warriors",
-          "traffic": "1000+"
-        },
-        {
-          "title": "marvel avengers doomsday",
-          "traffic": "5000+"
-        },
-        {
-          "title": "jakarta bhayangkara presisi",
-          "traffic": "500+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-17T07:04:53.526203+00:00",
       "trends_updated_at": "2026-12-17T07:02:12.523016+00:00",
       "total_trends": 10,
@@ -1534,6 +1486,54 @@
         {
           "title": "niat puasa ayyamul bidh",
           "traffic": "1000+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-24T03:09:30.622753+00:00",
+      "trends_updated_at": "2026-12-24T03:06:45.920042+00:00",
+      "total_trends": 10,
+      "news_count": 37,
+      "topics": [
+        {
+          "title": "suns vs pacers",
+          "traffic": "100+"
+        },
+        {
+          "title": "celtics vs trail blazers",
+          "traffic": "100+"
+        },
+        {
+          "title": "mypertamina",
+          "traffic": "500+"
+        },
+        {
+          "title": "lakers vs nuggets",
+          "traffic": "200+"
+        },
+        {
+          "title": "pt. taspen",
+          "traffic": "100+"
+        },
+        {
+          "title": "ucapan selamat natal dan tahun baru 2027",
+          "traffic": "100+"
+        },
+        {
+          "title": "harga emas perhiasan hari ini",
+          "traffic": "100+"
+        },
+        {
+          "title": "alexander isak",
+          "traffic": "100+"
+        },
+        {
+          "title": "pelicans vs thunder",
+          "traffic": "100+"
+        },
+        {
+          "title": "presiden prancis",
+          "traffic": "200+"
         }
       ]
     }

@@ -1,10 +1,185 @@
 {
-  "updated_at": "2026-12-23T22:47:24.102286+00:00",
-  "fetched_at": "2026-12-23T22:47:24.102286+00:00",
-  "latest_seen_at": "2026-12-23T21:15:00+00:00",
-  "search_window_hours": 3,
-  "total_news": 3,
+  "updated_at": "2026-12-24T03:06:46.018802+00:00",
+  "fetched_at": "2026-12-24T03:06:46.018802+00:00",
+  "latest_seen_at": "2026-12-24T01:15:00+00:00",
+  "search_window_hours": 24,
+  "total_news": 37,
   "articles": [
+    {
+      "title": "Harga Emas Hari Ini Menguat Terdampak Data Inflasi AS",
+      "url": "https://www.liputan6.com/bisnis/read/8359539/harga-emas-hari-ini-menguat-terdampak-data-inflasi-as",
+      "source": "liputan6.com",
+      "published": "20261224T011500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Cristiano Ronaldo Sumbang Gol , Al Nassr Juara Piala Super Saudi Setelah Bekuk Al Ahli 3 - 1",
+      "url": "https://koran-jakarta.com/2026-12-24/cristiano-ronaldo-sumbang-gol-al-nassr-juara-piala-super-saudi-setelah-bekuk-al-ahli-3-1",
+      "source": "koran-jakarta.com",
+      "published": "20261224T011500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "5 Bacaan Doa sebelum Tidur agar Keluarga Dijaga Allah Sepanjang Malam , Lengkap Amalannya",
+      "url": "https://www.liputan6.com/islami/read/8358904/5-bacaan-doa-sebelum-tidur-agar-keluarga-dijaga-allah-sepanjang-malam-lengkap-amalannya",
+      "source": "liputan6.com",
+      "published": "20261224T011500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Serangan Siber Bikin Bank Ini Kehilangan Rp 4 , 3 Triliun",
+      "url": "https://www.liputan6.com/tekno/read/8359193/serangan-siber-bikin-bank-ini-kehilangan-rp-43-triliun",
+      "source": "liputan6.com",
+      "published": "20261224T011500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Kebutaan Akibat Katarak Bisa Dicegah",
+      "url": "https://www.liputan6.com/disabilitas/read/8359056/kebutaan-akibat-katarak-bisa-dicegah",
+      "source": "liputan6.com",
+      "published": "20261224T011500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Kursi hingga Jenazah Bos Showroom Bergeser Sebelum Polisi Tiba",
+      "url": "https://www.liputan6.com/news/read/8359530/kursi-hingga-jenazah-bos-showroom-bergeser-sebelum-polisi-tiba",
+      "source": "liputan6.com",
+      "published": "20261224T011500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Bali Andalkan Wisata Kebugaran , Peluang Baru Dongkrak Pariwisata 2027",
+      "url": "https://koran-jakarta.com/2026-12-24/bali-andalkan-wisata-kebugaran-peluang-baru-dongkrak-pariwisata-2027",
+      "source": "koran-jakarta.com",
+      "published": "20261224T011500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Penempatan Lulusan Akpol di Polsek Tuai Dukungan DPR , Ini Tujuan yang Ingin Dicapai",
+      "url": "https://koran-jakarta.com/2026-12-24/penempatan-lulusan-akpol-di-polsek-tuai-dukungan-dpr-ini-tujuan-yang-ingin-dicapai",
+      "source": "koran-jakarta.com",
+      "published": "20261224T011500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Tapioka Mahal , Ketergantungan Impor Tak Jadi Jawaban",
+      "url": "https://koran-jakarta.com/2026-12-24/tapioka-mahal-ketergantungan-impor-tak-jadi-jawaban",
+      "source": "koran-jakarta.com",
+      "published": "20261224T011500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "BMKG Peringatkan untuk Waspadai Potensi Hujan Lebat di Sejumlah Wilayah Indonesia pada Kamis ( 24 / 12 ), Pemudik Harus Berhati - hati",
+      "url": "https://koran-jakarta.com/2026-12-24/bmkg-peringatkan-untuk-waspadai-potensi-hujan-lebat-di-sejumlah-wilayah-indonesia-pada-kamis-2412-pemudik-harus-berhati-hati",
+      "source": "koran-jakarta.com",
+      "published": "20261224T011500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Program Rekening Bank Gratis Mulai 2027 , Mensos Bidik Peluncuran Triwulan II",
+      "url": "https://koran-jakarta.com/2026-12-24/program-rekening-bank-gratis-mulai-2027-mensos-bidik-peluncuran-triwulan-ii",
+      "source": "koran-jakarta.com",
+      "published": "20261224T011500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Rupiah Babak Belur ! Pelemahan Hampir 10 Persen , Asumsi Pemerintah Terlampaui",
+      "url": "https://koran-jakarta.com/2026-12-24/rupiah-babak-belur-pelemahan-hampir-10-persen-asumsi-pemerintah-terlampaui",
+      "source": "koran-jakarta.com",
+      "published": "20261224T011500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Dari Reli ke Jurang Koreksi , IHSG Ambruk 40 Persen Sepanjang 2026",
+      "url": "https://koran-jakarta.com/2026-12-24/dari-reli-ke-jurang-koreksi-ihsg-ambruk-40-persen-sepanjang-2026",
+      "source": "koran-jakarta.com",
+      "published": "20261224T011500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Dr Ayu Widianingrum Raih Penghargaan pada Hari Ibu , Bahas Peran Ganda Perempuan",
+      "url": "https://www.liputan6.com/showbiz/read/8359314/dr-ayu-widianingrum-raih-penghargaan-pada-hari-ibu-bahas-peran-ganda-perempuan",
+      "source": "liputan6.com",
+      "published": "20261224T011500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Heboh Isu 3 Warga Batam Ajukan Suntik Mati , Polisi Temukan Fakta Berbeda",
+      "url": "https://www.liputan6.com/regional/read/8359552/heboh-isu-3-warga-batam-ajukan-suntik-mati-polisi-temukan-fakta-berbeda",
+      "source": "liputan6.com",
+      "published": "20261224T011500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Anggota DPR RI Dukung Penempatan Lulusan Akpol di Polsek",
+      "url": "https://koran-jakarta.com/2026-12-24/anggota-dpr-ri-dukung-penempatan-lulusan-akpol-di-polsek",
+      "source": "koran-jakarta.com",
+      "published": "20261224T011500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Dari Pencuci Piring hingga Bos Klub NFL , Begini Perjalanan Shahid Khan",
+      "url": "https://www.liputan6.com/bisnis/read/8359442/dari-pencuci-piring-hingga-bos-klub-nfl-begini-perjalanan-shahid-khan",
+      "source": "liputan6.com",
+      "published": "20261224T011500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Jangan Sampai Mogok di Jalan , JTT Imbau Pengguna Kendaraan Listrik Pastikan Daya Baterai Cukup",
+      "url": "https://koran-jakarta.com/2026-12-24/jangan-sampai-mogok-di-jalan-jtt-imbau-pengguna-kendaraan-listrik-pastikan-daya-baterai-cukup",
+      "source": "koran-jakarta.com",
+      "published": "20261224T011500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Tak Ada CCTV di Rumah Enji , Ini Cara Polisi Ungkap Kematian Bos Showroom",
+      "url": "https://www.liputan6.com/news/read/8359535/tak-ada-cctv-di-rumah-enji-ini-cara-polisi-ungkap-kematian-bos-showroom",
+      "source": "liputan6.com",
+      "published": "20261224T011500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Komisi Penyiaran Buka Lowongan Kerja , Tutup 25 Desember 2026",
+      "url": "https://www.liputan6.com/bisnis/read/8359292/komisi-penyiaran-buka-lowongan-kerja-tutup-25-desember-2026",
+      "source": "liputan6.com",
+      "published": "20261224T011500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Jangan Lupa Bawa Payung , BMKG Ingatkan Waspada Potensi Hujan Lebat di Sejumlah Wilayah",
+      "url": "https://koran-jakarta.com/2026-12-24/jangan-lupa-bawa-payung-bmkg-ingatkan-waspada-potensi-hujan-lebat-di-sejumlah-wilayah",
+      "source": "koran-jakarta.com",
+      "published": "20261224T011500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Panen Anggur dari Lahan Terbatas , Cerita Warga Probolinggo Mengolah Pekarangan",
+      "url": "https://koran-jakarta.com/2026-12-24/panen-anggur-dari-lahan-terbatas-cerita-warga-probolinggo-mengolah-pekarangan",
+      "source": "koran-jakarta.com",
+      "published": "20261224T011500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Babak Baru Kasus Kematian Bos Showroom di Rumah Enji",
+      "url": "https://www.liputan6.com/news/read/8359519/babak-baru-kasus-kematian-bos-showroom-di-rumah-enji",
+      "source": "liputan6.com",
+      "published": "20261224T011500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Harga Minyak Anjlok 3 % Imbas Pernyataan Trump",
+      "url": "https://www.liputan6.com/bisnis/read/8359553/harga-minyak-anjlok-3-imbas-pernyataan-trump",
+      "source": "liputan6.com",
+      "published": "20261224T011500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Top 3 : Suahasil Tegaskan Impor Pakaian Bekas Ilegal",
+      "url": "https://www.liputan6.com/bisnis/read/8359500/top-3-suahasil-tegaskan-impor-pakaian-bekas-ilegal",
+      "source": "liputan6.com",
+      "published": "20261224T011500Z",
+      "language": "Indonesian"
+    },
     {
       "title": "Hasil Al Ahli vs Al Nassr 1 - 3 : Ronaldo Cetak Gol ke - 992 , Faris Najd Juara Saudi Super Cup 2026",
       "url": "https://www.viva.co.id/bola/1952682-hasil-al-ahli-vs-al-nassr-1-3-ronaldo-cetak-gol-ke-992-faris-najd-juara-saudi-super-cup-2026",
@@ -24,6 +199,69 @@
       "url": "https://www.viva.co.id/bola/1952681-terpopuler-ranking-fifa-timnas-indonesia-naik-6-peringkat-skuad-garuda-berpotensi-hadapi-rusia",
       "source": "viva.co.id",
       "published": "20261223T211500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "2 WNI Nyaris Jadi Tentara Bayaran Rusia , Modusnya Kerja di Turki",
+      "url": "https://daerah.sindonews.com/read/1786737/174/2-wni-nyaris-jadi-tentara-bayaran-rusia-modusnya-kerja-di-turki-1798035177",
+      "source": "daerah.sindonews.com",
+      "published": "20261223T143000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "KKP Gagalkan Penyelundupan 2 , 42 Juta Benih Lobster Ilegal",
+      "url": "https://www.merdeka.com/uang/read/8359233/kkp-gagalkan-penyelundupan-242-juta-benih-lobster-ilegal",
+      "source": "merdeka.com",
+      "published": "20261223T143000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "5 Settingan Kamera iPhone buat Fancam Konser agar Terlihat Lebih Tajam : Okezone Ototekno",
+      "url": "https://ototekno.okezone.com/read/2026/12/23/16/3261626/5-settingan-kamera-iphone-buat-fancam-konser-agar-terlihat-lebih-tajam",
+      "source": "ototekno.okezone.com",
+      "published": "20261223T143000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Bos Showroom Ditagih soal BMW M5 dan Range Rover Evoque sebelum Tewas di Rumah Enji ! Tulis Surat untuk Keluarga Juga",
+      "url": "https://www.viva.co.id/berita/metro/1952635-bos-showroom-ditagih-soal-bmw-m5-dan-range-rover-evoque-sebelum-tewas-di-rumah-enji-tulis-surat-untuk-keluarga-juga",
+      "source": "viva.co.id",
+      "published": "20261223T143000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "H - 3 Jelang Natal 2026 , 186 Ribu Kendaraan Tercatat Menuju Wilayah Timur Trans Jawa",
+      "url": "https://www.merdeka.com/uang/read/8359444/h-3-jelang-natal-2026-186-ribu-kendaraan-tercatat-menuju-wilayah-timur-trans-jawa",
+      "source": "merdeka.com",
+      "published": "20261223T143000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "H - 3 Konser BTS di GBK , Panggung Megah 360 Derajat Sudah Berdiri dan Siap Sambut ARMY !",
+      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1952567-h-3-konser-bts-di-gbk-panggung-megah-360-derajat-sudah-berdiri-dan-siap-sambut-army",
+      "source": "viva.co.id",
+      "published": "20261223T143000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Upaya OJK Menerapkan Reformasi Pasar Modal Indonesia",
+      "url": "https://www.liputan6.com/bisnis/read/8359430/upaya-ojk-menerapkan-reformasi-pasar-modal-indonesia",
+      "source": "liputan6.com",
+      "published": "20261223T143000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Ekspor Udang RI Mandek di 200 Ribu Ton , Kalah Jauh dari Ekuador",
+      "url": "https://www.merdeka.com/uang/read/8359204/ekspor-udang-ri-mandek-di-200-ribu-ton-kalah-jauh-dari-ekuador",
+      "source": "merdeka.com",
+      "published": "20261223T143000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Kemenhut siapkan prioritas aksi konservasi komodo 2027 - 2030",
+      "url": "https://www.antaranews.com/berita/5935103/kemenhut-siapkan-prioritas-aksi-konservasi-komodo-2027-2030",
+      "source": "antaranews.com",
+      "published": "20261223T143000Z",
       "language": "Indonesian"
     }
   ]
