@@ -2,102 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-17T23:02:55.128163+00:00",
-      "trends_updated_at": "2026-12-17T22:59:51.398080+00:00",
-      "total_trends": 10,
-      "news_count": 21,
-      "topics": [
-        {
-          "title": "promo superindo",
-          "traffic": "100+"
-        },
-        {
-          "title": "andriy lunin",
-          "traffic": "500+"
-        },
-        {
-          "title": "klasemen as monaco fc vs lincoln red imps f.c.",
-          "traffic": "500+"
-        },
-        {
-          "title": "vinícius júnior",
-          "traffic": "200+"
-        },
-        {
-          "title": "dana",
-          "traffic": "200+"
-        },
-        {
-          "title": "korupsi",
-          "traffic": "500+"
-        },
-        {
-          "title": "europa conference league",
-          "traffic": "200+"
-        },
-        {
-          "title": "agf aarhus",
-          "traffic": "100+"
-        },
-        {
-          "title": "benfica vs tondela",
-          "traffic": "2000+"
-        },
-        {
-          "title": "madrid vs",
-          "traffic": "2000+"
-        }
-      ]
-    },
-    {
-      "timestamp": "2026-12-18T02:05:40.651899+00:00",
-      "trends_updated_at": "2026-12-18T02:03:06.054567+00:00",
-      "total_trends": 10,
-      "news_count": 16,
-      "topics": [
-        {
-          "title": "sudaryono",
-          "traffic": "100+"
-        },
-        {
-          "title": "promo indomaret",
-          "traffic": "100+"
-        },
-        {
-          "title": "bts",
-          "traffic": "100+"
-        },
-        {
-          "title": "arsul sani",
-          "traffic": "100+"
-        },
-        {
-          "title": "bupati",
-          "traffic": "100+"
-        },
-        {
-          "title": "pacers vs blazers",
-          "traffic": "200+"
-        },
-        {
-          "title": "tiket kereta api",
-          "traffic": "100+"
-        },
-        {
-          "title": "promo jsm alfamart",
-          "traffic": "200+"
-        },
-        {
-          "title": "promo jsm superindo",
-          "traffic": "200+"
-        },
-        {
-          "title": "francesco bagnaia",
-          "traffic": "500+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-18T08:03:34.557024+00:00",
       "trends_updated_at": "2026-12-18T08:00:08.300431+00:00",
       "total_trends": 10,
@@ -1533,6 +1437,54 @@
         },
         {
           "title": "al kuwait sc",
+          "traffic": "200+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-25T02:46:26.626466+00:00",
+      "trends_updated_at": "2026-12-25T02:44:04.056945+00:00",
+      "total_trends": 10,
+      "news_count": 46,
+      "topics": [
+        {
+          "title": "s-400",
+          "traffic": "200+"
+        },
+        {
+          "title": "rossi",
+          "traffic": "100+"
+        },
+        {
+          "title": "hansi flick",
+          "traffic": "100+"
+        },
+        {
+          "title": "muannas alaidid",
+          "traffic": "100+"
+        },
+        {
+          "title": "hbo max",
+          "traffic": "500+"
+        },
+        {
+          "title": "habiburokhman",
+          "traffic": "100+"
+        },
+        {
+          "title": "krisis",
+          "traffic": "200+"
+        },
+        {
+          "title": "kapan konser bts di jakarta",
+          "traffic": "200+"
+        },
+        {
+          "title": "lirik lagu natal",
+          "traffic": "100+"
+        },
+        {
+          "title": "rodri",
           "traffic": "200+"
         }
       ]
