@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-18T14:53:30.477043+00:00",
-      "trends_updated_at": "2026-12-18T14:51:51.224423+00:00",
-      "total_trends": 10,
-      "news_count": 16,
-      "topics": [
-        {
-          "title": "west bromwich albion",
-          "traffic": "100+"
-        },
-        {
-          "title": "dune 1",
-          "traffic": "200+"
-        },
-        {
-          "title": "bayern vs bremen",
-          "traffic": "100+"
-        },
-        {
-          "title": "amed sk",
-          "traffic": "100+"
-        },
-        {
-          "title": "frosinone vs lazio",
-          "traffic": "100+"
-        },
-        {
-          "title": "telstar",
-          "traffic": "200+"
-        },
-        {
-          "title": "alexis mac allister",
-          "traffic": "100+"
-        },
-        {
-          "title": "dion markx",
-          "traffic": "200+"
-        },
-        {
-          "title": "masayoshi yokoyama",
-          "traffic": "200+"
-        },
-        {
-          "title": "irjen. pol.",
-          "traffic": "1000+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-18T19:40:54.913070+00:00",
       "trends_updated_at": "2026-12-18T19:38:53.595368+00:00",
       "total_trends": 10,
@@ -1486,6 +1438,54 @@
         {
           "title": "indonesia",
           "traffic": "2000+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-25T17:23:11.325125+00:00",
+      "trends_updated_at": "2026-12-25T17:20:48.177048+00:00",
+      "total_trends": 10,
+      "news_count": 46,
+      "topics": [
+        {
+          "title": "knicks vs spurs",
+          "traffic": "500+"
+        },
+        {
+          "title": "kevin feige",
+          "traffic": "100+"
+        },
+        {
+          "title": "rudal s 400 turki",
+          "traffic": "200+"
+        },
+        {
+          "title": "aston villa vs leeds",
+          "traffic": "100+"
+        },
+        {
+          "title": "al-ahli dubai vs al wahda s.c.c.",
+          "traffic": "1000+"
+        },
+        {
+          "title": "jalan layang sheikh mohammed bin zayed",
+          "traffic": "1000+"
+        },
+        {
+          "title": "shabab al ahli dubai",
+          "traffic": "200+"
+        },
+        {
+          "title": "ca bizertin",
+          "traffic": "100+"
+        },
+        {
+          "title": "kecelakaan lalu lintas",
+          "traffic": "100+"
+        },
+        {
+          "title": "usm alger",
+          "traffic": "200+"
         }
       ]
     }
