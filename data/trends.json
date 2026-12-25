@@ -1,11 +1,202 @@
 {
-  "updated_at": "2026-12-25T02:44:04.056945+00:00",
+  "updated_at": "2026-12-25T10:10:23.301617+00:00",
   "total_trends": 10,
   "trends": [
     {
-      "title": "s-400",
-      "published": "Thu, 24 Dec 2026 18:00:00 -0800",
+      "title": "tiket bts",
+      "published": "Fri, 25 Dec 2026 00:50:00 -0800",
+      "traffic": "500+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Ada Rekayasa Lalin di Kawasan GBK Saat Konser BTS, Simak Infonya!",
+          "url": "https://news.detik.com/berita/d-8813397/ada-rekayasa-lalin-di-kawasan-gbk-saat-konser-bts-simak-infonya",
+          "source": "detikNews"
+        },
+        {
+          "title": "BTS, Suara yang Menembus Batasan Musik",
+          "url": "https://www.kompas.id/artikel/bts-suara-yang-menembus-batasan-dalam-musik",
+          "source": "Kompas.id"
+        },
+        {
+          "title": "Cinépolis Tambah Lokasi dan Layar Live Viewing BTS Arirang di Jakarta, Harga Tiket Mulai Rp450.000",
+          "url": "https://www.kompas.com/hype/read/2026/12/25/104300266/cin-polis-tambah-lokasi-dan-layar-live-viewing-bts-arirang-di-jakarta-harga",
+          "source": "Kompas.com"
+        }
+      ]
+    },
+    {
+      "title": "pendaftaran cpns",
+      "published": "Fri, 25 Dec 2026 00:50:00 -0800",
       "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": []
+    },
+    {
+      "title": "yusuf meilana",
+      "published": "Fri, 25 Dec 2026 00:40:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Head to Head hingga Prediksi Skor Bali United Vs Persebaya di Stadion Dipta",
+          "url": "https://www.detik.com/bali/sepakbola/d-8813451/head-to-head-hingga-prediksi-skor-bali-united-vs-persebaya-di-stadion-dipta",
+          "source": "detikcom"
+        },
+        {
+          "title": "Jelang Lawan Bali United, 3 Pemain Persebaya Alami Cedera",
+          "url": "https://www.beritasatu.com/sport/3051225/jelang-lawan-bali-united-3-pemain-persebaya-alami-cedera",
+          "source": "BeritaSatu.com"
+        },
+        {
+          "title": "Johnny Jansen: Andai Laga Cuma 75 Menit, Bali United Bakal di Puncak Klasemen Super League!",
+          "url": "https://www.inilah.com/johnny-jansen-andai-laga-cuma-75-menit-bali-united-bakal-di-puncak-klasemen-super-league",
+          "source": "Inilah.com"
+        }
+      ]
+    },
+    {
+      "title": "beasiswa",
+      "published": "Fri, 25 Dec 2026 00:00:00 -0800",
+      "traffic": "2000+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Dua Beasiswa Luar Negeri Dibuka, Ada Bantuan Kuliah hingga Rp200 Juta! Begini Cara Daftarnya",
+          "url": "https://radarsitubondo.jawapos.com/edukasi/2612250013/dua-beasiswa-luar-negeri-dibuka-ada-bantuan-kuliah-hingga-rp200-juta-begini-cara-daftarnya",
+          "source": "Radar Situbondo"
+        },
+        {
+          "title": "Kado Natal dan Tahun Baru: Beasiswa S2 ke Uni Eropa dan Inggris di 2027",
+          "url": "https://www.medcom.id/pendidikan/news-pendidikan/yKXeaAaN-kado-natal-dan-tahun-baru-beasiswa-s2-ke-uni-eropa-dan-inggris-di-2027",
+          "source": "Medcom.id"
+        },
+        {
+          "title": "Erasmus Mundus dan GREAT Tetapkan Tenggat Berbeda",
+          "url": "https://www.limapagi.id/tenggat-beasiswa-erasmus-great",
+          "source": "Limapagi"
+        }
+      ]
+    },
+    {
+      "title": "patrick dorgu",
+      "published": "Thu, 24 Dec 2026 23:40:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Roma incar Patrick Dorgu dengan status pinjaman pada Januari, bek sayap Manchester United seharga £29 juta ingin tinggalkan krisis Old Trafford",
+          "url": "https://www.goal.com/id/berita/roma-incar-patrick-dorgu-dengan-status-pinjaman-pada-januari-bek-sayap-manchester-united-seharga-gbp29-juta-ingin-tinggalkan-krisis-old-trafford/bltea85d6426942edb2",
+          "source": "Goal.com"
+        },
+        {
+          "title": "Roma Serbu Transfer Pemain Liga Inggris, Chelsea dan Manchester United Masuk Daftar",
+          "url": "https://banjarmasin.tribunnews.com/superball/1388781/roma-serbu-transfer-pemain-liga-inggris-chelsea-dan-manchester-united-masuk-daftar",
+          "source": "Tribunnews.com"
+        },
+        {
+          "title": "Serie A: Corriere dello Sport: AS Roma Pantau Winger PSG Quentin Ndjantou",
+          "url": "https://m.dongqiudi.com/id/article/100101295",
+          "source": "懂球帝"
+        }
+      ]
+    },
+    {
+      "title": "khutbah jumat singkat",
+      "published": "Thu, 24 Dec 2026 23:40:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Khutbah Jumat Muhammadiyah: Menggali Nilai Moderasi Beragama dalam Semangat Lakum Dinukum Waliyadin",
+          "url": "https://cahaya.kompas.com/aktual/26L25060600790/khutbah-jumat-muhammadiyah--menggali-nilai-moderasi-beragama-dalam-semangat-lakum",
+          "source": "Cahaya Kompas"
+        },
+        {
+          "title": "Teks Khutbah Jumat 25 Desember 2026 / Rajab 1448 H Singkat Menyentuh Hati",
+          "url": "https://www.inews.id/lifestyle/muslim/teks-khutbah-jumat-25-desember-2026-rajab-1448-h-singkat-menyentuh-hati",
+          "source": "iNews.ID"
+        },
+        {
+          "title": "Khutbah Jumat 25 Desember 2026: Hijrah Finansial dan Digital di Tahun yang Baru - galeri foto",
+          "url": "https://www.tvonenews.com/gallery-foto/religi/485484-khutbah-jumat-25-desember-2026-hijrah-finansial-dan-digital-di-tahun-yang-baru",
+          "source": "tvOneNews"
+        }
+      ]
+    },
+    {
+      "title": "film bioskop hari ini",
+      "published": "Thu, 24 Dec 2026 23:30:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Sebelum Nonton, Simak 5 Fakta Film Jumanji: Open World",
+          "url": "https://www.idntimes.com/hype/entertainment/fakta-film-jumanji-open-world-c1c2-01-lzdgk-11yw0q",
+          "source": "IDN Times"
+        },
+        {
+          "title": "Sinopsis dan Jadwal Tayang Jumanji: Open World, Babak Penutup Petualangan Dwayne Johnson",
+          "url": "https://www.medcom.id/hiburan/film/4ba1MXZb-sinopsis-dan-jadwal-tayang-jumanji-open-world-babak-penutup-petualangan-dwayne-johnson",
+          "source": "Medcom.id"
+        },
+        {
+          "title": "Kevin Hart akui sudah hafal luar-dalam semua hal tentang The Rock",
+          "url": "https://www.antaranews.com/berita/5930387/kevin-hart-akui-sudah-hafal-luar-dalam-semua-hal-tentang-the-rock",
+          "source": "ANTARA News"
+        }
+      ]
+    },
+    {
+      "title": "senayan city",
+      "published": "Thu, 24 Dec 2026 22:20:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "The Story of Sweets, 3 Donat Butter Baby Terbaru Hadirkan Nostalgia Masa Kecil",
+          "url": "https://www.popbela.com/lifestyle/food/the-story-of-sweets-3-donat-butter-baby-terbaru-00-9z5cw-hsvhxr",
+          "source": "Popbela.com"
+        },
+        {
+          "title": "Butter Baby Buka Gerai di Senayan City Sekaligus Rilis 3 Varian Baru",
+          "url": "https://www.marketeers.com/butter-baby-buka-gerai-di-senayan-city-sekaligus-rilis-3-varian-baru/",
+          "source": "Marketeers"
+        },
+        {
+          "title": "A SWEET TRIP DOWN MEMORY LANE WITH BUTTER BABY",
+          "url": "https://sugarandcream.co/a-sweet-trip-down-memory-lane-with-butter-baby-butterbaby-senayancity-thestoryofsweets-chefdedysutan-onlinemagazine-sugarandcream-interiormagazine/",
+          "source": "Sugar & Cream"
+        }
+      ]
+    },
+    {
+      "title": "prediksi cuaca hari ini",
+      "published": "Thu, 24 Dec 2026 22:10:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "BMKG Peringatkan Hujan Lebat Disertai Petir di 6 Kecamatan Sulawesi Utara Sore Ini, Mulai Pukul 16.25 WIB",
+          "url": "https://databoks.katadata.co.id/lingkungan/statistik/d503ef340e39178/bmkg-peringatkan-hujan-lebat-disertai-petir-di-6-kecamatan-sulawesi-utara-sore-ini-mulai-pukul-16-25-wib",
+          "source": "Databoks"
+        },
+        {
+          "title": "Peringatan Dini BMKG: Sulawesi Utara Berpotensi Hujan Lebat Disertai Petir Sore Ini, Mulai Pukul 17.40 WIB",
+          "url": "https://databoks.katadata.co.id/lingkungan/statistik/3c0d4a746c38a9c/peringatan-dini-bmkg-sulawesi-utara-berpotensi-hujan-lebat-disertai-petir-sore-ini-mulai-pukul-17-40-wib",
+          "source": "Databoks"
+        },
+        {
+          "title": "Prakiraan Cuaca Sulawesi Hari Ini Kamis 24 Desember 2026, Makassar Hujan Ringan, Manado Berawan",
+          "url": "https://style.tribunnews.com/news/394751/prakiraan-cuaca-sulawesi-hari-ini-kamis-24-desember-2026-makassar-hujan-ringan-manado-berawan",
+          "source": "TribunStyle.com"
+        }
+      ]
+    },
+    {
+      "title": "indonesia",
+      "published": "Thu, 24 Dec 2026 22:00:00 -0800",
+      "traffic": "2000+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
@@ -22,208 +213,6 @@
           "title": "Türkiye set to deliver S-400 systems to Indonesia, obtain US jets in 2027 | Daily Sabah",
           "url": "https://www.dailysabah.com/politics/turkiye-set-to-deliver-s-400-systems-to-indonesia-obtain-us-jets-in-2027/news",
           "source": "Daily Sabah"
-        }
-      ]
-    },
-    {
-      "title": "rossi",
-      "published": "Thu, 24 Dec 2026 18:00:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Mantan Bos Yamaha Blak-blakan soal Konflik Rossi Vs Marquez",
-          "url": "https://sport.detik.com/moto-gp/d-8812737/mantan-bos-yamaha-blak-blakan-soal-konflik-rossi-vs-marquez",
-          "source": "detikSport"
-        },
-        {
-          "title": "Lin Jarvis: \"Pada 2015 Valentino Rossi Mengusik Sang Beruang, Tapi Marc Marquez Bereaksi Beda dari Yang Lain\"",
-          "url": "https://www.gpone.com/id/2026/12/23/motogp/lin-jarvis-pada-2015-valentino-rossi-mengusik-si-beruang-tetapi-marc-marquez-bereaksi-berbeda-dari.html",
-          "source": "GPOne.com"
-        },
-        {
-          "title": "Kisah Kontroversial Rossis saat Bangkitkan Macan Tidur di MotoGP",
-          "url": "https://penasultra.com/kisah-kontroversial-rossi-saat-bangkitkan-macan-tidur-di-motogp/",
-          "source": "Penasultra"
-        }
-      ]
-    },
-    {
-      "title": "hansi flick",
-      "published": "Thu, 24 Dec 2026 17:50:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Kami Membangun Barcelona untuk 50 Tahun ke Depan: Laporta Ungkap Impiannya pada 2027",
-          "url": "https://www.goal.com/id/berita/kami-membangun-barcelona-untuk-50-tahun-ke-depan-laporta-ungkap-impiannya-pada-2027/blt4909eccf268c5d47",
-          "source": "Goal.com"
-        },
-        {
-          "title": "Juara Liga Spanyol atau Liga Champions, Begini Jawaban Hansi Flick soal Ambisi Barcelona",
-          "url": "https://www.tribunnews.com/superskor/7929235/juara-liga-spanyol-atau-liga-champions-begini-jawaban-hansi-flick-soal-ambisi-barcelona",
-          "source": "Tribunnews.com"
-        },
-        {
-          "title": "Joan Laporta Bidik Gelar La Liga dan Liga Champions sebagai Target Barcelona pada 2027 - Suara Merdeka Jakarta",
-          "url": "https://jakarta.suaramerdeka.com/bola/13418079219/joan-laporta-bidik-gelar-la-liga-dan-liga-champions-sebagai-target-barcelona-pada-2027",
-          "source": "Suara Merdeka Jakarta"
-        }
-      ]
-    },
-    {
-      "title": "muannas alaidid",
-      "published": "Thu, 24 Dec 2026 17:40:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Muannas Alaidid Diadukan ke Bareskrim Terkait Kedekatan dengan Tersangka Makar hingga Kasus PIK 2 - kumparan.com",
-          "url": "https://kumparan.com/kumparannews/muannas-alaidid-diadukan-ke-bareskrim-terkait-kedekatan-dengan-tersangka-makar-hingga-kasus-pik-2-28pTtFQdP5p",
-          "source": "Kumparan.com"
-        },
-        {
-          "title": "PDIP Desak Polri Usut Aktor Politik di Balik Dugaan Makar, Singgung Parcok 2024",
-          "url": "https://news.okezone.com/read/2026/12/25/337/3261923/pdip-desak-polri-usut-aktor-politik-di-balik-dugaan-makar-singgung-parcok-2024",
-          "source": "Okezone.com"
-        },
-        {
-          "title": "GNK Desak Kapolri Copot Anggota Polri Afiliasi Listyo Sigit, Prabowo Diminta Bersihkan Menteri Titipan Jokowi",
-          "url": "https://www.harnasnews.com/gnk-desak-kapolri-copot-anggota-polri-afiliasi-listyo-sigit-prabowo-diminta-bersihkan-menteri-titipan-jokowi/",
-          "source": "Harnasnews.com"
-        }
-      ]
-    },
-    {
-      "title": "hbo max",
-      "published": "Thu, 24 Dec 2026 17:30:00 -0800",
-      "traffic": "500+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "‘Harry Potter’ TV Series: What to Know",
-          "url": "https://www.nytimes.com/2026/12/24/arts/television/harry-potter-tv-show.html",
-          "source": "The New York Times"
-        },
-        {
-          "title": "Expensive new Harry Potter series debuts on Christmas Day",
-          "url": "https://www.morningbrew.com/stories/expensive-new-harry-potter-series-debuts",
-          "source": "Morning Brew"
-        },
-        {
-          "title": "With ‘Harry Potter’ TV series, HBO seeks to cast a streaming spell",
-          "url": "https://www.latimes.com/entertainment-arts/business/story/2026-12-23/with-harry-potter-tv-series-hbo-seeks-to-cast-streaming-spell",
-          "source": "Los Angeles Times"
-        }
-      ]
-    },
-    {
-      "title": "habiburokhman",
-      "published": "Thu, 24 Dec 2026 17:30:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Habiburokhman Tanggapi ICJR: Sidang Terbuka Keadilan Buat Silva",
-          "url": "https://news.detik.com/berita/d-8812074/habiburokhman-tanggapi-icjr-sidang-terbuka-keadilan-buat-silva",
-          "source": "detikNews"
-        },
-        {
-          "title": "Sidang Silva siswa SMA di Malang korban perundungan mulai digelar, sang ibu minta keadilan – 'Dia anak perempuan saya satu-satunya'",
-          "url": "https://www.bbc.com/indonesia/articles/cmn55zy1leq1o",
-          "source": "BBC"
-        },
-        {
-          "title": "Surabaya District Court Holds First Trial in Premeditated Murder of Malang High School Student",
-          "url": "https://www.kompas.id/artikel/surabaya-district-court-holds-first-trial-for-premeditated-murder-of-malang-high-school-student",
-          "source": "Kompas.id"
-        }
-      ]
-    },
-    {
-      "title": "krisis",
-      "published": "Thu, 24 Dec 2026 17:30:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Petaka Bisa Ancam Vietnam, Ada Krisis Mau Datang",
-          "url": "https://www.cnbcindonesia.com/news/20261224194104-4-797082/petaka-bisa-ancam-vietnam-ada-krisis-mau-datang",
-          "source": "CNBC Indonesia"
-        },
-        {
-          "title": "Vietnam Siapkan Investasi Rp 104,1 Triliun untuk Infrastruktur Listrik pada 2027 - kumparan.com",
-          "url": "https://kumparan.com/kumparanbisnis/vietnam-siapkan-investasi-rp-104-1-triliun-untuk-infrastruktur-listrik-pada-2027-28otiTFdSId",
-          "source": "Kumparan.com"
-        },
-        {
-          "title": "Vietnam Terancam Krisis Listrik 2027, Defisit Pasokan Bisa Capai 4,7 GW",
-          "url": "https://internasional.kontan.co.id/news/vietnam-terancam-krisis-listrik-2027-defisit-pasokan-bisa-capai-47-gw",
-          "source": "kontan.co.id"
-        }
-      ]
-    },
-    {
-      "title": "kapan konser bts di jakarta",
-      "published": "Thu, 24 Dec 2026 17:30:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Dari Kaltara ke Jakarta, Berburu Momen BTS",
-          "url": "https://www.kompas.id/artikel/dari-kaltara-ke-jakarta-berburu-momen-bts",
-          "source": "Kompas.id"
-        },
-        {
-          "title": "Nuansa ungu di Bandara Soekarno Hatta",
-          "url": "https://www.antarafoto.com/id/view/2936702/nuansa-ungu-di-bandara-soekarno-hatta",
-          "source": "ANTARA Foto"
-        }
-      ]
-    },
-    {
-      "title": "lirik lagu natal",
-      "published": "Thu, 24 Dec 2026 17:20:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "10 Rekomendasi Lagu Natal 2026, Penuh Makna dan Sukacita",
-          "url": "https://www.cnnindonesia.com/edukasi/20261214093205-561-1438452/10-rekomendasi-lagu-natal-2026-penuh-makna-dan-sukacita",
-          "source": "CNN Indonesia"
-        },
-        {
-          "title": "5 Lagu Natal yang Menyimpan Sejarah Kelam di Baliknya, Apa Saja?",
-          "url": "https://www.idntimes.com/hype/entertainment/lagu-natal-yang-menyimpan-sejarah-kelam-di-baliknya-c1c2-01-k6nzt-35wzld",
-          "source": "IDN Times"
-        },
-        {
-          "title": "Sambut Natal dengan Hangat dan Ceria, Ini Playlist Lagu untuk Kumpul Keluarga",
-          "url": "https://www.medcom.id/hiburan/musik/yKXea57N-sambut-natal-dengan-hangat-dan-ceria-ini-playlist-lagu-untuk-kumpul-keluarga",
-          "source": "Medcom.id"
-        }
-      ]
-    },
-    {
-      "title": "rodri",
-      "published": "Thu, 24 Dec 2026 17:00:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Las instrucciones virales de Rodri, un 'Flick' en el césped",
-          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261222/1004266000/instrucciones-virales-rodri-flick-cesped.html",
-          "source": "Mundo Deportivo"
-        },
-        {
-          "title": "\"Creo que en el Barça es donde ganaré más títulos\"",
-          "url": "https://es.besoccer.com/noticia/rodri-hernandez-barca-ganare-titulos-1449316",
-          "source": "BeSoccer ES"
-        },
-        {
-          "title": "El impacto de la pausa",
-          "url": "https://www.latribunadecuenca.es/noticia/z301489d3-0745-48dd-a3160098c977be0f/202612/el-impacto-de-la-pausa",
-          "source": "La Tribuna de Cuenca"
         }
       ]
     }

@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-18T08:03:34.557024+00:00",
-      "trends_updated_at": "2026-12-18T08:00:08.300431+00:00",
-      "total_trends": 10,
-      "news_count": 16,
-      "topics": [
-        {
-          "title": "pss vs persijap",
-          "traffic": "500+"
-        },
-        {
-          "title": "enji baskoro",
-          "traffic": "200+"
-        },
-        {
-          "title": "gempa hari ini",
-          "traffic": "10000+"
-        },
-        {
-          "title": "bmkg",
-          "traffic": "200000+"
-        },
-        {
-          "title": "live sydney",
-          "traffic": "1000+"
-        },
-        {
-          "title": "sidney",
-          "traffic": "200+"
-        },
-        {
-          "title": "bbri dividen",
-          "traffic": "200+"
-        },
-        {
-          "title": "merangkai kisah indah",
-          "traffic": "100+"
-        },
-        {
-          "title": "polres malang",
-          "traffic": "500+"
-        },
-        {
-          "title": "pln batam",
-          "traffic": "200+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-18T14:53:30.477043+00:00",
       "trends_updated_at": "2026-12-18T14:51:51.224423+00:00",
       "total_trends": 10,
@@ -1486,6 +1438,54 @@
         {
           "title": "rodri",
           "traffic": "200+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-25T10:13:02.084461+00:00",
+      "trends_updated_at": "2026-12-25T10:10:23.301617+00:00",
+      "total_trends": 10,
+      "news_count": 46,
+      "topics": [
+        {
+          "title": "tiket bts",
+          "traffic": "500+"
+        },
+        {
+          "title": "pendaftaran cpns",
+          "traffic": "200+"
+        },
+        {
+          "title": "yusuf meilana",
+          "traffic": "100+"
+        },
+        {
+          "title": "beasiswa",
+          "traffic": "2000+"
+        },
+        {
+          "title": "patrick dorgu",
+          "traffic": "200+"
+        },
+        {
+          "title": "khutbah jumat singkat",
+          "traffic": "200+"
+        },
+        {
+          "title": "film bioskop hari ini",
+          "traffic": "200+"
+        },
+        {
+          "title": "senayan city",
+          "traffic": "200+"
+        },
+        {
+          "title": "prediksi cuaca hari ini",
+          "traffic": "100+"
+        },
+        {
+          "title": "indonesia",
+          "traffic": "2000+"
         }
       ]
     }
