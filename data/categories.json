@@ -1,14 +1,21 @@
 {
-  "updated_at": "2026-12-25T10:13:02.043604+00:00",
+  "updated_at": "2026-12-25T22:10:11.420008+00:00",
   "categories": {
     "Politik": [],
     "Ekonomi": [],
     "Teknologi": [
       {
-        "title": "Kemkomdigi minta penyelenggara layanan digital waspadai ancaman siber",
-        "url": "https://www.antaranews.com/berita/5936615/kemkomdigi-minta-penyelenggara-layanan-digital-waspadai-ancaman-siber",
-        "source": "antaranews.com",
-        "published": "20261224T160000Z",
+        "title": "Diduga Diserang Siber , Bank of India Mendadak Hentikan Transfer Digital tanpa Kepastian Waktu Pulih",
+        "url": "https://koran-jakarta.com/2026-12-25/diduga-diserang-siber-bank-of-india-mendadak-hentikan-transfer-digital-tanpa-kepastian-waktu-pulih",
+        "source": "koran-jakarta.com",
+        "published": "20261225T120000Z",
+        "category": "Teknologi"
+      },
+      {
+        "title": "Akhir Tahun , Pemerintah Mengingatkan Soal Ancaman Siber yang Meningkat",
+        "url": "https://www.jpnn.com/news/akhir-tahun-pemerintah-mengingatkan-soal-ancaman-siber-yang-meningkat",
+        "source": "jpnn.com",
+        "published": "20261225T120000Z",
         "category": "Teknologi"
       }
     ],

@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-18T19:40:54.913070+00:00",
-      "trends_updated_at": "2026-12-18T19:38:53.595368+00:00",
-      "total_trends": 10,
-      "news_count": 16,
-      "topics": [
-        {
-          "title": "tijjani noslin",
-          "traffic": "100+"
-        },
-        {
-          "title": "fenerbahce vs",
-          "traffic": "100+"
-        },
-        {
-          "title": "bayern vs werder",
-          "traffic": "200+"
-        },
-        {
-          "title": "gustav isaksen",
-          "traffic": "100+"
-        },
-        {
-          "title": "nürnberg vs osnabrück",
-          "traffic": "100+"
-        },
-        {
-          "title": "nice vs",
-          "traffic": "100+"
-        },
-        {
-          "title": "fisayo dele-bashiru",
-          "traffic": "100+"
-        },
-        {
-          "title": "kasimpasa",
-          "traffic": "100+"
-        },
-        {
-          "title": "nantes",
-          "traffic": "100+"
-        },
-        {
-          "title": "hellas verona",
-          "traffic": "200+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-18T23:33:11.383660+00:00",
       "trends_updated_at": "2026-12-18T23:30:51.096354+00:00",
       "total_trends": 10,
@@ -1485,6 +1437,54 @@
         },
         {
           "title": "usm alger",
+          "traffic": "200+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-25T22:10:11.459791+00:00",
+      "trends_updated_at": "2026-12-25T22:07:36.431973+00:00",
+      "total_trends": 10,
+      "news_count": 46,
+      "topics": [
+        {
+          "title": "gempa hari ini",
+          "traffic": "500+"
+        },
+        {
+          "title": "gempa",
+          "traffic": "200+"
+        },
+        {
+          "title": "bmkg",
+          "traffic": "200+"
+        },
+        {
+          "title": "bmkg hari ini",
+          "traffic": "200+"
+        },
+        {
+          "title": "kitabisa",
+          "traffic": "100+"
+        },
+        {
+          "title": "d",
+          "traffic": "100+"
+        },
+        {
+          "title": "jadwal adzan",
+          "traffic": "500+"
+        },
+        {
+          "title": "and",
+          "traffic": "100+"
+        },
+        {
+          "title": "celtics vs heat",
+          "traffic": "500+"
+        },
+        {
+          "title": "powerbank pesawat",
           "traffic": "200+"
         }
       ]
