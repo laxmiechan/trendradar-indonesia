@@ -1,218 +1,234 @@
 {
-  "updated_at": "2026-12-25T22:07:36.431973+00:00",
+  "updated_at": "2026-12-26T02:34:19.079268+00:00",
   "total_trends": 10,
   "trends": [
     {
-      "title": "gempa hari ini",
-      "published": "Fri, 25 Dec 2026 13:50:00 -0800",
-      "traffic": "500+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Gempa Berkekuatan M 3,8 Guncang Tapanuli Selatan Malam Ini",
-          "url": "https://www.detik.com/sumut/berita/d-8811313/gempa-berkekuatan-m-3-8-guncang-tapanuli-selatan-malam-ini",
-          "source": "detikcom"
-        },
-        {
-          "title": "Gempa Bumi di Tapanuli Selatan Sudah 37 Kali Terjadi, PGR 1 Medan: Aktivitas Sesar Toru",
-          "url": "https://medan.tribunnews.com/medan-terkini/1825192/gempa-bumi-di-tapanuli-selatan-sudah-37-kali-terjadi-pgr-1-medan-aktivitas-sesar-toru",
-          "source": "Tribun-medan.com"
-        },
-        {
-          "title": "Puluhan Gempa Bumi Susulan Hantam Tapanuli Selatan di Sumut Hingga Pagi Ini",
-          "url": "https://indoposco.id/2026/12/24/puluhan-gempa-bumi-susulan-hantam-tapanuli-selatan-di-sumut-hingga-pagi-ini/",
-          "source": "indoposco.id"
-        }
-      ]
-    },
-    {
-      "title": "gempa",
-      "published": "Fri, 25 Dec 2026 13:50:00 -0800",
+      "title": "one piece 1203",
+      "published": "Fri, 25 Dec 2026 18:20:00 -0800",
       "traffic": "200+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Gempa Bumi Bermagnitudo 4.0 Guncang Waropen, Papua",
-          "url": "https://tribratanews.polri.go.id/article/gempa-bumi-bermagnitudo-40-guncang-waropen-papua",
-          "source": "Tribratanews"
+          "title": "Pembahasan One Piece 1202, Kisah Sedih Shuri dan Momen Keren Brook!",
+          "url": "https://duniaku.idntimes.com/anime-manga/one-piece/pembahasan-one-piece-1202-00-rgfzd-41gr8s",
+          "source": "Duniaku.com"
         },
         {
-          "title": "Gempa Bumi Bermagnitudo 3.5 Guncang Sugapa, Papua Tengah",
-          "url": "https://tribratanews.polri.go.id/article/gempa-bumi-bermagnitudo-35-guncang-sugapa-papua-tengah",
-          "source": "Tribratanews"
+          "title": "Teori One Piece 1203: Kebangkitan Kekuatan Brook hingga Perlawanan Elbaf terhadap Imu - kumparan.com",
+          "url": "https://kumparan.com/berita-hari-ini/teori-one-piece-1203-kebangkitan-kekuatan-brook-hingga-perlawanan-elbaf-terhadap-imu-28osHj36w9a",
+          "source": "Kumparan.com"
         },
         {
-          "title": "Gempa Bumi Bermagnitudo 4.0 Guncang Pulau Numfor, Papua",
-          "url": "https://tribratanews.polri.go.id/article/gempa-bumi-bermagnitudo-40-guncang-pulau-numfor-papua",
-          "source": "Tribratanews"
+          "title": "Spoiler One Piece 1203: Usopp Siapkan Senjata Rahasia untuk Selamatkan Elbaph",
+          "url": "https://rmol.id/hiburan/read/2026/12/25/733076/spoiler-one-piece-1203-usopp-siapkan-senjata-rahasia-untuk-selamatkan-elbaph",
+          "source": "Rmol.id"
         }
       ]
     },
     {
-      "title": "bmkg",
-      "published": "Fri, 25 Dec 2026 13:50:00 -0800",
+      "title": "peretas",
+      "published": "Fri, 25 Dec 2026 17:30:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Kondisi Tetangga RI Sudah Parah, Satu Per Satu Perusahaan Tumbang",
+          "url": "https://www.cnbcindonesia.com/tech/20261224111618-37-797004/kondisi-tetangga-ri-sudah-parah-satu-per-satu-perusahaan-tumbang",
+          "source": "CNBC Indonesia"
+        },
+        {
+          "title": "Ancaman siber, Australia hentikan layanan daring pengawas korporasi",
+          "url": "https://www.antaranews.com/berita/5936027/ancaman-siber-australia-hentikan-layanan-daring-pengawas-korporasi",
+          "source": "ANTARA News"
+        },
+        {
+          "title": "Departemen Dalam Negeri Australia Terdampak Serangan Siber",
+          "url": "https://news.detik.com/abc-australia/d-8809692/departemen-dalam-negeri-australia-terdampak-serangan-siber",
+          "source": "detikNews"
+        }
+      ]
+    },
+    {
+      "title": "tentara nasional indonesia angkatan darat",
+      "published": "Fri, 25 Dec 2026 17:10:00 -0800",
       "traffic": "200+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Ancaman El Nino 2027 Berpotensi Bebani Ekonomi Rp 136,8 Triliun",
-          "url": "https://ekonomi.republika.co.id/berita/tqlgdn423/ancaman-el-nino-2027-berpotensi-bebani-ekonomi-rp-1368-triliun",
+          "title": "Penuh Kejutan Validasi Organisasi: Jabatan Kepala Staf dan Panglima TNI Diganti?",
+          "url": "https://opini.republika.co.id/berita/tql9si484/penuh-kejutan-validasi-organisasi-jabatan-kepala-staf-dan-panglima-tni-diganti",
           "source": "republika.co.id"
         },
         {
-          "title": "BMKG Ramal 2027 Lebih Basah, 47% Wilayah RI Diguyur Hujan",
-          "url": "https://www.cnbcindonesia.com/news/20261225155655-4-797218/bmkg-ramal-2027-lebih-basah-47-wilayah-ri-diguyur-hujan",
-          "source": "CNBC Indonesia"
+          "title": "TNI Siapkan Perombakan Organisasi di Tengah Isu Pergantian Panglima",
+          "url": "https://bsinews.id/perombakan-organisasi-tni-panglima",
+          "source": "bsinews.id"
         },
         {
-          "title": "PBB Prediksi Puncak El Nino Januari 2027, Ini Dampaknya ke Kesehatan",
-          "url": "https://health.detik.com/berita-detikhealth/d-8811601/pbb-prediksi-puncak-el-nino-januari-2027-ini-dampaknya-ke-kesehatan",
-          "source": "detikHealth"
+          "title": "Selamat Ginting Prediksi Tandyo Budi Revita Berpeluang Jadi Panglima TNI, Ini Analisisnya",
+          "url": "https://herald.id/2026/12/22/selamat-ginting-prediksi-tandyo-budi-revita-berpeluang-jadi-panglima-tni-ini-analisisnya/",
+          "source": "Herald.ID"
         }
       ]
     },
     {
-      "title": "bmkg hari ini",
-      "published": "Fri, 25 Dec 2026 13:50:00 -0800",
+      "title": "gaji",
+      "published": "Fri, 25 Dec 2026 17:10:00 -0800",
       "traffic": "200+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Kalteng Berpotensi Hujan Lebat disertai Angin Kencang hingga 26 Desember",
-          "url": "https://borneonews.co.id/berita/10006956-kalteng-berpotensi-hujan-lebat-disertai-angin-kencang-hingga-26-desember",
-          "source": "borneonews"
-        },
-        {
-          "title": "Kalteng Diguyur Hujan saat Natal, Basarnas Palangka Raya Siagakan Personel",
-          "url": "https://rri.co.id/palangkaraya/nataru/3001907/kalteng-diguyur-hujan-saat-natal-basarnas-palangka-raya-siagakan-personel",
-          "source": "RRI.co.id"
-        },
-        {
-          "title": "BMKG Peringatkan Hujan Lebat Disertai Petir di 2 Kecamatan Kalimantan Tengah Pagi Ini, Mulai Pukul 07.55 WIB",
-          "url": "https://databoks.katadata.co.id/lingkungan/statistik/6c507d82d39ddae/bmkg-peringatkan-hujan-lebat-disertai-petir-di-2-kecamatan-kalimantan-tengah-pagi-ini-mulai-pukul-07-55-wib",
-          "source": "Databoks"
-        }
-      ]
-    },
-    {
-      "title": "kitabisa",
-      "published": "Fri, 25 Dec 2026 13:50:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Kitabisa Tumbang Dibobol Hacker, Begini Nasib Donasi Pengguna",
-          "url": "https://www.cnbcindonesia.com/tech/20261224100928-37-796989/kitabisa-tumbang-dibobol-hacker-begini-nasib-donasi-pengguna",
+          "title": "Bayar Gaji & Tunjangan PNS, Pemerintah Siapkan Uang Nyaris Rp400 T",
+          "url": "https://www.cnbcindonesia.com/news/20261225130535-4-797183/bayar-gaji-tunjangan-pns-pemerintah-siapkan-uang-nyaris-rp400-t",
           "source": "CNBC Indonesia"
         },
         {
-          "title": "Kitabisa Down usai Disusupi Akses Ilegal, CEO Jamin Donasi Aman",
-          "url": "https://tirto.id/kitabisa-down-usai-disusupi-akses-ilegal-ceo-jamin-donasi-aman-ie7b",
-          "source": "Tirto.id"
+          "title": "Kekayaan Negara dan Pengelolaan Keuangan serta Aset Finansial Terbaru",
+          "url": "https://penasultra.com/kekayaan-negara-dan-pengelolaan-keuangan-serta-aset-finansial/",
+          "source": "Penasultra"
         },
         {
-          "title": "Data Donatur Kitabisa Bocor? Ini Fakta, Aturan, dan Langkah Aman",
-          "url": "https://www.inilah.com/data-donatur-kitabisa-fakta-dan-langkah-aman",
-          "source": "Inilah.com"
+          "title": "Pemerintah Tetapkan Belanja Pegawai 2027 Rp399,64 Triliun",
+          "url": "https://peradaban.id/anggaran-belanja-pegawai-2027",
+          "source": "Peradaban.id"
         }
       ]
     },
     {
-      "title": "d",
-      "published": "Fri, 25 Dec 2026 13:40:00 -0800",
-      "traffic": "100+",
+      "title": "timberwolves vs thunder",
+      "published": "Fri, 25 Dec 2026 17:00:00 -0800",
+      "traffic": "1000+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Packers Face Stronger Bears Offense in Christmas Rematch",
-          "url": "https://www.suaralandak.co.id/en/packers-bears-christmas-rematch",
-          "source": "www.suaralandak.co.id"
+          "title": "NBA: Oklahoma City Thunder at Minnesota Timberwolves",
+          "url": "https://www.reutersconnect.com/item/nba-oklahoma-city-thunder-at-minnesota-timberwolves/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2NjE4Nzg",
+          "source": "Reuters Connect"
         },
         {
-          "title": "Bills vs Broncos Live updates, weather, how to watch and predictions for Christmas day",
-          "url": "https://steady.page/en/ggb/posts/ab659d5d-37e3-4f46-9571-eefda5cbb2cf/",
-          "source": "Steady"
+          "title": "Wolves Host OKC in First Home Christmas Game | Daily Howl",
+          "url": "https://twolvesblog.com/daily-howl-2026-12-25/",
+          "source": "twolvesblog.com"
         },
         {
-          "title": "Who Won Packers vs Bears? Bears Beat Green Bay 21-19 on Christmas and Clinch a Playoff Spot",
-          "url": "https://aroundprague.cz/en/news/sport/who-won-packers-vs-bears-bears-beat-green-bay-21-19-on-christmas-and-clinch-a",
-          "source": "Around Prague"
+          "title": "Polymarket Bonus Code WSN: Up to $70 for Thunder vs. Timberwolves (December 25)",
+          "url": "https://www.wsn.com/promos/polymarket-bonus-code-nba-thunder-vs-timberwolves-12-25-2026/",
+          "source": "WSN.com"
         }
       ]
     },
     {
-      "title": "jadwal adzan",
-      "published": "Fri, 25 Dec 2026 13:00:00 -0800",
-      "traffic": "500+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": []
-    },
-    {
-      "title": "and",
-      "published": "Fri, 25 Dec 2026 12:40:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Winter storm leaves damage, flooding and a \"bumpy ride\" for holiday travelers",
-          "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
-          "source": "CBS News"
-        },
-        {
-          "title": "Storms continue to disrupt travel as the holidays provide no break from winter’s grasp",
-          "url": "https://www.pennlive.com/travel-experiences/2026/12/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp.html",
-          "source": "PennLive.com"
-        },
-        {
-          "title": "Potent US Christmas storm knocks out power and disrupts travel",
-          "url": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
-          "source": "The Guardian"
-        }
-      ]
-    },
-    {
-      "title": "celtics vs heat",
-      "published": "Fri, 25 Dec 2026 12:00:00 -0800",
-      "traffic": "500+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Heat take NBA’s top scoring offense to Boston with Andrew Wiggins available",
-          "url": "https://www.fullaccessmagazine.com/2026/12/25/heat-take-nbas-top-scoring-offense-to-boston-with-andrew-wiggins-available/",
-          "source": "Full Access Magazine"
-        },
-        {
-          "title": "Erik Spoelstra needs more than luck to keep his perfect Christmas Day streak alive",
-          "url": "https://allucanheat.com/erik-spoelstra-needs-more-than-luck-to-keep-his-perfect-christmas-day-streak-alive",
-          "source": "All U Can Heat"
-        },
-        {
-          "title": "Giannis Antetokounmpo Aims To Silence Doubters On Christmas Day",
-          "url": "https://sports.yahoo.com/nba/articles/giannis-antetokounmpo-aims-silence-doubters-182600946.html",
-          "source": "Yahoo Sports"
-        }
-      ]
-    },
-    {
-      "title": "powerbank pesawat",
-      "published": "Fri, 25 Dec 2026 11:40:00 -0800",
+      "title": "tifauzia tyassuma",
+      "published": "Fri, 25 Dec 2026 17:00:00 -0800",
       "traffic": "200+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Komisaris Utama Pertamina Apresiasi Kesigapan Awak Pelita Air",
-          "url": "https://money.kompas.com/read/2026/12/25/150500726/komisaris-utama-pertamina-apresiasi-kesigapan-awak-pelita-air",
+          "title": "Dokter Tifa Bongkar Perseteruan dengan Rismon, Aneh! 14 BAP Saksi Semua Sama hingga Titik Koma",
+          "url": "https://fajar.co.id/2026/12/25/dokter-tifa-bongkar-perseteruan-dengan-rismon-aneh-14-bap-saksi-semua-sama-hingga-titik-koma/",
+          "source": "FAJAR"
+        },
+        {
+          "title": "Sidang Memanas! Hakim Ketua dan Kubu Tifa Saling Adu Argumen di Persidangan",
+          "url": "https://video.kompas.com/watch/1974951/sidang-memanas-hakim-ketua-dan-kubu-tifa-saling-adu-argumen-di-persidangan",
           "source": "Kompas.com"
         },
         {
-          "title": "Asap Tebal Selimuti Kabin, Perjalanan Surabaya-Jakarta Berakhir Kembali ke Juanda",
-          "url": "https://www.liputan6.com/bisnis/read/8359915/asap-tebal-selimuti-kabin-perjalanan-surabaya-jakarta-berakhir-kembali-ke-juanda",
-          "source": "Liputan6.com"
+          "title": "UGM Bilang Transkrip Nilai S1 Joko Widodo Sudah Diserahkan Polri, Dokter Tifa Minta Ditunjukkan di Sidang - Suara Merdeka",
+          "url": "https://www.suaramerdeka.com/nasional/0418063847/ugm-bilang-transkrip-nilai-s1-joko-widodo-sudah-diserahkan-polri-dokter-tifa-minta-ditunjukkan-di-sidang",
+          "source": "Suara Merdeka"
+        }
+      ]
+    },
+    {
+      "title": "kejaksaan tinggi kalimantan timur",
+      "published": "Fri, 25 Dec 2026 17:00:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Rudy Mas'ud Minta Pemeriksaan Kejagung Ditunda hingga 6 Januari 2027",
+          "url": "https://regional.kompas.com/read/2026/12/23/154216678/rudy-masud-minta-pemeriksaan-kejagung-ditunda-hingga-6-januari-2027?page=all",
+          "source": "Kompas.com"
         },
         {
-          "title": "Kabin Pelita Air Berasap, Kemenhub Ungkap Biang Kerok-Nasib Penumpang",
-          "url": "https://www.cnbcindonesia.com/news/20261224130632-4-797029/kabin-pelita-air-berasap-kemenhub-ungkap-biang-kerok-nasib-penumpang",
-          "source": "CNBC Indonesia"
+          "title": "Gubernur Kaltim minta Kejagung tunda pemeriksaan karena siaga Nataru",
+          "url": "https://kaltim.antaranews.com/berita/273848/gubernur-kaltim-minta-kejagung-tunda-pemeriksaan-karena-siaga-nataru",
+          "source": "ANTARA News Kalimantan Timur - Berita Terkini Kalimantan Timur"
+        },
+        {
+          "title": "Rudy Mas'ud Pakai Alasan SE Dagri Buat Minta Tunda Pemeriksaan Jaksa",
+          "url": "https://www.cnnindonesia.com/nasional/20261224144351-12-1442660/rudy-masud-pakai-alasan-se-dagri-buat-minta-tunda-pemeriksaan-jaksa",
+          "source": "CNN Indonesia"
+        }
+      ]
+    },
+    {
+      "title": "aus vs nz",
+      "published": "Fri, 25 Dec 2026 16:50:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Ball by Ball Commentary & Live Score - AUS vs NZ, 3rd Test",
+          "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-3rd-test-1528713/ball-by-ball-commentary",
+          "source": "Cricinfo"
+        },
+        {
+          "title": "Live: Play resumes after delay as NZ's double strike puts Aussies under pressure",
+          "url": "https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "New Zealand wins the toss and bowls against Australia in the 3rd cricket test at the MCG",
+          "url": "https://www.bryantimes.com/sports/ap_sports/new-zealand-wins-the-toss-and-bowls-against-australia-in-the-3rd-cricket-test-at/article_d5cbeb3b-c3e0-5b22-b251-4adca6b8d0b2.html",
+          "source": "Bryan Times"
+        }
+      ]
+    },
+    {
+      "title": "iñigo martínez",
+      "published": "Fri, 25 Dec 2026 16:50:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+          "url": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-25/",
+          "source": "Diario AS"
+        },
+        {
+          "title": "Mercado de invierno: qué necesita cada equipo de LaLiga",
+          "url": "https://www.relevo.com/futbol/liga-primera/mercado-invierno-laliga-necesidades-equipos.html",
+          "source": "Relevo Deportes"
+        },
+        {
+          "title": "Radiografía del mercado de invierno: qué necesita fichar cada uno de los 20 equipos de LaLiga",
+          "url": "https://www.marca.com/radio/2026/12/23/radiografia-mercado-invierno-necesita-fichar-20-equipos-laliga.html",
+          "source": "MARCA"
+        }
+      ]
+    },
+    {
+      "title": "marc-andre ter stegen",
+      "published": "Fri, 25 Dec 2026 16:30:00 -0800",
+      "traffic": "1000+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Sakit kepala baru Barcelona akibat Ter Stegen",
+          "url": "https://www.goal.com/id/berita/sakit-kepala-baru-barcelona-akibat-ter-stegen/blt8d58d155d7d2e1de",
+          "source": "Goal.com"
+        },
+        {
+          "title": "Krisis Keuangan Ajax Ancam Masa Depan Ter Stegen",
+          "url": "https://peradaban.id/krisis-keuangan-ajax-ter-stegen",
+          "source": "Peradaban.id"
+        },
+        {
+          "title": "Marc-André ter Stegen sulit bertahan di Ajax, ini alasannya",
+          "url": "https://www.tufutbolero.com/id/berita/marc-andre-ter-stegen-sulit-bertahan-di-ajax-ini-alasannya-b2950c",
+          "source": "Tu Futbolero"
         }
       ]
     }
