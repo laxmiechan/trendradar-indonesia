@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-19T08:28:38.604991+00:00",
-      "trends_updated_at": "2026-12-19T08:26:28.086162+00:00",
-      "total_trends": 10,
-      "news_count": 8,
-      "topics": [
-        {
-          "title": "vissel kobe",
-          "traffic": "200+"
-        },
-        {
-          "title": "perkiraan cuaca",
-          "traffic": "200+"
-        },
-        {
-          "title": "kementan",
-          "traffic": "100+"
-        },
-        {
-          "title": "melbourne city vs melbourne victory",
-          "traffic": "2000+"
-        },
-        {
-          "title": "kapolri copot kalung",
-          "traffic": "200+"
-        },
-        {
-          "title": "cuaca jakarta hari ini",
-          "traffic": "200+"
-        },
-        {
-          "title": "cuaca hari ini",
-          "traffic": "2000+"
-        },
-        {
-          "title": "kawasaki frontale vs kashiwa reysol",
-          "traffic": "500+"
-        },
-        {
-          "title": "windy",
-          "traffic": "500+"
-        },
-        {
-          "title": "dalai lama",
-          "traffic": "200+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-19T14:33:30.431246+00:00",
       "trends_updated_at": "2026-12-19T14:30:54.628479+00:00",
       "total_trends": 10,
@@ -1438,6 +1390,54 @@
         {
           "title": "marc-andre ter stegen",
           "traffic": "1000+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-26T09:00:47.681866+00:00",
+      "trends_updated_at": "2026-12-26T08:58:15.273281+00:00",
+      "total_trends": 10,
+      "news_count": 92,
+      "topics": [
+        {
+          "title": "persija vs pss sleman",
+          "traffic": "200+"
+        },
+        {
+          "title": "kuwait",
+          "traffic": "100+"
+        },
+        {
+          "title": "rafael leão",
+          "traffic": "100+"
+        },
+        {
+          "title": "western sydney vs newcastle jets",
+          "traffic": "500+"
+        },
+        {
+          "title": "perombakan kabinet",
+          "traffic": "500+"
+        },
+        {
+          "title": "penerima",
+          "traffic": "500+"
+        },
+        {
+          "title": "malut united vs dewa united",
+          "traffic": "10000+"
+        },
+        {
+          "title": "ledakan",
+          "traffic": "200+"
+        },
+        {
+          "title": "transjakarta",
+          "traffic": "200+"
+        },
+        {
+          "title": "gugun gumilar",
+          "traffic": "200+"
         }
       ]
     }
