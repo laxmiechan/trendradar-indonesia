@@ -1,24 +1,9 @@
 {
-  "updated_at": "2026-12-26T09:00:47.642403+00:00",
+  "updated_at": "2026-12-26T20:03:07.289059+00:00",
   "categories": {
     "Politik": [],
     "Ekonomi": [],
-    "Teknologi": [
-      {
-        "title": "Diduga Diserang Siber , Bank of India Mendadak Hentikan Transfer Digital tanpa Kepastian Waktu Pulih",
-        "url": "https://koran-jakarta.com/2026-12-25/diduga-diserang-siber-bank-of-india-mendadak-hentikan-transfer-digital-tanpa-kepastian-waktu-pulih",
-        "source": "koran-jakarta.com",
-        "published": "20261225T120000Z",
-        "category": "Teknologi"
-      },
-      {
-        "title": "Akhir Tahun , Pemerintah Mengingatkan Soal Ancaman Siber yang Meningkat",
-        "url": "https://www.jpnn.com/news/akhir-tahun-pemerintah-mengingatkan-soal-ancaman-siber-yang-meningkat",
-        "source": "jpnn.com",
-        "published": "20261225T120000Z",
-        "category": "Teknologi"
-      }
-    ],
+    "Teknologi": [],
     "Olahraga": [],
     "Entertainment": []
   }
