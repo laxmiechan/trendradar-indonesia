@@ -2,102 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-20T17:10:22.251545+00:00",
-      "trends_updated_at": "2026-12-20T17:08:15.392421+00:00",
-      "total_trends": 10,
-      "news_count": 17,
-      "topics": [
-        {
-          "title": "ajax",
-          "traffic": "2000+"
-        },
-        {
-          "title": "streaming bola",
-          "traffic": "2000+"
-        },
-        {
-          "title": "atletico madrid vs",
-          "traffic": "100+"
-        },
-        {
-          "title": "alavés vs elche",
-          "traffic": "500+"
-        },
-        {
-          "title": "alaves vs elche",
-          "traffic": "100+"
-        },
-        {
-          "title": "pascal groß",
-          "traffic": "100+"
-        },
-        {
-          "title": "yalla kora",
-          "traffic": "200+"
-        },
-        {
-          "title": "palermo vs entella",
-          "traffic": "100+"
-        },
-        {
-          "title": "christos tzolis",
-          "traffic": "5000+"
-        },
-        {
-          "title": "genoa vs",
-          "traffic": "2000+"
-        }
-      ]
-    },
-    {
-      "timestamp": "2026-12-20T20:41:47.442600+00:00",
-      "trends_updated_at": "2026-12-20T20:39:47.887662+00:00",
-      "total_trends": 10,
-      "news_count": 13,
-      "topics": [
-        {
-          "title": "susunan pemain deportivo vs real madrid",
-          "traffic": "200+"
-        },
-        {
-          "title": "napoli vs",
-          "traffic": "100+"
-        },
-        {
-          "title": "neel nanda ai",
-          "traffic": "200+"
-        },
-        {
-          "title": "psv vs",
-          "traffic": "100+"
-        },
-        {
-          "title": "pierre-emerick aubameyang",
-          "traffic": "200+"
-        },
-        {
-          "title": "cd santa clara",
-          "traffic": "100+"
-        },
-        {
-          "title": "atalanta",
-          "traffic": "500+"
-        },
-        {
-          "title": "santa clara vs",
-          "traffic": "100+"
-        },
-        {
-          "title": "deportivo vs madrid",
-          "traffic": "20000+"
-        },
-        {
-          "title": "napoli vs atalanta",
-          "traffic": "200+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-21T00:22:09.445046+00:00",
       "trends_updated_at": "2026-12-21T00:19:41.890027+00:00",
       "total_trends": 10,
@@ -1438,6 +1342,54 @@
         {
           "title": "kaa gent",
           "traffic": "500+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-27T21:23:22.753227+00:00",
+      "trends_updated_at": "2026-12-27T21:20:57.864247+00:00",
+      "total_trends": 10,
+      "news_count": 72,
+      "topics": [
+        {
+          "title": "rockets vs thunder",
+          "traffic": "200+"
+        },
+        {
+          "title": "subuh hari ini",
+          "traffic": "2000+"
+        },
+        {
+          "title": "jadwal salat",
+          "traffic": "2000+"
+        },
+        {
+          "title": "subuh jakarta",
+          "traffic": "1000+"
+        },
+        {
+          "title": "bmkg",
+          "traffic": "200+"
+        },
+        {
+          "title": "m",
+          "traffic": "100+"
+        },
+        {
+          "title": "gempa hari ini",
+          "traffic": "500+"
+        },
+        {
+          "title": "klasemen crystal palace vs arsenal",
+          "traffic": "5000+"
+        },
+        {
+          "title": "niat puasa qadha",
+          "traffic": "1000+"
+        },
+        {
+          "title": "puasa 2027",
+          "traffic": "1000+"
         }
       ]
     }
