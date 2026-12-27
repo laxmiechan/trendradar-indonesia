@@ -1,120 +1,211 @@
 {
-  "updated_at": "2026-12-26T20:01:11.138259+00:00",
-  "fetched_at": "2026-12-26T20:01:11.138259+00:00",
-  "latest_seen_at": "2026-12-26T06:30:00+00:00",
-  "search_window_hours": 24,
-  "total_news": 16,
+  "updated_at": "2026-12-27T02:45:35.885083+00:00",
+  "fetched_at": "2026-12-27T02:45:35.885083+00:00",
+  "latest_seen_at": "2026-12-27T02:30:00+00:00",
+  "search_window_hours": 3,
+  "total_news": 29,
   "articles": [
     {
-      "title": "Catat ! Ini Rute Alternatif dan Rekayasa Lalu Lintas Konser BTS di GBK",
-      "url": "https://www.metrotvnews.com/read/NOlCynvJ-catat-ini-rute-alternatif-dan-rekayasa-lalu-lintas-konser-bts-di-gbk",
-      "source": "metrotvnews.com",
-      "published": "20261226T063000Z",
+      "title": "Nasi Pecel Madiun Pincuk , Aroma Daun Pisang yang Bikin Nagih",
+      "url": "https://banyuwangi.viva.co.id/gaya-hidup/63007-nasi-pecel-madiun-pincuk-aroma-daun-pisang-yang-bikin-nagih",
+      "source": "banyuwangi.viva.co.id",
+      "published": "20261227T023000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Pertamina Patra Niaga Sediakan 41 Serambi MyPertamina Selama Libur Nataru",
-      "url": "https://www.metrotvnews.com/read/bw6CAoQQ-pertamina-patra-niaga-sediakan-41-serambi-mypertamina-selama-libur-nataru",
-      "source": "metrotvnews.com",
-      "published": "20261226T063000Z",
+      "title": "Profil Mayjen TNI Irsyad Hamdie Bey Anwar , Akmil 1996 yang Kini Jabat Danpuspomad",
+      "url": "https://nasional.sindonews.com/read/1787559/14/profil-mayjen-tni-irsyad-hamdie-bey-anwar-akmil-1996-yang-kini-jabat-danpuspomad-1798326763",
+      "source": "nasional.sindonews.com",
+      "published": "20261227T023000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Kunjungan Museum di Jakarta Melonjak 398 Persen , Tembus 17 . 916 Orang",
-      "url": "https://daerah.sindonews.com/read/1787417/6/kunjungan-museum-di-jakarta-melonjak-398-persen-tembus-17916-orang-1798258378",
-      "source": "daerah.sindonews.com",
-      "published": "20261226T063000Z",
+      "title": "Harga Emas Antam setelah Mengalami Penurunan Mingguan",
+      "url": "https://www.beritasatu.com/ekonomi/3051658/harga-emas-antam-setelah-mengalami-penurunan-mingguan",
+      "source": "beritasatu.com",
+      "published": "20261227T020000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Beli Mobil Baru Jelang Tahun Baru : Mending Pilih Promo Akhir Tahun 2026 atau Tunggu Model 2027 ?",
-      "url": "https://www.viva.co.id/otomotif/1953183-beli-mobil-baru-jelang-tahun-baru-mending-pilih-promo-akhir-tahun-2026-atau-tunggu-model-2027",
+      "title": "BMKG Pantau Bibit Siklon Tropis 96P , Hujan Lebat Berpotensi Terjadi di Sejumlah Wilayah RI",
+      "url": "https://www.viva.co.id/berita/nasional/1953328-bmkg-pantau-bibit-siklon-tropis-96p-hujan-lebat-berpotensi-terjadi-di-sejumlah-wilayah-ri",
       "source": "viva.co.id",
-      "published": "20261226T063000Z",
+      "published": "20261227T020000Z",
       "language": "Indonesian"
     },
     {
-      "title": "56 Barang Penumpang Tertinggal di Stasiun dan Kereta , Nilainya Capai Rp155 Juta",
-      "url": "https://daerah.sindonews.com/read/1787409/6/56-barang-penumpang-tertinggal-di-stasiun-dan-kereta-nilainya-capai-rp155-juta-1798258355",
-      "source": "daerah.sindonews.com",
-      "published": "20261226T063000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "H - 1 Penutupan Pendaftaran CPNS 2026 , Bakom RI Ingatkan Pelamar Segera Lengkapi Berkas",
-      "url": "https://www.viva.co.id/berita/nasional/1953194-h-1-penutupan-pendaftaran-cpns-2026-bakom-ri-ingatkan-pelamar-segera-lengkapi-berkas",
+      "title": "Konser BTS Hari Kedua di GBK : Catat Jam Masuk VIP dan Penonton Reguler !",
+      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1953300-konser-bts-hari-kedua-di-gbk-catat-jam-masuk-vip-dan-penonton-reguler",
       "source": "viva.co.id",
-      "published": "20261226T063000Z",
+      "published": "20261227T020000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Soundtrack Avengers : Doomsday Ternyata Pernah Muncul di Film Warkop DKI , Sudah Ada Sejak 1985 !",
-      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1953165-soundtrack-avengers-doomsday-ternyata-pernah-muncul-di-film-warkop-dki-sudah-ada-sejak-1985",
+      "title": "Terpopuler : Duel Innova Zenix vs Reborn , Peristiwa Otomotif Viral 2026 , hingga Atap Bocor XPeng X9",
+      "url": "https://www.viva.co.id/otomotif/1953240-terpopuler-duel-innova-zenix-vs-reborn-peristiwa-otomotif-viral-2026-hingga-atap-bocor-xpeng-x9",
       "source": "viva.co.id",
-      "published": "20261226T063000Z",
+      "published": "20261227T020000Z",
       "language": "Indonesian"
     },
     {
-      "title": "PLN Siagakan PLTU Pelabuhan Ratu Amankan Pasokan Listrik Selama Nataru",
-      "url": "https://www.metrotvnews.com/read/NQACRqav-pln-siagakan-pltu-pelabuhan-ratu-amankan-pasokan-listrik-selama-nataru",
-      "source": "metrotvnews.com",
-      "published": "20261226T063000Z",
+      "title": "Daftar 10 Negara Terkaya di Dunia 2026 Versi IMF , AS Urutan 8",
+      "url": "https://www.beritasatu.com/ekonomi/3051656/daftar-10-negara-terkaya-di-dunia-2026-versi-imf-as-urutan-8",
+      "source": "beritasatu.com",
+      "published": "20261227T020000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Harta Elon Musk Tembus Rp17 . 134 Triliun , Enam Kali Lipat Pendapatan APBN RI",
-      "url": "https://ekbis.sindonews.com/read/1787391/33/harta-elon-musk-tembus-rp17134-triliun-enam-kali-lipat-pendapatan-apbn-ri-1798254727",
-      "source": "ekbis.sindonews.com",
-      "published": "20261226T063000Z",
+      "title": "Hadiri Perayaan Natal di Jakarta , Gus Miftah Sumbang Rp 50 Juta",
+      "url": "https://www.beritasatu.com/nasional/3051663/hadiri-perayaan-natal-di-jakarta-gus-miftah-sumbang-rp-50-juta",
+      "source": "beritasatu.com",
+      "published": "20261227T020000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Jelang Konser BTS Malam Ini , ARMY Mulai Datangi GBK sejak Siang",
-      "url": "https://lifestyle.sindonews.com/read/1787413/600/jelang-konser-bts-malam-ini-army-mulai-datangi-gbk-sejak-siang-1798258360",
-      "source": "lifestyle.sindonews.com",
-      "published": "20261226T063000Z",
+      "title": "Harga Perak Antam Sepekan Merosot Nyaris 1 Persen",
+      "url": "https://www.beritasatu.com/ekonomi/3051651/harga-perak-antam-sepekan-merosot-nyaris-1-persen",
+      "source": "beritasatu.com",
+      "published": "20261227T020000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Waspada ! Gelombang Laut hingga 6 Meter Berpotensi Terjadi di Perairan Indonesia",
-      "url": "https://daerah.sindonews.com/read/1787389/174/waspada-gelombang-laut-hingga-6-meter-berpotensi-terjadi-di-perairan-indonesia-1798254748",
-      "source": "daerah.sindonews.com",
-      "published": "20261226T063000Z",
+      "title": "Harga Emas Antam Sepekan Turun Lagi Rp 16 . 000",
+      "url": "https://www.beritasatu.com/ekonomi/3051653/harga-emas-antam-sepekan-turun-lagi-rp-16000",
+      "source": "beritasatu.com",
+      "published": "20261227T020000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Jadwal Lengkap Timnas Indonesia di Babak Kedua Kualifikasi Piala Dunia 2030 Zona Asia",
-      "url": "https://www.viva.co.id/bola/1953195-jadwal-lengkap-timnas-indonesia-di-babak-kedua-kualifikasi-piala-dunia-2030-zona-asia",
+      "title": "Arus Nataru di Bakauheni Ramai Lancar , 324 . 044 Penumpang Menuju Jawa",
+      "url": "https://www.beritasatu.com/nasional/3051668/arus-nataru-di-bakauheni-ramai-lancar-324044-penumpang-menuju-jawa",
+      "source": "beritasatu.com",
+      "published": "20261227T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "9 Anak Hilang di Ragunan Saat Libur Natal 2026",
+      "url": "https://www.beritasatu.com/dki-jakarta/3051664/9-anak-hilang-di-ragunan-saat-libur-natal-2026",
+      "source": "beritasatu.com",
+      "published": "20261227T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Isu Politik - Hukum : Remisi Natal untuk Noel dan Rafael Alun",
+      "url": "https://www.beritasatu.com/nasional/3051677/isu-politik-hukum-remisi-natal-untuk-noel-dan-rafael-alun",
+      "source": "beritasatu.com",
+      "published": "20261227T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "KMP Tribuana I Kandas di Bakauheni , Tugboat Dikerahkan untuk Evakuasi",
+      "url": "https://www.beritasatu.com/nusantara/3051679/kmp-tribuana-i-kandas-di-bakauheni-tugboat-dikerahkan-untuk-evakuasi",
+      "source": "beritasatu.com",
+      "published": "20261227T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Intip Isi Tas Army Saat Konser BTS , Ada Power Bank dan Sandal Jepit",
+      "url": "https://www.beritasatu.com/lifestyle/3051666/intip-isi-tas-army-saat-konser-bts-ada-power-bank-dan-sandal-jepit",
+      "source": "beritasatu.com",
+      "published": "20261227T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Prakiraan Cuaca Jakarta 27 Desember 2026 , Waspada Hujan Siang - Sore",
+      "url": "https://www.beritasatu.com/dki-jakarta/3051672/prakiraan-cuaca-jakarta-27-desember-2026-waspada-hujan-siang-sore",
+      "source": "beritasatu.com",
+      "published": "20261227T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Dua Insiden dalam Sebulan , Persija Harus Bayar Mahal Kesalahan Sendiri",
+      "url": "https://www.viva.co.id/bola/1953330-dua-insiden-dalam-sebulan-persija-harus-bayar-mahal-kesalahan-sendiri",
       "source": "viva.co.id",
-      "published": "20261226T063000Z",
+      "published": "20261227T020000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Volume Kendaraan ke Puncak Bogor Naik 25 %, Polisi Terapkan One Way",
-      "url": "https://www.metrotvnews.com/play/KYVC0Dw3-volume-kendaraan-ke-puncak-bogor-naik-25-polisi-terapkan-one-way",
-      "source": "metrotvnews.com",
-      "published": "20261226T063000Z",
+      "title": "Gempa M 5 , 6 Guncang Flores Timur pada Minggu Pagi",
+      "url": "https://www.beritasatu.com/nusantara/3051667/gempa-m-56-guncang-flores-timur-pada-minggu-pagi",
+      "source": "beritasatu.com",
+      "published": "20261227T020000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Rundown Konser BTS di GBK dan Cara Akses ARMY Zone , Catat Jadwal Lengkapnya",
-      "url": "https://lifestyle.sindonews.com/read/1787425/600/rundown-konser-bts-di-gbk-dan-cara-akses-army-zone-catat-jadwal-lengkapnya-1798261934",
-      "source": "lifestyle.sindonews.com",
-      "published": "20261226T063000Z",
+      "title": "KMP Tribuana 1 Kandas di Bakauheni , 666 Orang Masih di Kapal",
+      "url": "https://news.harianjogja.com/r-1283967/kmp-tribuana-1-kandas-di-bakauheni-666-orang-masih-di-kapal",
+      "source": "news.harianjogja.com",
+      "published": "20261227T014500Z",
       "language": "Indonesian"
     },
     {
-      "title": "4 Jalur Masuk ITB 2027 : SNBP , SNBT , SSU , dan IUP , Cek Syarat serta Jadwalnya",
-      "url": "https://edukasi.sindonews.com/read/1787405/211/4-jalur-masuk-itb-2027-snbp-snbt-ssu-dan-iup-cek-syarat-serta-jadwalnya-1798254774",
-      "source": "edukasi.sindonews.com",
-      "published": "20261226T063000Z",
+      "title": "Jangan Asal Bawa Power Bank ke Pesawat , Ini Aturan Lengkapnya",
+      "url": "https://ototekno.harianjogja.com/r-1283955/jangan-asal-bawa-power-bank-ke-pesawat-ini-aturan-lengkapnya",
+      "source": "ototekno.harianjogja.com",
+      "published": "20261227T014500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Asap dan Api di Kabin Pesawat Pelita Air Usai Baterai Meledak , Ini Fakta - faktanya : Okezone Economy",
-      "url": "https://economy.okezone.com/read/2026/12/26/320/3261873/asap-dan-api-di-kabin-pesawat-pelita-air-usai-baterai-meledak-ini-fakta-faktanya",
-      "source": "economy.okezone.com",
-      "published": "20261226T063000Z",
+      "title": "Sosialisasi MBG di Bantul Tekankan Peran Ibu dan Kader Posyandu",
+      "url": "https://jogjapolitan.harianjogja.com/r-1283943/sosialisasi-mbg-di-bantul-tekankan-peran-ibu-dan-kader-posyandu",
+      "source": "jogjapolitan.harianjogja.com",
+      "published": "20261227T014500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Ragam Outfit Unik ARMY Warnai Konser BTS di Jakarta : Okezone Women",
+      "url": "https://women.okezone.com/read/2026/12/26/194/3262173/ragam-outfit-unik-army-warnai-konser-bts-di-jakarta",
+      "source": "women.okezone.com",
+      "published": "20261227T014500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "PIHPS : Harga telur ayam Rp29 . 500 / kg , bawang merah Rp41 . 200 / kg",
+      "url": "https://www.antaranews.com/berita/5938493/pihps-harga-telur-ayam-rp29500-kg-bawang-merah-rp41200-kg",
+      "source": "antaranews.com",
+      "published": "20261227T014500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "SBY : Demokrasi Bisa Ditinggalkan jika Tak Mampu Sejahterakan Rakyat",
+      "url": "https://www.merdeka.com/politik/read/8360556/sby-demokrasi-bisa-ditinggalkan-jika-tak-mampu-sejahterakan-rakyat",
+      "source": "merdeka.com",
+      "published": "20261227T014500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "BTS Nyanyikan 2 Lagu Lawas di GBK , Ini Kejutan untuk ARMY",
+      "url": "https://leisure.harianjogja.com/r-1283962/bts-nyanyikan-2-lagu-lawas-di-gbk-ini-kejutan-untuk-army",
+      "source": "leisure.harianjogja.com",
+      "published": "20261227T014500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Terjebak di kapal kandas , perjuangan ARMY Lampung menuju konser BTS",
+      "url": "https://www.antaranews.com/berita/5938484/terjebak-di-kapal-kandas-perjuangan-army-lampung-menuju-konser-bts",
+      "source": "antaranews.com",
+      "published": "20261227T014500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Pesan Menag di Momentum Natal 2026 : Perkuat Persaudaraan dan Kepedulian",
+      "url": "https://www.merdeka.com/peristiwa/read/8360559/pesan-menag-di-momentum-natal-2026-perkuat-persaudaraan-dan-kepedulian",
+      "source": "merdeka.com",
+      "published": "20261227T014500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Pengguna Tol Cipali Diimbau Istirahat di Rest Area Maksimal 30 Menit",
+      "url": "https://www.merdeka.com/peristiwa/read/8360549/pengguna-tol-cipali-diimbau-istirahat-di-rest-area-maksimal-30-menit",
+      "source": "merdeka.com",
+      "published": "20261227T014500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Tim Pengabdi FIK UI Edukasi Pengemudi Ojol ,  Sehat Satu Aspal  Jadi Seruan Baru",
+      "url": "https://siap.viva.co.id/news/29852-tim-pengabdi-fik-ui-edukasi-pengemudi-ojol-sehat-satu-aspal-jadi-seruan-baru",
+      "source": "siap.viva.co.id",
+      "published": "20261227T014500Z",
       "language": "Indonesian"
     }
   ]
