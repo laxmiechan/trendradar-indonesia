@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-21T06:10:56.012832+00:00",
-      "trends_updated_at": "2026-12-21T06:08:14.020680+00:00",
-      "total_trends": 10,
-      "news_count": 21,
-      "topics": [
-        {
-          "title": "bts jakarta",
-          "traffic": "500+"
-        },
-        {
-          "title": "berita",
-          "traffic": "1000+"
-        },
-        {
-          "title": "kepolisian daerah metropolitan jakarta raya",
-          "traffic": "500+"
-        },
-        {
-          "title": "disney",
-          "traffic": "100+"
-        },
-        {
-          "title": "opera",
-          "traffic": "200+"
-        },
-        {
-          "title": "otoritas jasa keuangan",
-          "traffic": "100+"
-        },
-        {
-          "title": "harga bbm",
-          "traffic": "2000+"
-        },
-        {
-          "title": "irjen ribut hari wibowo",
-          "traffic": "2000+"
-        },
-        {
-          "title": "januari 2027",
-          "traffic": "100+"
-        },
-        {
-          "title": "clippers vs pacers",
-          "traffic": "1000+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-21T16:03:37.291902+00:00",
       "trends_updated_at": "2026-12-21T16:01:31.629677+00:00",
       "total_trends": 10,
@@ -1390,6 +1342,54 @@
         {
           "title": "knicks vs nets",
           "traffic": "100+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T08:48:26.608407+00:00",
+      "trends_updated_at": "2026-12-28T08:45:45.942851+00:00",
+      "total_trends": 10,
+      "news_count": 72,
+      "topics": [
+        {
+          "title": "as serang kuba",
+          "traffic": "5000+"
+        },
+        {
+          "title": "shahrukh khan",
+          "traffic": "200+"
+        },
+        {
+          "title": "kepolisian daerah aceh",
+          "traffic": "100+"
+        },
+        {
+          "title": "letusan vulkanik",
+          "traffic": "200+"
+        },
+        {
+          "title": "arema fc vs persita",
+          "traffic": "20000+"
+        },
+        {
+          "title": "cuba",
+          "traffic": "1000+"
+        },
+        {
+          "title": "sidang kasus silva",
+          "traffic": "1000+"
+        },
+        {
+          "title": "sydney fc vs macarthur fc",
+          "traffic": "2000+"
+        },
+        {
+          "title": "igli tare",
+          "traffic": "200+"
+        },
+        {
+          "title": "live sydney",
+          "traffic": "1000+"
         }
       ]
     }
