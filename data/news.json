@@ -1,708 +1,694 @@
 {
-  "updated_at": "2026-12-28T19:56:30.704667+00:00",
-  "fetched_at": "2026-12-28T19:56:30.704667+00:00",
-  "latest_seen_at": "2026-12-28T19:15:00+00:00",
-  "search_window_hours": 24,
-  "total_news": 100,
+  "updated_at": "2026-12-29T02:52:50.838182+00:00",
+  "fetched_at": "2026-12-29T02:52:50.838182+00:00",
+  "latest_seen_at": "2026-12-29T02:15:00+00:00",
+  "search_window_hours": 3,
+  "total_news": 98,
   "articles": [
     {
-      "title": "Kerawanan Pemilu 2029 Terlihat sejak 2026 , Bawaslu Ingatkan Mitigasi",
-      "url": "https://www.beritasatu.com/nasional/3052146/kerawanan-pemilu-2029-terlihat-sejak-2026-bawaslu-ingatkan-mitigasi",
+      "title": "Daftar 9 Tim , Termasuk Persib , yang Bukan Korban Top Skor Putaran I Super League",
+      "url": "https://www.jpnn.com/news/daftar-9-tim-termasuk-persib-yang-bukan-korban-top-skor-putaran-i-super-league",
+      "source": "jpnn.com",
+      "published": "20261229T021500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "4 Manfaat Kunyit yang Luar Biasa",
+      "url": "https://www.jpnn.com/news/4-manfaat-kunyit-yang-luar-biasa",
+      "source": "jpnn.com",
+      "published": "20261229T021500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Waspada Hujan Disertai Petir dan Angin Kencang di Jawa Barat Hari Ini",
+      "url": "https://jabar.jpnn.com/jabar-terkini/35138/waspada-hujan-disertai-petir-dan-angin-kencang-di-jawa-barat-hari-ini",
+      "source": "jabar.jpnn.com",
+      "published": "20261229T021500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Sebegini Jumlah Guru PPPK Paruh Waktu Masuk Usia Pensiun 1 Januari 2027 , Aduh",
+      "url": "https://www.jpnn.com/news/sebegini-jumlah-guru-pppk-paruh-waktu-masuk-usia-pensiun-1-januari-2027-aduh",
+      "source": "jpnn.com",
+      "published": "20261229T021500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Duka Papua Menanti Kejujuran",
+      "url": "https://www.jpnn.com/news/duka-papua-menanti-kejujuran",
+      "source": "jpnn.com",
+      "published": "20261229T021500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Prabowo Dijadwalkan Kunjungi Maluku Tenggara dan Kota Tual",
+      "url": "https://www.beritasatu.com/nasional/3052176/prabowo-dijadwalkan-kunjungi-maluku-tenggara-dan-kota-tual",
       "source": "beritasatu.com",
-      "published": "20261228T191500Z",
+      "published": "20261229T020000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Pemberlakukan Zero ODOL Per 1 Januari 2027 , Pemprov Sumut Segera Tetapkan Kelas Jalan",
-      "url": "https://analisadaily.com/berita/baca/2026/12/28/1080997/pemberlakukan-zero-odol-per-1-januari-2027-pemprov-sumut-segera-tetapkan-kelas-jalan/",
-      "source": "analisadaily.com",
-      "published": "20261228T191500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "UINSU dan HIPMI Sumut Teken MoU , Kembangkan Ekosistem Kuliner Halal di Sumut",
-      "url": "https://analisadaily.com/berita/baca/2026/12/28/1081000/uinsu-dan-hipmi-sumut-teken-mou-kembangkan-ekosistem-kuliner-halal-di-sumut/",
-      "source": "analisadaily.com",
-      "published": "20261228T191500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Dewan Pengawas Danantara Setujui RKAT 2027",
-      "url": "https://www.beritasatu.com/ekonomi/3052156/dewan-pengawas-danantara-setujui-rkat-2027",
-      "source": "beritasatu.com",
-      "published": "20261228T191500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Bertambah Usia , Bertambah Tanggung Jawab terhadap Bumi , Khansa Hadiahkan 17 Pohon di Ulang Tahunnya",
-      "url": "https://analisadaily.com/berita/baca/2026/12/28/1081001/bertambah-usia-bertambah-tanggung-jawab-terhadap-bumi-khansa-hadiahkan-17-pohon-di-ulang-tahunnya/",
-      "source": "analisadaily.com",
-      "published": "20261228T191500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "BMKG Prediksi Jakarta Diguyur Hujan Saat Malam Tahun Baru 2027",
-      "url": "https://www.beritasatu.com/dki-jakarta/3052149/bmkg-prediksi-jakarta-diguyur-hujan-saat-malam-tahun-baru-2027",
-      "source": "beritasatu.com",
-      "published": "20261228T191500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "UINSU - Arab Saudi Bangun Kerja Sama , Usulkan Dosen Bahasa Arab Native Speaker",
-      "url": "https://analisadaily.com/berita/baca/2026/12/28/1081003/uinsu-arab-saudi-bangun-kerja-sama-usulkan-dosen-bahasa-arab-native-speaker/",
-      "source": "analisadaily.com",
-      "published": "20261228T191500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "BMKG : Gelombang Laut Merak dan Gilimanuk 0 , 5 Meter Saat Tahun Baru",
-      "url": "https://www.beritasatu.com/nusantara/3052150/bmkg-gelombang-laut-merak-dan-gilimanuk-05-meter-saat-tahun-baru",
-      "source": "beritasatu.com",
-      "published": "20261228T191500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Dana PNPM Rp 776 Juta Diduga Raib , Warga Kecamatan NA IX - X Desak DPRD Labura Segera Gelar RDP",
-      "url": "https://analisadaily.com/berita/baca/2026/12/28/1080998/dana-pnpm-rp-776-juta-diduga-raib-warga-kecamatan-na-ix-x-desak-dprd-labura-segera-gelar-rdp/",
-      "source": "analisadaily.com",
-      "published": "20261228T191500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Komdigi Perketat Patroli Siber dan Aturan Keamanan Anak Online Bersama BNPT",
-      "url": "https://news.republika.co.id/berita/tqrq491630000/komdigi-perketat-patroli-siber-dan-aturan-keamanan-anak-online-bersama-bnpt",
-      "source": "news.republika.co.id",
-      "published": "20261228T190000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Terpopuler : 7 Pemain Baru yang Dibawa John Herdman ke Timnas Indonesia , Prediksi 25 Pemain yang TC ke Bali",
-      "url": "https://www.viva.co.id/bola/1953755-terpopuler-7-pemain-baru-yang-dibawa-john-herdman-ke-timnas-indonesia-prediksi-25-pemain-yang-tc-ke-bali",
-      "source": "viva.co.id",
-      "published": "20261228T190000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Ekonomi 2027 Butuh Akselerasi Investasi dan Ruang Fiskal Lebih Luas",
-      "url": "https://koran-jakarta.com/2026-12-29/ekonomi-2027-butuh-akselerasi-investasi-dan-ruang-fiskal-lebih-luas",
-      "source": "koran-jakarta.com",
-      "published": "20261228T184500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Pembangunan IKN Kini Fokus Garap Kawasan Legislatif",
-      "url": "https://www.liputan6.com/bisnis/read/8361398/pembangunan-ikn-kini-fokus-garap-kawasan-legislatif",
-      "source": "liputan6.com",
-      "published": "20261228T184500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "BNPT perkuat literasi sekolah dan patroli siber cegah ekstremisme anak",
-      "url": "https://www.antaranews.com/berita/5940527/bnpt-perkuat-literasi-sekolah-dan-patroli-siber-cegah-ekstremisme-anak",
+      "title": "Arya Saloka dan Acha Septriasa debut jadi pengisi suara film animasi",
+      "url": "https://www.antaranews.com/berita/5940617/arya-saloka-dan-acha-septriasa-debut-jadi-pengisi-suara-film-animasi",
       "source": "antaranews.com",
-      "published": "20261228T184500Z",
+      "published": "20261229T020000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Rumah Subsidi Sasar Kelas Menengah",
-      "url": "https://koran-jakarta.com/2026-12-28/rumah-subsidi-sasar-kelas-menengah",
-      "source": "koran-jakarta.com",
-      "published": "20261228T184500Z",
+      "title": "Pengguna Keberatan Tarif Transjakarta Naik mulai Januari 2027",
+      "url": "https://www.beritasatu.com/dki-jakarta/3052191/pengguna-keberatan-tarif-transjakarta-naik-mulai-januari-2027",
+      "source": "beritasatu.com",
+      "published": "20261229T020000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Timnas Indonesia Menanti ! Irfan Jaya Satu - satunya Pemain Lokal yang Masuk Daftar Top Skor Super League 2026 - 2027 : Okezone Bola",
-      "url": "https://bola.okezone.com/read/2026/12/29/51/3262412/timnas-indonesia-menanti-irfan-jaya-satu-satunya-pemain-lokal-yang-masuk-daftar-top-skor-super-league-2026-2027",
-      "source": "bola.okezone.com",
-      "published": "20261228T184500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Pembayaran LRT dan KRL akan Disatukan",
-      "url": "https://koran-jakarta.com/2026-12-29/pembayaran-lrt-dan-krl-akan-disatukan",
-      "source": "koran-jakarta.com",
-      "published": "20261228T184500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Nilai TKA 2026 DIY Tertinggi Nasional , Matematika Masih Lemah",
-      "url": "https://pendidikan.harianjogja.com/r-1284131/nilai-tka-2026-diy-tertinggi-nasional-matematika-masih-lemah",
-      "source": "pendidikan.harianjogja.com",
-      "published": "20261228T183000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "BNPT Perkuat Literasi Sekolah dan Patroli Siber Cegah Ekstremisme Anak di 2027",
-      "url": "https://news.republika.co.id/berita/tqrope2830000/bnpt-perkuat-literasi-sekolah-dan-patroli-siber-cegah-ekstremisme-anak-di-2027",
-      "source": "news.republika.co.id",
-      "published": "20261228T183000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Mantri BRI berkolaborasi dengan masyarakat pesisir , nelayan terima pembiayaan Rp50 Juta",
-      "url": "https://www.lensaindonesia.com/mantri-bri-berkolaborasi-dengan-masyarakat-pesisir-nelayan-terima-pembiayaan-rp50-juta/",
-      "source": "lensaindonesia.com",
-      "published": "20261228T180000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Menko Airlangga Prediksi Perputaran Ekonomi Nataru di Atas Rp100 triliun",
-      "url": "https://www.metrotvnews.com/read/KYVC048B-menko-airlangga-prediksi-perputaran-ekonomi-nataru-di-atas-rp100-triliun",
-      "source": "metrotvnews.com",
-      "published": "20261228T180000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Resmikan Gerai ke - 75 di Darmo Surabaya , MODENA Perluas Ekosistem Perangkat Rumah Tangga",
-      "url": "https://beritajatim.com/resmikan-gerai-ke-75-di-darmo-surabaya-modena-perluas-ekosistem-perangkat-rumah-tangga",
-      "source": "beritajatim.com",
-      "published": "20261228T180000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Kerugian Penipuan Tiket Konser BTS Mencapai Rp2 , 91 Miliar",
-      "url": "https://www.metrotvnews.com/read/b7WCrg6G-kerugian-penipuan-tiket-konser-bts-mencapai-rp2-91-miliar",
-      "source": "metrotvnews.com",
-      "published": "20261228T180000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Hadiri Sidang Kasus Silva Malang , Langkah Dasco Tuai Apresiasi Direktur L - KSP",
-      "url": "https://beritajatim.com/hadiri-sidang-kasus-silva-malang-langkah-dasco-tuai-apresiasi-direktur-l-ksp",
-      "source": "beritajatim.com",
-      "published": "20261228T180000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Meski Sudah Simpulkan Bunuh Diri , Polisi Sebut Penyelidikan Kematian Bos Showroom Steven Belum Tamat",
-      "url": "https://www.viva.co.id/berita/metro/1953722-meski-sudah-simpulkan-bunuh-diri-polisi-sebut-penyelidikan-kematian-bos-showroom-steven-belum-tamat",
+      "title": "Pesan Oso Jelang Tahun Baru 2027 : Panjang Umur dan Sejahtera Indonesia",
+      "url": "https://www.viva.co.id/berita/nasional/1953781-pesan-oso-jelang-tahun-baru-2027-panjang-umur-dan-sejahtera-indonesia",
       "source": "viva.co.id",
-      "published": "20261228T173000Z",
+      "published": "20261229T020000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Diam - diam , Enji Baskoro Kirim Doa untuk Bilqis yang Berulang Tahun ke - 13",
-      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1953686-diam-diam-enji-baskoro-kirim-doa-untuk-bilqis-yang-berulang-tahun-ke-13",
-      "source": "viva.co.id",
-      "published": "20261228T173000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Fadli Zon menilai konser BTS bisa tingkatkan apresiasi terhadap musik",
-      "url": "https://www.antaranews.com/berita/5940521/fadli-zon-menilai-konser-bts-bisa-tingkatkan-apresiasi-terhadap-musik",
+      "title": "Presiden akan tinjau Kampung Nelayan Merah Putih di Kota Tual",
+      "url": "https://www.antaranews.com/berita/5940692/presiden-akan-tinjau-kampung-nelayan-merah-putih-di-kota-tual",
       "source": "antaranews.com",
-      "published": "20261228T173000Z",
+      "published": "20261229T020000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Menuju TC Timnas Indonesia di Bali , 5 Talenta Lokal Ini Bisa Masuk Radar John Herdman",
-      "url": "https://www.viva.co.id/bola/1953721-menuju-tc-timnas-indonesia-di-bali-5-talenta-lokal-ini-bisa-masuk-radar-john-herdman",
+      "title": "Konser BTS Berpotensi Putar Uang Rp 1 Triliun , UMKM Diminta Dapat Ruang",
+      "url": "https://www.beritasatu.com/ekonomi/3052078/konser-bts-berpotensi-putar-uang-rp-1-triliun-umkm-diminta-dapat-ruang",
+      "source": "beritasatu.com",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Airlangga Sebut Belum Ada Rencana Naikkan Harga BBM Subsidi Awal 2027",
+      "url": "https://www.beritasatu.com/ekonomi/3052164/airlangga-sebut-belum-ada-rencana-naikkan-harga-bbm-subsidi-awal-2027",
+      "source": "beritasatu.com",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Prabowo Dijadwalkan Kunjungi Maluku Tenggara Hari Ini",
+      "url": "https://www.viva.co.id/berita/nasional/1953772-prabowo-dijadwalkan-kunjungi-maluku-tenggara-hari-ini",
       "source": "viva.co.id",
-      "published": "20261228T173000Z",
+      "published": "20261229T020000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Catatan Tahun 2026 , Ini Deretan Drama Politik , Pergantian Pejabat hingga Gejolak di Kursi Kekuasaan",
-      "url": "https://www.viva.co.id/berita/nasional/1953687-catatan-tahun-2026-ini-deretan-drama-politik-pergantian-pejabat-hingga-gejolak-di-kursi-kekuasaan",
+      "title": "UNESCO buka beasiswa ke China 2027 , ini syaratnya",
+      "url": "https://www.antaranews.com/berita/5940614/unesco-buka-beasiswa-ke-china-2027-ini-syaratnya",
+      "source": "antaranews.com",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "1 . 400 Personel Gabungan Amankan Malam Tahun Baru di Makassar",
+      "url": "https://www.beritasatu.com/sulsel/3052116/1400-personel-gabungan-amankan-malam-tahun-baru-di-makassar",
+      "source": "beritasatu.com",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Cegah Macet Arus Balik , Tiga Menteri Cek Pelabuhan Bakauheni",
+      "url": "https://ekonomi.republika.co.id/berita/tqs8vx423/cegah-macet-arus-balik-tiga-menteri-cek-pelabuhan-bakauheni",
+      "source": "ekonomi.republika.co.id",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Pemerintah Siapkan Subsidi Perumahan untuk Kelas Menengah Mulai 2027 , Tenor hingga 30 Tahun",
+      "url": "https://www.viva.co.id/bisnis/1953776-pemerintah-siapkan-subsidi-perumahan-untuk-kelas-menengah-mulai-2027-tenor-hingga-30-tahun",
       "source": "viva.co.id",
-      "published": "20261228T173000Z",
+      "published": "20261229T020000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Kondisi Jari Kelingking Membaik , Megawati Tak Sabar Kembali Bermain Voli",
-      "url": "https://bandung.viva.co.id/olahraga/61169-kondisi-jari-kelingking-membaik-megawati-tak-sabar-kembali-bermain-voli",
-      "source": "bandung.viva.co.id",
-      "published": "20261228T173000Z",
+      "title": "Sindikat Uang Palsu Diringkus Seusai Bayar Tagihan Makan di Restoran",
+      "url": "https://www.beritasatu.com/jatim/3052179/sindikat-uang-palsu-diringkus-seusai-bayar-tagihan-makan-di-restoran",
+      "source": "beritasatu.com",
+      "published": "20261229T020000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Prabowo Ingin Sagu Papua Jadikan Indonesia Lumbung Pangan Dunia : Okezone News",
-      "url": "https://news.okezone.com/read/2026/12/28/337/3262506/prabowo-ingin-sagu-papua-jadikan-indonesia-lumbung-pangan-dunia",
+      "title": "Politik kemarin , Prabowo bangun Papua hingga RUU Pemilu 80 persen",
+      "url": "https://www.antaranews.com/berita/5940701/politik-kemarin-prabowo-bangun-papua-hingga-ruu-pemilu-80-persen",
+      "source": "antaranews.com",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Hipmi Optimistis Ekonomi Indonesia Tumbuh Lebih Tinggi pada 2027",
+      "url": "https://www.beritasatu.com/ekonomi/3052166/hipmi-optimistis-ekonomi-indonesia-tumbuh-lebih-tinggi-pada-2027",
+      "source": "beritasatu.com",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Menghadirkan Perasaan Ini akan Mendatangkan Ketenteraman Jiwa ? Begini Penjelasan Alquran",
+      "url": "https://khazanah.republika.co.id/berita/tqs87b320/menghadirkan-perasaan-ini-akan-mendatangkan-ketenteraman-jiwa-begini-penjelasan-alquran",
+      "source": "khazanah.republika.co.id",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Ingin Kuliah di Kampus Top Dunia ? LPDP Buka 3 Gelombang Pendaftaran",
+      "url": "https://www.beritasatu.com/nasional/3052122/ingin-kuliah-di-kampus-top-dunia-lpdp-buka-3-gelombang-pendaftaran",
+      "source": "beritasatu.com",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Tembus 177 Ribu Kendaraan dalam Sehari , Jalan Tol Trans Sumatera Diserbu Pemudik saat Puncak Arus Balik Natal",
+      "url": "https://analisadaily.com/berita/baca/2026/12/29/1081008/tembus-177-ribu-kendaraan-dalam-sehari-jalan-tol-trans-sumatera-diserbu-pemudik-saat-puncak-arus-balik-natal/",
+      "source": "analisadaily.com",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Prabowo Bakal Tinjau Kampung Nelayan di Kota Tual Maluku",
+      "url": "https://www.viva.co.id/berita/nasional/1953783-prabowo-bakal-tinjau-kampung-nelayan-di-kota-tual-maluku",
+      "source": "viva.co.id",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Dewan Keamanan PBB dijadwalkan bahas serangan AS ke Kuba 29 Des 2026",
+      "url": "https://www.antaranews.com/berita/5940704/dewan-keamanan-pbb-dijadwalkan-bahas-serangan-as-ke-kuba-29-des-2026",
+      "source": "antaranews.com",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Peristiwa 29 Desember : Jurnalis Ersa Siregar Gugur hingga Bom Guncang Bandara LaGuardia : Okezone News",
+      "url": "https://news.okezone.com/read/2026/12/29/337/3262507/peristiwa-29-desember-jurnalis-ersa-siregar-gugur-hingga-bom-guncang-bandara-laguardia",
       "source": "news.okezone.com",
-      "published": "20261228T171500Z",
+      "published": "20261229T020000Z",
       "language": "Indonesian"
     },
     {
-      "title": "BTS Konser di Ibu Kota , Gubernur Pramono Cuaca Cerah Berkat Operasi Modifikasi Cuaca",
-      "url": "https://www.jawapos.com/jabodetabek/2612280541/bts-konser-di-ibu-kota-gubernur-pramono-cuaca-cerah-berkat-operasi-modifikasi-cuaca",
+      "title": "Sejumlah Negara Bersiap Hadapi Blackout 3 Hari karena Serangan Siber",
+      "url": "https://www.beritasatu.com/ototekno/3052167/sejumlah-negara-bersiap-hadapi-blackout-3-hari-karena-serangan-siber",
+      "source": "beritasatu.com",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Macet Bikin Mesin 2 - Tak Cepat Aus ? Ini Alasan Oli Tembaga Jadi Solusi",
+      "url": "https://www.beritasatu.com/ototekno/3052184/macet-bikin-mesin-2-tak-cepat-aus-ini-alasan-oli-tembaga-jadi-solusi",
+      "source": "beritasatu.com",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Terpopuler : Perang Mobil Listrik Murah 2026 , Risiko Pakai Pertalite , hingga Rush - Terios Bekas vs Baru",
+      "url": "https://www.viva.co.id/otomotif/1953694-terpopuler-perang-mobil-listrik-murah-2026-risiko-pakai-pertalite-hingga-rush-terios-bekas-vs-baru",
+      "source": "viva.co.id",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Konser Terakhir BTS di Jakarta , Polda Metro Siapkan Rekayasa Lalin di Sekitar GBK : Okezone News",
+      "url": "https://news.okezone.com/read/2026/12/29/338/3262528/konser-terakhir-bts-di-jakarta-polda-metro-siapkan-rekayasa-lalin-di-sekitar-gbk",
+      "source": "news.okezone.com",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Prabowo Sebut Ada Pihak yang Ingin Ekonomi Indonesia Memburuk",
+      "url": "https://www.beritasatu.com/nasional/3052168/prabowo-sebut-ada-pihak-yang-ingin-ekonomi-indonesia-memburuk",
+      "source": "beritasatu.com",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "AS Serang Kuba karena Drone , Pakar Bongkar Kejanggalan Klaim Trump",
+      "url": "https://www.beritasatu.com/internasional/3052177/as-serang-kuba-karena-drone-pakar-bongkar-kejanggalan-klaim-trump",
+      "source": "beritasatu.com",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Minta LDII Tinggalkan Doktrin Takfiri , MUI Ingatkan Publik Jangan Ada Persekusi",
+      "url": "https://khazanah.republika.co.id/berita/tqs8o5483/minta-ldii-tinggalkan-doktrin-takfiri-mui-ingatkan-publik-jangan-ada-persekusi",
+      "source": "khazanah.republika.co.id",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "7 Tanda Morning Anxiety yang Sering Tidak Disadari , Salah Satunya Bangun Tidur Malah Lelah",
+      "url": "https://www.viva.co.id/gaya-hidup/1953762-7-tanda-morning-anxiety-yang-sering-tidak-disadari-salah-satunya-bangun-tidur-malah-lelah",
+      "source": "viva.co.id",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "MUI Cap LDII Sesat , DPR Minta Masyarakat Tak Main Hakim Sendiri : Okezone News",
+      "url": "https://news.okezone.com/read/2026/12/29/337/3262535/mui-cap-ldii-sesat-dpr-minta-masyarakat-tak-main-hakim-sendiri",
+      "source": "news.okezone.com",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "101touchfm | Kumpulan Situs Bandar Togel Online Resmi : Panduan 2026",
+      "url": "https://101touchfm.co.uk/kumpulan-situs-bandar-togel-online-resmi-paling-direkomendasikan-2026/",
+      "source": "101touchfm.co.uk",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "BMKG Ingatkan Wisatawan Waspadai Hujan Lebat Saat Libur Nataru 2026",
+      "url": "https://www.beritasatu.com/nasional/3052175/bmkg-ingatkan-wisatawan-waspadai-hujan-lebat-saat-libur-nataru-2026",
+      "source": "beritasatu.com",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Wapres Ajak Media Kawal Investasi dan Pembangunan Papua",
+      "url": "https://www.beritasatu.com/nasional/3052180/wapres-ajak-media-kawal-investasi-dan-pembangunan-papua",
+      "source": "beritasatu.com",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Ranking Pertumbuhan Ekonomi Asia 2026 Versi IMF : RI Ke - 4 dari Bawah",
+      "url": "https://www.beritasatu.com/ekonomi/3052165/ranking-pertumbuhan-ekonomi-asia-2026-versi-imf-ri-ke-4-dari-bawah",
+      "source": "beritasatu.com",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Jennie BLACKPINK Investasi Properti Rp420 Miliar di Seoul , Pakar Real Estat Sebut Pembeliannya Sangat Menguntungkan",
+      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1953763-jennie-blackpink-investasi-properti-rp420-miliar-di-seoul-pakar-real-estat-sebut-pembeliannya-sangat-menguntungkan",
+      "source": "viva.co.id",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Timnas Indonesia Lolos Ronde 2 Kualifikasi Piala Dunia 2030",
+      "url": "https://bandung.viva.co.id/olahraga/61194-timnas-indonesia-lolos-ronde-2-kualifikasi-piala-dunia-2030",
+      "source": "bandung.viva.co.id",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "BI Rate Naik , Rupiah Tetap Tertekan di Akhir 2026",
+      "url": "https://ekonomi.republika.co.id/berita/tqs8o0423/bi-rate-naik-rupiah-tetap-tertekan-di-akhir-2026",
+      "source": "ekonomi.republika.co.id",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Pemimpin Dunia Ramai - Ramai Kecam Serangan AS ke Kuba , Peringatkan Krisis Baru : Okezone News",
+      "url": "https://news.okezone.com/read/2026/12/29/18/3262532/pemimpin-dunia-ramai-ramai-kecam-serangan-as-ke-kuba-peringatkan-krisis-baru",
+      "source": "news.okezone.com",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Bank Muamalat dan BMM Salurkan 400 Paket Pangan untuk Santri",
+      "url": "https://analisadaily.com/berita/baca/2026/12/29/1081010/bank-muamalat-dan-bmm-salurkan-400-paket-pangan-untuk-santri/",
+      "source": "analisadaily.com",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Film musikal Batak masuk jajaran 10 film Indonesia terlaris 2026",
+      "url": "https://www.antaranews.com/berita/5940620/film-musikal-batak-masuk-jajaran-10-film-indonesia-terlaris-2026",
+      "source": "antaranews.com",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Pertagas khitan 250 anak dukung kesehatan generasi penerus bangsa",
+      "url": "https://www.antaranews.com/berita/5940695/pertagas-khitan-250-anak-dukung-kesehatan-generasi-penerus-bangsa",
+      "source": "antaranews.com",
+      "published": "20261229T020000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Daya Beli Menjadi Tantangan AMRT di Tahun Depan",
+      "url": "https://insight.kontan.co.id/news/daya-beli-menjadi-tantangan-amrt-di-tahun-depan",
+      "source": "insight.kontan.co.id",
+      "published": "20261229T013000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Harga Emas Hari Ini Anjlok Terseret Lonjakan Dolar AS",
+      "url": "https://www.liputan6.com/bisnis/read/8361423/harga-emas-hari-ini-anjlok-terseret-lonjakan-dolar-as",
+      "source": "liputan6.com",
+      "published": "20261229T013000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Peringatan Dini Curah Hujan Tinggi Januari 2027 dengan Kategori Awas di Provinsi Ini",
+      "url": "https://momsmoney.kontan.co.id/news/peringatan-dini-curah-hujan-tinggi-januari-2027-dengan-kategori-awas-di-provinsi-ini",
+      "source": "momsmoney.kontan.co.id",
+      "published": "20261229T013000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "CDIA Gandeng Danantara Garap Proyek Sampah Jadi Energi",
+      "url": "https://insight.kontan.co.id/news/cdia-gandeng-danantara-garap-proyek-sampah-jadi-energi",
+      "source": "insight.kontan.co.id",
+      "published": "20261229T013000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Sidang Kasus Perundungan Silva di PN Surabaya Hadirkan 5 Saksi",
+      "url": "https://www.liputan6.com/regional/read/8361427/sidang-kasus-perundungan-silva-di-pn-surabaya-hadirkan-5-saksi",
+      "source": "liputan6.com",
+      "published": "20261229T013000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Ancaman dari Tren Suku Bunga Tinggi",
+      "url": "https://insight.kontan.co.id/news/ancaman-dari-tren-suku-bunga-tinggi",
+      "source": "insight.kontan.co.id",
+      "published": "20261229T013000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "IHSG Berpeluang Loyo , Cermati Rekomendasi Saham Analis 29 Desember 2026",
+      "url": "https://www.liputan6.com/bisnis/read/8361429/ihsg-berpeluang-loyo-cermati-rekomendasi-saham-analis-29-desember-2026",
+      "source": "liputan6.com",
+      "published": "20261229T013000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Di Tengah Gempuran AI , Menbud Fadli Zon Ajak Gen Z Kembali Hidupkan Tradisi Menulis Surat",
+      "url": "https://www.jawapos.com/nasional/2612290095/di-tengah-gempuran-ai-menbud-fadli-zon-ajak-gen-z-kembali-hidupkan-tradisi-menulis-surat",
       "source": "jawapos.com",
-      "published": "20261228T171500Z",
+      "published": "20261229T013000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Evaluasi Kinerja 2026 , Satgas PKH Fokus Penertiban Kawasan Hutan Tahun Depan : Okezone News",
-      "url": "https://news.okezone.com/read/2026/12/28/337/3262483/evaluasi-kinerja-2026-satgas-pkh-fokus-penertiban-kawasan-hutan-tahun-depan",
+      "title": "Menanti Sanksi UNS untuk Mahasiswa Hukum yang Fantasi Seksualnya Viral",
+      "url": "https://www.liputan6.com/regional/read/8361409/menanti-sanksi-uns-untuk-mahasiswa-hukum-yang-fantasi-seksualnya-viral",
+      "source": "liputan6.com",
+      "published": "20261229T013000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Harga Minyak Merosot , Investor Cermati Gejolak Kuba hingga Timur Tengah",
+      "url": "https://www.liputan6.com/bisnis/read/8361435/harga-minyak-merosot-investor-cermati-gejolak-kuba-hingga-timur-tengah",
+      "source": "liputan6.com",
+      "published": "20261229T013000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Waspada , Hacker Kini Incar Rekening Bank",
+      "url": "https://www.liputan6.com/bisnis/read/8361376/waspada-hacker-kini-incar-rekening-bank",
+      "source": "liputan6.com",
+      "published": "20261229T013000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Jelang Ganti Kalender , Bursa Belum Tokcer",
+      "url": "https://insight.kontan.co.id/news/jelang-ganti-kalender-bursa-belum-tokcer",
+      "source": "insight.kontan.co.id",
+      "published": "20261229T013000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Marah Tak Selalu Buruk , Kenali Manfaatnya bagi Kehidupan",
+      "url": "https://kesehatan.liputan6.com/psikologi/read/8361134/marah-tak-selalu-buruk-kenali-manfaatnya-bagi-kehidupan",
+      "source": "kesehatan.liputan6.com",
+      "published": "20261229T013000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Usai dari Papua , Prabowo Lanjutkan Perjalanan ke Maluku",
+      "url": "https://www.liputan6.com/news/read/8361434/usai-dari-papua-prabowo-lanjutkan-perjalanan-ke-maluku",
+      "source": "liputan6.com",
+      "published": "20261229T013000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Prakiraan Cuaca Jabodetabek Hari Ini : Jakarta hingga Bogor Berpotensi Hujan : Okezone News",
+      "url": "https://news.okezone.com/read/2026/12/29/338/3262505/prakiraan-cuaca-jabodetabek-hari-ini-jakarta-hingga-bogor-berpotensi-hujan",
       "source": "news.okezone.com",
-      "published": "20261228T171500Z",
+      "published": "20261229T013000Z",
       "language": "Indonesian"
     },
     {
-      "title": "TNI Buka Suara soal Wacana Kepala Staf Jadi Panglima Angkatan : Okezone News",
-      "url": "https://news.okezone.com/read/2026/12/28/337/3262494/tni-buka-suara-soal-wacana-kepala-staf-jadi-panglima-angkatan",
-      "source": "news.okezone.com",
-      "published": "20261228T171500Z",
+      "title": "Tersandung Kasus Hukum , Enji Baskoro Diam - Diam Panjatkan Doa untuk Ultah Bilqis : Okezone Celebrity",
+      "url": "https://celebrity.okezone.com/read/2026/12/28/33/3262504/tersandung-kasus-hukum-enji-baskoro-diam-diam-panjatkan-doa-untuk-ultah-bilqis",
+      "source": "celebrity.okezone.com",
+      "published": "20261229T013000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Korban Jiwa Kebakaran di Karet Tengsin Jakpus Nihil : Okezone News",
-      "url": "https://news.okezone.com/read/2026/12/28/338/3262516/korban-jiwa-kebakaran-di-karet-tengsin-jakpus-nihil",
-      "source": "news.okezone.com",
-      "published": "20261228T171500Z",
+      "title": "Mawa Keberatan Inara Rusli Unggah SP3 , Dedy DJ : Bukan Pelanggaran",
+      "url": "https://www.jawapos.com/entertainment/2612290074/mawa-keberatan-inara-rusli-unggah-sp3-dedy-dj-bukan-pelanggaran",
+      "source": "jawapos.com",
+      "published": "20261229T013000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Pernah Kabur dari Bogor , Orang Gila Bikin Drama di Minimarket Depok",
-      "url": "https://www.liputan6.com/regional/read/8361378/pernah-kabur-dari-bogor-orang-gila-bikin-drama-di-minimarket-depok",
+      "title": "Ada Lowongan Kerja Mine Geotechnic Engineer di Pamapersada Nusantara",
+      "url": "https://www.liputan6.com/bisnis/read/8360932/ada-lowongan-kerja-mine-geotechnic-engineer-di-pamapersada-nusantara",
       "source": "liputan6.com",
-      "published": "20261228T170000Z",
+      "published": "20261229T013000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Bebi Romeo Didiagnosis Prediabetes , Meisya Siregar Batasi Konsumsi Mi Ayam Sang Suami",
-      "url": "https://www.liputan6.com/showbiz/read/8361384/bebi-romeo-didiagnosis-prediabetes-meisya-siregar-batasi-konsumsi-mi-ayam-sang-suami",
+      "title": "Transformasi Ledi , Penyadap Karet Jadi Bos Kartel Narkoba",
+      "url": "https://www.liputan6.com/regional/read/8361400/transformasi-ledi-penyadap-karet-jadi-bos-kartel-narkoba",
       "source": "liputan6.com",
-      "published": "20261228T170000Z",
+      "published": "20261229T013000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Natal Dongkrak Konsumsi BBM , Pertamina Patra Niaga Bersiap di Tahun Baru",
-      "url": "https://www.liputan6.com/bisnis/read/8361363/natal-dongkrak-konsumsi-bbm-pertamina-patra-niaga-bersiap-di-tahun-baru",
+      "title": "Rupiah Tertekan Kekuatan Dolar AS pada Selasa ( 29 / 12 )",
+      "url": "https://insight.kontan.co.id/news/rupiah-tertekan-kekuatan-dolar-as-pada-selasa-2912",
+      "source": "insight.kontan.co.id",
+      "published": "20261229T013000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Pasang Surut Hubungan AS dan Kuba Sejak Era Fidel Castro",
+      "url": "https://www.liputan6.com/global/read/8361404/pasang-surut-hubungan-as-dan-kuba-sejak-era-fidel-castro",
       "source": "liputan6.com",
-      "published": "20261228T170000Z",
+      "published": "20261229T013000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Konstruksi Korupsi Bandara Karimunjawa , 2 Orang Jadi Tersangka",
-      "url": "https://www.liputan6.com/regional/read/8361391/konstruksi-korupsi-bandara-karimunjawa-2-orang-jadi-tersangka",
+      "title": "Pilot dan Pramugari Positif Narkoba , Ini Penegasan Menhub",
+      "url": "https://dnaberita.com/pilot-dan-pramugari-positif-narkoba-ini-penegasan-menhub/",
+      "source": "dnaberita.com",
+      "published": "20261229T013000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Kemenkeu Tambah Anggaran Tunjangan Guru ASN Daerah Sebesar Rp4 , 75 Triliun",
+      "url": "https://dnaberita.com/kemenkeu-tambah-anggaran-tunjangan-guru-asn-daerah-sebesar-rp475-triliun/",
+      "source": "dnaberita.com",
+      "published": "20261229T013000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Cara Menjaga Rutinitas Olahraga di Tengah Padatnya Itinerary Liburan",
+      "url": "https://www.liputan6.com/lifestyle/read/8355231/cara-menjaga-rutinitas-olahraga-di-tengah-padatnya-itinerary-liburan",
       "source": "liputan6.com",
-      "published": "20261228T170000Z",
+      "published": "20261229T013000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Sopir Truk Meninggal Saat Antre Masuk Pelabuhan Banten",
-      "url": "https://www.liputan6.com/regional/read/8361382/sopir-truk-meninggal-saat-antre-masuk-pelabuhan-banten",
+      "title": "Pendaftaran Ditutup , 3 , 75 Juta Pelamar CPNS 2026 Berebut 154 Ribu Formasi : Okezone Economy",
+      "url": "https://economy.okezone.com/read/2026/12/29/320/3262522/pendaftaran-ditutup-3-75-juta-pelamar-cpns-2026-berebut-154-ribu-formasi",
+      "source": "economy.okezone.com",
+      "published": "20261229T013000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Menanti Window Dressing , Mewaspadai Rupiah , Simak Rekomendasi Saham Hari Ini",
+      "url": "https://insight.kontan.co.id/news/menanti-window-dressing-mewaspadai-rupiah-simak-rekomendasi-saham-hari-ini",
+      "source": "insight.kontan.co.id",
+      "published": "20261229T013000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Top 3 : Peretas Pakai AI , 50 Perusahaan Pembayaran China Dibobol",
+      "url": "https://www.liputan6.com/bisnis/read/8361360/top-3-peretas-pakai-ai-50-perusahaan-pembayaran-china-dibobol",
       "source": "liputan6.com",
-      "published": "20261228T170000Z",
+      "published": "20261229T013000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Menhaj Ingatkan ASN Kemenhaj Jangan Terlalu  Dekat  dengan PPIU , PIHK , dan KBIHU",
-      "url": "https://www.jpnn.com/news/menhaj-ingatkan-asn-kemenhaj-jangan-terlalu-dekat-dengan-ppiu-pihk-dan-kbihu",
-      "source": "jpnn.com",
-      "published": "20261228T170000Z",
+      "title": "Kebakaran di Karet Tengsin Jakpus Ludeskan 75 Rumah , Gang Sempit jadi Kendala",
+      "url": "https://www.jawapos.com/jabodetabek/2612290078/kebakaran-di-karet-tengsin-jakpus-ludeskan-75-rumah-gang-sempit-jadi-kendala",
+      "source": "jawapos.com",
+      "published": "20261229T013000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Pulihkan Lahan Kritis , KLH Libatkan Petani Kopi",
-      "url": "https://www.liputan6.com/regional/read/8361196/pulihkan-lahan-kritis-klh-libatkan-petani-kopi",
+      "title": "Hari Terakhir Konser BTS di GBK , Ganjil Genap Ditiadakan",
+      "url": "https://www.liputan6.com/news/read/8361436/hari-terakhir-konser-bts-di-gbk-ganjil-genap-ditiadakan",
       "source": "liputan6.com",
-      "published": "20261228T170000Z",
+      "published": "20261229T013000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Ketegaran Feri di Balik Kebakaran Karet Tengsin",
-      "url": "https://www.liputan6.com/news/read/8361379/ketegaran-feri-di-balik-kebakaran-karet-tengsin",
+      "title": "Suahasil Hitung Ulang Subsidi BBM 2027 , Ini Alasannya",
+      "url": "https://www.liputan6.com/bisnis/read/8361420/suahasil-hitung-ulang-subsidi-bbm-2027-ini-alasannya",
       "source": "liputan6.com",
-      "published": "20261228T170000Z",
+      "published": "20261229T013000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Klasemen Super League : Dewa United Juara Paruh Musim , Persijap di Dasar Klasemen",
-      "url": "https://koran-jakarta.com/2026-12-28/klasemen-super-league-dewa-united-juara-paruh-musim-persijap-di-dasar-klasemen",
+      "title": "Bermodal Rp 11 Juta , Kini Bisnis Keluarganya Raup Pendapatan Rp 66 Triliun",
+      "url": "https://www.liputan6.com/bisnis/read/8360481/bermodal-rp-11-juta-kini-bisnis-keluarganya-raup-pendapatan-rp-66-triliun",
+      "source": "liputan6.com",
+      "published": "20261229T013000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Teja Paku Alam Bertahan di Persib Bandung , Berikut Harapan yang Ingin Direalisasikan",
+      "url": "https://www.jawapos.com/sepak-bola-indonesia/2612290094/teja-paku-alam-bertahan-di-persib-bandung-berikut-harapan-yang-ingin-direalisasikan",
+      "source": "jawapos.com",
+      "published": "20261229T013000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Ilmuwan Duga Alam Semesta Pernah Punya  Mesin Waktu , Ini Jejaknya",
+      "url": "https://www.liputan6.com/tekno/read/8360913/ilmuwan-duga-alam-semesta-pernah-punya-mesin-waktu-ini-jejaknya",
+      "source": "liputan6.com",
+      "published": "20261229T013000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Lima Perusahaan Masuk Daftar Antre IPO di BEI",
+      "url": "https://insight.kontan.co.id/news/lima-perusahaan-masuk-daftar-antre-ipo-di-bei",
+      "source": "insight.kontan.co.id",
+      "published": "20261229T013000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "7 Teks Ceramah Isra Miraj tentang Salat sebagai Penolong Kehidupan",
+      "url": "https://www.liputan6.com/islami/read/8360738/7-teks-ceramah-isra-miraj-tentang-salat-sebagai-penolong-kehidupan",
+      "source": "liputan6.com",
+      "published": "20261229T013000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Sosok Santi , Istri Bandar Narkoba Ledi yang Disorot karena Gemar Flexing",
+      "url": "https://www.liputan6.com/regional/read/8361359/sosok-santi-istri-bandar-narkoba-ledi-yang-disorot-karena-gemar-flexing",
+      "source": "liputan6.com",
+      "published": "20261229T013000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Debut Gemilang Veda Ega Pratama di Moto3 ! Ukir Sejarah dan Bikin Bangga Indonesia",
+      "url": "https://koran-jakarta.com/2026-12-29/debut-gemilang-veda-ega-pratama-di-moto3-ukir-sejarah-dan-bikin-bangga-indonesia",
       "source": "koran-jakarta.com",
-      "published": "20261228T170000Z",
+      "published": "20261229T011500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Cegah Anak Terpapar Ekstremisme , Komdigi dan BNPT Perketat Patroli Siber",
-      "url": "https://www.jpnn.com/news/cegah-anak-terpapar-ekstremisme-komdigi-dan-bnpt-perketat-patroli-siber",
-      "source": "jpnn.com",
-      "published": "20261228T170000Z",
+      "title": "Jennifer Coppen Pamer Potret USG Calon Anak Kedua , Kamari Disebut Tak Sabar Punya Adik : Okezone Women",
+      "url": "https://women.okezone.com/read/2026/12/28/629/3262515/jennifer-coppen-pamer-potret-usg-calon-anak-kedua-kamari-disebut-tak-sabar-punya-adik",
+      "source": "women.okezone.com",
+      "published": "20261229T011500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Konon BTS Mengunjungi Monas , Begini Fakta Sebenarnya",
-      "url": "https://www.jpnn.com/news/konon-bts-mengunjungi-monas-begini-fakta-sebenarnya",
-      "source": "jpnn.com",
-      "published": "20261228T170000Z",
+      "title": "Yunita Siregar Curi Perhatian di Konser BTS Jakarta , Dua Hari Pakai Brand Lokal yang Stylish",
+      "url": "https://koran-jakarta.com/2026-12-29/yunita-siregar-curi-perhatian-di-konser-bts-jakarta-dua-hari-pakai-brand-lokal-yang-stylish",
+      "source": "koran-jakarta.com",
+      "published": "20261229T011500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Jelang Tahun Baru , 61 Pelaku Kejahatan Jalanan Digiring ke Jeruji Besi",
-      "url": "https://www.liputan6.com/regional/read/8361386/jelang-tahun-baru-61-pelaku-kejahatan-jalanan-digiring-ke-jeruji-besi",
-      "source": "liputan6.com",
-      "published": "20261228T170000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Penalti Ivan Mamut Selamatkan Persija dari Kekalahan , Tahan Imbang PSS Sleman 2 - 2",
-      "url": "https://lampost.co/olahraga/bola/penalti-ivan-mamut-selamatkan-persija-dari-kekalahan-tahan-imbang-pss-sleman-2-2/",
-      "source": "lampost.co",
-      "published": "20261228T164500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Shin Tae - yong Pastikan Marselino Ferdinan Debut Bersama Persija pada Januari 2027",
-      "url": "https://lampost.co/olahraga/bola/shin-tae-yong-pastikan-marselino-ferdinan-debut-bersama-persija-pada-januari-2027/",
-      "source": "lampost.co",
-      "published": "20261228T164500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Beredar Info LHKPN Pejabat Setingkat Menko Diteruskan ke Penindakan , KPK : Tidak Benar",
-      "url": "https://nasional.sindonews.com/read/1788097/13/beredar-info-lhkpn-pejabat-setingkat-menko-diteruskan-ke-penindakan-kpk-tidak-benar-1798470725",
-      "source": "nasional.sindonews.com",
-      "published": "20261228T164500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Tabrakan Minibus dan Truk di Jalan Tol Tewaskan 3 Orang , 9 Luka",
-      "url": "https://lampost.co/peristiwa/tabrakan-minibus-dan-truk-di-jalan-tol-tewaskan-3-orang-9-luka/",
-      "source": "lampost.co",
-      "published": "20261228T164500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Komisi II Targetkan Bawa Draf RUU Pemilu ke Paripurna DPR Awal Tahun 2027",
-      "url": "https://nasional.sindonews.com/read/1788101/12/komisi-ii-targetkan-bawa-draf-ruu-pemilu-ke-paripurna-dpr-awal-tahun-2027-1798474337",
-      "source": "nasional.sindonews.com",
-      "published": "20261228T164500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Yum Jung Ah dan Moon Ga Young Dalami Peran dalam Pembacaan Naskah Film Baru",
-      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1953682-yum-jung-ah-dan-moon-ga-young-dalami-peran-dalam-pembacaan-naskah-film-baru",
-      "source": "viva.co.id",
-      "published": "20261228T163000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Teja Paku Alam Perpanjang Kontrak dengan Persib Bandung hingga 2029",
-      "url": "https://bandung.viva.co.id/persib-bandung/61172-teja-paku-alam-perpanjang-kontrak-dengan-persib-bandung-hingga-2029",
-      "source": "bandung.viva.co.id",
-      "published": "20261228T163000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "BRIN Sebut Pengolahan Sampah Plastik Jadi BBM Sudah Ada di 90 Lokasi",
-      "url": "https://www.beritasatu.com/ekonomi/3052143/brin-sebut-pengolahan-sampah-plastik-jadi-bbm-sudah-ada-di-90-lokasi",
-      "source": "beritasatu.com",
-      "published": "20261228T161500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "KPK Bantah LHKPN Menko Masuk Daftar 27 Indikasi Korupsi",
-      "url": "https://www.beritasatu.com/nasional/3052103/kpk-bantah-lhkpn-menko-masuk-daftar-27-indikasi-korupsi",
-      "source": "beritasatu.com",
-      "published": "20261228T161500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "LPDP Buka Beasiswa 2027 pada 6 Januari , Simak Jadwal Seleksinya",
-      "url": "https://www.beritasatu.com/nasional/3052102/lpdp-buka-beasiswa-2027-pada-6-januari-simak-jadwal-seleksinya",
-      "source": "beritasatu.com",
-      "published": "20261228T161500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "IDI Harap RSUP Jayapura Jadi Pusat Pendidikan dan Riset Kedokteran",
-      "url": "https://www.beritasatu.com/nusantara/3052121/idi-harap-rsup-jayapura-jadi-pusat-pendidikan-dan-riset-kedokteran",
-      "source": "beritasatu.com",
-      "published": "20261228T161500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Penipuan Tiket Konser BTS Rugikan Korban Rp 2 , 91 Miliar , 4 Pelaku Ditahan",
-      "url": "https://www.beritasatu.com/nasional/3052133/penipuan-tiket-konser-bts-rugikan-korban-rp-291-miliar-4-pelaku-ditahan",
-      "source": "beritasatu.com",
-      "published": "20261228T161500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "BNPT Soroti Ancaman Terorisme via Kripto hingga Ekstremisme Anak",
-      "url": "https://www.beritasatu.com/nasional/3052144/bnpt-soroti-ancaman-terorisme-via-kripto-hingga-ekstremisme-anak",
-      "source": "beritasatu.com",
-      "published": "20261228T161500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Tol Cipali Melandai , Jumlah Kendaraan Turun 46 , 7 Persen",
-      "url": "https://www.beritasatu.com/jabar/3052135/tol-cipali-melandai-jumlah-kendaraan-turun-467-persen",
-      "source": "beritasatu.com",
-      "published": "20261228T161500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "UMKM DIY Bertahan , Bahan Baku Naik dan Omzet Turun",
-      "url": "https://joglosemar.co/umkm-diy-bertahan-bahan-baku-naik/",
+      "title": "LPDP 2027 Prioritaskan STEM untuk S2 dan S3",
+      "url": "https://joglosemar.co/beasiswa-lpdp-2027-prioritas-stem-s2-s3/",
       "source": "joglosemar.co",
-      "published": "20261228T161500Z",
+      "published": "20261229T011500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Satgas PKH Tegaskan TNI Tak Berwenang Menangani Tindak Pidana",
-      "url": "https://www.beritasatu.com/nasional/3052142/satgas-pkh-tegaskan-tni-tak-berwenang-menangani-tindak-pidana",
-      "source": "beritasatu.com",
-      "published": "20261228T161500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Bilqis Ultah ke - 13 , Ayu Ting Ting : Bunda Akan Selalu Ada untuk Kamu : Okezone Women",
-      "url": "https://women.okezone.com/read/2026/12/28/629/3262467/bilqis-ultah-ke-13-ayu-ting-ting-bunda-akan-selalu-ada-untuk-kamu",
-      "source": "women.okezone.com",
-      "published": "20261228T160000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Ciuman Ternyata Bisa Bikin Mood Lebih Baik , tapi Ada Risikonya ! : Okezone Women",
-      "url": "https://women.okezone.com/read/2026/12/28/482/3262446/ciuman-ternyata-bisa-bikin-mood-lebih-baik-tapi-ada-risikonya",
-      "source": "women.okezone.com",
-      "published": "20261228T160000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "7 Peralatan Makeup yang Wajib Kamu Punya , Bikin Hasil Riasan Lebih Flawless : Okezone Women",
-      "url": "https://women.okezone.com/read/2026/12/28/611/3262469/7-peralatan-makeup-yang-wajib-kamu-punya-bikin-hasil-riasan-lebih-flawless",
-      "source": "women.okezone.com",
-      "published": "20261228T160000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Tertinggi di Divre II Sumbar , Stasiun Padang Jadi Pusat Mobilitas Pelanggan Selama Libur Nataru",
-      "url": "https://www.hariansinggalang.co.id/berita/256020/tertinggi-di-divre-ii-sumbar-stasiun-padang-jadi-pusat-mobilitas-pelanggan-selama-libur-nataru",
-      "source": "hariansinggalang.co.id",
-      "published": "20261228T160000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Museum Indonesia Didorong Jadi Destinasi Wisata Budaya Berkelas Dunia , Begini Caranya : Okezone Women",
-      "url": "https://women.okezone.com/read/2026/12/28/25/3262513/museum-indonesia-didorong-jadi-destinasi-wisata-budaya-berkelas-dunia-begini-caranya",
-      "source": "women.okezone.com",
-      "published": "20261228T160000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Edukasi Antinarkoba di Kampung Rambutan , Warga Dengar Testimoni Insaf dari Pelawak Doyok - Tessy",
-      "url": "https://www.jawapos.com/jabodetabek/2612280530/edukasi-antinarkoba-di-kampung-rambutan-warga-dengar-testimoni-insaf-dari-pelawak-doyok-tessy",
-      "source": "jawapos.com",
-      "published": "20261228T154500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Wamendes : Pendamping desa berperan penting sukseskan program prioritas",
-      "url": "https://www.antaranews.com/berita/5940407/wamendes-pendamping-desa-berperan-penting-sukseskan-program-prioritas",
-      "source": "antaranews.com",
-      "published": "20261228T154500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Pekerja dengan Jam Kerja 9 - 5 Wajib Punya 5 Hobi Ini agar Tetap Bahagia dan Sehat",
-      "url": "https://www.viva.co.id/gaya-hidup/1953704-pekerja-dengan-jam-kerja-9-5-wajib-punya-5-hobi-ini-agar-tetap-bahagia-dan-sehat",
-      "source": "viva.co.id",
-      "published": "20261228T154500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Teja bertekad tingkatkan performa dan kontribusi untuk Persib Bandung",
-      "url": "https://www.antaranews.com/berita/5940401/teja-bertekad-tingkatkan-performa-dan-kontribusi-untuk-persib-bandung",
-      "source": "antaranews.com",
-      "published": "20261228T154500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Kemenbud sebut upaya pemajuan kebudayaan masuk program kerja 2027",
-      "url": "https://www.antaranews.com/berita/5940419/kemenbud-sebut-upaya-pemajuan-kebudayaan-masuk-program-kerja-2027",
-      "source": "antaranews.com",
-      "published": "20261228T154500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Senator PFM Apresiasi Peresmian RSUP Jayapura Oleh Presiden Prabowo",
-      "url": "https://www.jpnn.com/news/senator-pfm-apresiasi-peresmian-rsup-jayapura-oleh-presiden-prabowo",
-      "source": "jpnn.com",
-      "published": "20261228T154500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Cavaliers hadapi ujian berat saat bertandang ke markas Celtics",
-      "url": "https://www.antaranews.com/berita/5940404/cavaliers-hadapi-ujian-berat-saat-bertandang-ke-markas-celtics",
-      "source": "antaranews.com",
-      "published": "20261228T154500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Klasemen : Dewa United juara paruh musim , Persija peringkat kedua",
-      "url": "https://www.antaranews.com/berita/5940416/klasemen-dewa-united-juara-paruh-musim-persija-peringkat-kedua",
-      "source": "antaranews.com",
-      "published": "20261228T154500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Bosan dengan Pilihan yang Itu - itu Aja ? Ini 4 Tips Berburu Warung Makan Terdekat",
-      "url": "https://www.viva.co.id/gaya-hidup/1953717-bosan-dengan-pilihan-yang-itu-itu-aja-ini-4-tips-berburu-warung-makan-terdekat",
-      "source": "viva.co.id",
-      "published": "20261228T154500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Samsung Galaxy A38 muncul di Geekbench , ungkap opsi RAM 8 GB",
-      "url": "https://www.antaranews.com/berita/5940428/samsung-galaxy-a38-muncul-di-geekbench-ungkap-opsi-ram-8-gb",
-      "source": "antaranews.com",
-      "published": "20261228T154500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Duh ! Sampah Tutup Botol Plastik dari Indonesia Mencemari Garis Pantai Australia",
-      "url": "https://www.jpnn.com/news/duh-sampah-tutup-botol-plastik-dari-indonesia-mencemari-garis-pantai-australia",
-      "source": "jpnn.com",
-      "published": "20261228T154500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Eks Sesdirjen Kementerian PU didakwa rugikan negara Rp21 , 64 miliar",
-      "url": "https://www.antaranews.com/berita/5940437/eks-sesdirjen-kementerian-pu-didakwa-rugikan-negara-rp2164-miliar",
-      "source": "antaranews.com",
-      "published": "20261228T154500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Pembayaran Dam Haji 2027 Capai 61 , 9 Persen , Kemenhaj Beri Kebebasan Jemaah Memilih",
-      "url": "https://www.jpnn.com/news/pembayaran-dam-haji-2027-capai-619-persen-kemenhaj-beri-kebebasan-jemaah-memilih",
-      "source": "jpnn.com",
-      "published": "20261228T154500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Lewat Enigma Scholarship , Cote dAzur Dukung Pengembangan Diri Bagi Perempuan",
-      "url": "https://www.jpnn.com/news/lewat-enigma-scholarship-cote-dazur-dukung-pengembangan-diri-bagi-perempuan",
-      "source": "jpnn.com",
-      "published": "20261228T154500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Timberwolves dan Nuggets kembali panaskan persaingan di NBA",
-      "url": "https://www.antaranews.com/berita/5940431/timberwolves-dan-nuggets-kembali-panaskan-persaingan-di-nba",
-      "source": "antaranews.com",
-      "published": "20261228T154500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Puluhan kendaraan terjaring operasi parkir liar di kawasan Season City",
-      "url": "https://www.antaranews.com/berita/5940446/puluhan-kendaraan-terjaring-operasi-parkir-liar-di-kawasan-season-city",
-      "source": "antaranews.com",
-      "published": "20261228T154500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Satgas PKH Siapkan Langkah Baru pada 2027 , Penguasaan Hutan Ilegal Jadi Sasaran",
-      "url": "https://www.viva.co.id/berita/nasional/1953720-satgas-pkh-siapkan-langkah-baru-pada-2027-penguasaan-hutan-ilegal-jadi-sasaran",
-      "source": "viva.co.id",
-      "published": "20261228T154500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Pemkot Jakbar kebut pendaftaran Perlinsos , kejar target 835 . 101 KK",
-      "url": "https://www.antaranews.com/berita/5940440/pemkot-jakbar-kebut-pendaftaran-perlinsos-kejar-target-835101-kk",
-      "source": "antaranews.com",
-      "published": "20261228T154500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Bawaslu : Kerawanan Pemilu 2029 mulai terasa sejak 2026",
-      "url": "https://www.antaranews.com/berita/5940452/bawaslu-kerawanan-pemilu-2029-mulai-terasa-sejak-2026",
-      "source": "antaranews.com",
-      "published": "20261228T154500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Powerbank Terbakar di Pesawat , APJAPI Ingatkan Penumpang Patuhi Aturan",
-      "url": "https://koran-jakarta.com/2026-12-28/powerbank-terbakar-di-pesawat-apjapi-ingatkan-penumpang-patuhi-aturan",
+      "title": "Harga Emas Galeri24 , Antam ,  dan UBS di Pegadaian Masih Stabil pada Selasa ( 29 / 12 )",
+      "url": "https://koran-jakarta.com/2026-12-29/harga-emas-galeri24-antamdan-ubs-di-pegadaian-masih-stabil-pada-selasa-2912",
       "source": "koran-jakarta.com",
-      "published": "20261228T153000Z",
+      "published": "20261229T011500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Pusaran Bisnis Narkoba Keluarga Ledi di Air Itam",
-      "url": "https://www.liputan6.com/regional/read/8361362/pusaran-bisnis-narkoba-keluarga-ledi-di-air-itam",
-      "source": "liputan6.com",
-      "published": "20261228T153000Z",
+      "title": "LDII Keberatan atas Keputusan MUI , Minta Tabayyun Tanpa Prasangka",
+      "url": "https://joglosemar.co/ldii-keberatan-keputusan-mui-minta-tabayyun/",
+      "source": "joglosemar.co",
+      "published": "20261229T011500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Kebakaran di Karet Tengsin Hanguskan 100 Rumah , Api Diduga dari Puntung Rokok",
-      "url": "https://daerah.sindonews.com/read/1788081/6/kebakaran-di-karet-tengsin-hanguskan-100-rumah-api-diduga-dari-puntung-rokok-1798467151",
-      "source": "daerah.sindonews.com",
-      "published": "20261228T153000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Imigrasi Tegal Layani 19 . 427 Permohonan Paspor , Deportasi 70 WNA Sepanjang 2026",
-      "url": "https://jogja.viva.co.id/pantura-raya/13791-imigrasi-tegal-layani-19427-permohonan-paspor-deportasi-70-wna-sepanjang-2026",
-      "source": "jogja.viva.co.id",
-      "published": "20261228T153000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Pemerintah Terus Perkuat Pengamanan Aset Negara di Sektor Perkebunan Nasional , Simak Strateginya",
-      "url": "https://www.viva.co.id/bisnis/1953659-pemerintah-terus-perkuat-pengamanan-aset-negara-di-sektor-perkebunan-nasional-simak-strateginya",
-      "source": "viva.co.id",
-      "published": "20261228T153000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Enam Korban Bongkar Jejak Terdakwa Pembunuhan Silva",
-      "url": "https://www.liputan6.com/regional/read/8361364/enam-korban-bongkar-jejak-terdakwa-pembunuhan-silva",
-      "source": "liputan6.com",
-      "published": "20261228T153000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Pasokan BBM hingga Listrik Aman Selama Natal , Pemerintah Perkuat Kesiapan Energi Tahun Baru 2027",
-      "url": "https://www.liputan6.com/bisnis/read/8361368/pasokan-bbm-hingga-listrik-aman-selama-natal-pemerintah-perkuat-kesiapan-energi-tahun-baru-2027",
-      "source": "liputan6.com",
-      "published": "20261228T153000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Alasan PN Surabaya Bolehkan Dasco dan Raffi Ikuti Sidang Silva",
-      "url": "https://www.liputan6.com/regional/read/8361366/alasan-pn-surabaya-bolehkan-dasco-dan-raffi-ikuti-sidang-silva",
-      "source": "liputan6.com",
-      "published": "20261228T153000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Tingkatkan Kepercayaan Publik , Kapolda Metro Jaya Dorong Kebijakan Berbasis Riset",
-      "url": "https://koran-jakarta.com/2026-12-28/tingkatkan-kepercayaan-publik-kapolda-metro-jaya-dorong-kebijakan-berbasis-riset",
+      "title": "BMKG Prakirakan Cuaca di Sebagian Besar Wilayah Indonesia Hujan Ringan pada Selasa",
+      "url": "https://koran-jakarta.com/2026-12-29/bmkg-prakirakan-cuaca-di-sebagian-besar-wilayah-indonesia-hujan-ringan-pada-selasa",
       "source": "koran-jakarta.com",
-      "published": "20261228T153000Z",
+      "published": "20261229T011500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Terbang dari Ambon , Suster Cisilia : Karya Romo Lambert Akan Abadi",
-      "url": "https://koran-jakarta.com/2026-12-28/terbang-dari-ambon-suster-cisilia-karya-romo-lambert-akan-abadi",
+      "title": "Kaleidoskop 2026 : Wellness Tourism dan Konser Musik Warnai Tren Wisata Indonesia : Okezone Women",
+      "url": "https://women.okezone.com/read/2026/12/28/25/3262512/kaleidoskop-2026-wellness-tourism-dan-konser-musik-warnai-tren-pariwisata-tahun-ini",
+      "source": "women.okezone.com",
+      "published": "20261229T011500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Bukan Cerah Merata ! BMKG Ramal Sebagian Besar Wilayah Indonesia Diguyur Hujan Selasa",
+      "url": "https://koran-jakarta.com/2026-12-29/bukan-cerah-merata-bmkg-ramal-sebagian-besar-wilayah-indonesia-diguyur-hujan-selasa",
       "source": "koran-jakarta.com",
-      "published": "20261228T153000Z",
+      "published": "20261229T011500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Narkoba Etomidate Rp 1 , 7 Miliar Nyaris Beredar di Malam Tahun Baru",
-      "url": "https://www.liputan6.com/regional/read/8361371/narkoba-etomidate-rp-17-miliar-nyaris-beredar-di-malam-tahun-baru",
-      "source": "liputan6.com",
-      "published": "20261228T153000Z",
+      "title": "SIM Keliling Jakarta Selasa Hadir di 5 Lokasi , Cek Jadwal dan Tempat Perpanjangan SIM Sebelum Berangkat",
+      "url": "https://koran-jakarta.com/2026-12-29/sim-keliling-jakarta-selasa-hadir-di-5-lokasi-cek-jadwal-dan-tempat-perpanjangan-sim-sebelum-berangkat",
+      "source": "koran-jakarta.com",
+      "published": "20261229T011500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Rezeki Konser BTS , Travel Jogja Berangkatkan 9 Bus hingga Tolak Peserta",
-      "url": "https://www.liputan6.com/bisnis/read/8360788/rezeki-konser-bts-travel-jogja-berangkatkan-9-bus-hingga-tolak-peserta",
-      "source": "liputan6.com",
-      "published": "20261228T153000Z",
+      "title": "Seni Makrame , Kerajinan Menyimpul Tali Tanpa Mesin",
+      "url": "https://joglosemar.co/seni-makrame-kerajinan-menyimpul-tali/",
+      "source": "joglosemar.co",
+      "published": "20261229T011500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Adegan Intim Song Hye Kyo di Drama Terbaru dengan Gong Yoo Jadi Sorotan",
-      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1953626-adegan-intim-song-hye-kyo-di-drama-terbaru-dengan-gong-yoo-jadi-sorotan",
-      "source": "viva.co.id",
-      "published": "20261228T153000Z",
+      "title": "Selasa Pagi Ini Harga Emas di Galeri24 , Antam dan UBS Masih Stabil",
+      "url": "https://koran-jakarta.com/2026-12-29/selasa-pagi-ini-harga-emas-di-galeri24-antam-dan-ubs-masih-stabil",
+      "source": "koran-jakarta.com",
+      "published": "20261229T011500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "LRT Proklamasi dan Matraman Beroperasi , Tarif Tetap Rp5 . 000",
+      "url": "https://joglosemar.co/stasiun-lrt-proklamasi-matraman-beroperasi/",
+      "source": "joglosemar.co",
+      "published": "20261229T011500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Indonesia Andalkan Pemain Pelapis di Kejuaraan Beregu Asia 2027 , Strategi Berani Atau Justru Berisiko ?",
+      "url": "https://koran-jakarta.com/2026-12-29/indonesia-andalkan-pemain-pelapis-di-kejuaraan-beregu-asia-2027-strategi-berani-atau-justru-berisiko",
+      "source": "koran-jakarta.com",
+      "published": "20261229T011500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Harga Cabai Rawit Tembus Rp108 . 250 per Kg ! PIHPS Ungkap Harga Telur Ayam dan Pangan Terbaru",
+      "url": "https://koran-jakarta.com/2026-12-29/harga-cabai-rawit-tembus-rp108250-per-kg-pihps-ungkap-harga-telur-ayam-dan-pangan-terbaru",
+      "source": "koran-jakarta.com",
+      "published": "20261229T011500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "3 Polisi di Akpol Diduga Langgar Etik terkait Penyalahgunaan Narkoba Etomidate",
+      "url": "https://nasional.sindonews.com/read/1788111/13/3-polisi-di-akpol-diduga-langgar-etik-terkait-penyalahgunaan-narkoba-etomidate-1798499548",
+      "source": "nasional.sindonews.com",
+      "published": "20261229T010000Z",
       "language": "Indonesian"
     }
   ]

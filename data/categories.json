@@ -1,10 +1,32 @@
 {
-  "updated_at": "2026-12-28T19:58:29.180123+00:00",
+  "updated_at": "2026-12-29T02:55:02.515782+00:00",
   "categories": {
     "Politik": [],
     "Ekonomi": [],
     "Teknologi": [],
     "Olahraga": [],
-    "Entertainment": []
+    "Entertainment": [
+      {
+        "title": "3 Fakta Menarik Film Robin Hood di Vidio , Dibintangi Russell Crowe",
+        "url": "https://www.merdeka.com/artis/read/8361300/3-fakta-menarik-film-robin-hood-di-vidio-dibintangi-russell-crowe",
+        "source": "merdeka.com",
+        "published": "20261228T150000Z",
+        "category": "Entertainment"
+      },
+      {
+        "title": "Adegan Durga Puja Dipotong , Protes Film King Berlanjut",
+        "url": "https://joglosemar.co/film-king-shah-rukh-khan-adegan-durga-puja-dipotong/",
+        "source": "joglosemar.co",
+        "published": "20261228T123000Z",
+        "category": "Entertainment"
+      },
+      {
+        "title": "Film Drama Di Ujung Jalan Hadirkan Kisah Cinta Tragis Salsabila Zahra dan Ardiansyah",
+        "url": "https://lampost.co/hiburan/film-drama-di-ujung-jalan-hadirkan-kisah-cinta-tragis-salsabila-zahra-dan-ardiansyah/",
+        "source": "lampost.co",
+        "published": "20261228T120000Z",
+        "category": "Entertainment"
+      }
+    ]
   }
 }
