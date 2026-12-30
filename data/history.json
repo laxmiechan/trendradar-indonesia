@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-23T17:51:43.781002+00:00",
-      "trends_updated_at": "2026-12-23T17:49:06.901932+00:00",
-      "total_trends": 10,
-      "news_count": 100,
-      "topics": [
-        {
-          "title": "galatasaray vs muş 1984 muşspor",
-          "traffic": "500+"
-        },
-        {
-          "title": "joão félix",
-          "traffic": "100+"
-        },
-        {
-          "title": "mohamed simakan",
-          "traffic": "200+"
-        },
-        {
-          "title": "edouard mendy",
-          "traffic": "100+"
-        },
-        {
-          "title": "ayr united",
-          "traffic": "100+"
-        },
-        {
-          "title": "florence pugh",
-          "traffic": "100+"
-        },
-        {
-          "title": "ancol gratis",
-          "traffic": "1000+"
-        },
-        {
-          "title": "el zamalek",
-          "traffic": "100+"
-        },
-        {
-          "title": "ângelo gabriel",
-          "traffic": "500+"
-        },
-        {
-          "title": "rakan khalid al-ghamdi",
-          "traffic": "1000+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-23T22:48:50.845120+00:00",
       "trends_updated_at": "2026-12-23T22:47:24.010883+00:00",
       "total_trends": 10,
@@ -1342,6 +1294,54 @@
         {
           "title": "kementerian haji dan umrah republik indonesia",
           "traffic": "500+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-30T21:12:58.737278+00:00",
+      "trends_updated_at": "2026-12-30T21:11:34.032457+00:00",
+      "total_trends": 10,
+      "news_count": 41,
+      "topics": [
+        {
+          "title": "aston villa",
+          "traffic": "500+"
+        },
+        {
+          "title": "mu hari ini",
+          "traffic": "100+"
+        },
+        {
+          "title": "man united",
+          "traffic": "100+"
+        },
+        {
+          "title": "calvin bassey",
+          "traffic": "200+"
+        },
+        {
+          "title": "premier league",
+          "traffic": "5000+"
+        },
+        {
+          "title": "liga inggris",
+          "traffic": "20000+"
+        },
+        {
+          "title": "rangers",
+          "traffic": "500+"
+        },
+        {
+          "title": "pl",
+          "traffic": "100+"
+        },
+        {
+          "title": "marcus rashford",
+          "traffic": "500+"
+        },
+        {
+          "title": "jadwal liga inggris",
+          "traffic": "2000+"
         }
       ]
     }
