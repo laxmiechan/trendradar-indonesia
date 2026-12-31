@@ -1,10 +1,25 @@
 {
-  "updated_at": "2026-12-30T15:01:48.182534+00:00",
+  "updated_at": "2026-12-31T09:14:37.530730+00:00",
   "categories": {
     "Politik": [],
     "Ekonomi": [],
     "Teknologi": [],
-    "Olahraga": [],
+    "Olahraga": [
+      {
+        "title": "Kisah Cinta Mitzi Abigail dengan Anthony Ginting , Bintang Bulu Tangkis Indonesia yang Resmi Keluar Pelatnas PBSI : Okezone Women",
+        "url": "https://women.okezone.com/read/2026/12/30/612/3262881/kisah-cinta-mitzi-abigail-dengan-anthony-ginting-bintang-bulu-tangkis-indonesia-yang-resmi-keluar-pelatnas",
+        "source": "women.okezone.com",
+        "published": "20261230T153000Z",
+        "category": "Olahraga"
+      },
+      {
+        "title": "Jepang & Indonesia , Adaptasi Sistem Skor 15 Poin Badminton",
+        "url": "https://sumutpos.co/olahraga/30/12/2026/jepang-indonesia-adaptasi-sistem-skor-15-poin-badminton/",
+        "source": "sumutpos.co",
+        "published": "20261230T101500Z",
+        "category": "Olahraga"
+      }
+    ],
     "Entertainment": [
       {
         "title": "3 Fakta Menarik Film Robin Hood di Vidio , Dibintangi Russell Crowe",

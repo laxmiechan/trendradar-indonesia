@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-24T03:09:30.622753+00:00",
-      "trends_updated_at": "2026-12-24T03:06:45.920042+00:00",
-      "total_trends": 10,
-      "news_count": 37,
-      "topics": [
-        {
-          "title": "suns vs pacers",
-          "traffic": "100+"
-        },
-        {
-          "title": "celtics vs trail blazers",
-          "traffic": "100+"
-        },
-        {
-          "title": "mypertamina",
-          "traffic": "500+"
-        },
-        {
-          "title": "lakers vs nuggets",
-          "traffic": "200+"
-        },
-        {
-          "title": "pt. taspen",
-          "traffic": "100+"
-        },
-        {
-          "title": "ucapan selamat natal dan tahun baru 2027",
-          "traffic": "100+"
-        },
-        {
-          "title": "harga emas perhiasan hari ini",
-          "traffic": "100+"
-        },
-        {
-          "title": "alexander isak",
-          "traffic": "100+"
-        },
-        {
-          "title": "pelicans vs thunder",
-          "traffic": "100+"
-        },
-        {
-          "title": "presiden prancis",
-          "traffic": "200+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-24T10:10:04.203515+00:00",
       "trends_updated_at": "2026-12-24T10:07:57.553036+00:00",
       "total_trends": 10,
@@ -1342,6 +1294,54 @@
         {
           "title": "pistons vs pelicans",
           "traffic": "200+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-31T09:14:37.577898+00:00",
+      "trends_updated_at": "2026-12-31T09:13:12.911404+00:00",
+      "total_trends": 10,
+      "news_count": 98,
+      "topics": [
+        {
+          "title": "liga australia",
+          "traffic": "200+"
+        },
+        {
+          "title": "ketua kpk",
+          "traffic": "100+"
+        },
+        {
+          "title": "kevin de bruyne",
+          "traffic": "100+"
+        },
+        {
+          "title": "susunan direksi pln",
+          "traffic": "2000+"
+        },
+        {
+          "title": "cc mariners vs melbourne city",
+          "traffic": "2000+"
+        },
+        {
+          "title": "al ettifaq",
+          "traffic": "100+"
+        },
+        {
+          "title": "kepolisian daerah jawa timur",
+          "traffic": "200+"
+        },
+        {
+          "title": "bca sekuritas",
+          "traffic": "2000+"
+        },
+        {
+          "title": "bssr saham",
+          "traffic": "500+"
+        },
+        {
+          "title": "fireworks",
+          "traffic": "100+"
         }
       ]
     }
