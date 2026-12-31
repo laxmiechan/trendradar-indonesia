@@ -1,220 +1,226 @@
 {
-  "updated_at": "2026-12-31T17:27:49.319519+00:00",
+  "updated_at": "2026-12-31T22:48:30.202290+00:00",
   "total_trends": 10,
   "trends": [
     {
-      "title": "new year's day",
-      "published": "Thu, 31 Dec 2026 09:10:00 -0800",
+      "title": "kebangkrutan",
+      "published": "Thu, 31 Dec 2026 14:10:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Krisis Makin Parah, 790 Restoran Bangkrut sepanjang 2026",
+          "url": "https://www.cnbcindonesia.com/news/20261231094658-4-798675/krisis-makin-parah-790-restoran-bangkrut-sepanjang-2026",
+          "source": "CNBC Indonesia"
+        },
+        {
+          "title": "Gelombang kebangkrutan restoran AS diperkirakan berlanjut pada 2027",
+          "url": "https://www.idnfinancials.com/id/news/73993/gelombang-kebangkrutan-restoran-as-diperkirakan-berlanjut-pada-2027",
+          "source": "IDNFinancials"
+        },
+        {
+          "title": "Kebangkrutan Restoran AS Tembus Rekor dengan 790 Pengajuan",
+          "url": "https://www.limapagi.id/kebangkrutan-restoran-as-rekor",
+          "source": "Limapagi"
+        }
+      ]
+    },
+    {
+      "title": "andoni iraola",
+      "published": "Thu, 31 Dec 2026 14:10:00 -0800",
+      "traffic": "500+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Federico Chiesa provides 'energy' for Liverpool's historic comeback win at Villa",
+          "url": "https://www.espn.com/soccer/story/_/id/50924166/liverpool-aston-villa-federico-chiesa-andoni-iraola",
+          "source": "ESPN"
+        },
+        {
+          "title": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game",
+          "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Premier League reaction LIVE: Arsenal, Liverpool, Man Utd, Chelsea, Brentford & Bournemouth win",
+          "url": "https://www.bbc.com/sport/football/live/c98rrkr4p24xt",
+          "source": "BBC"
+        }
+      ]
+    },
+    {
+      "title": "pacers vs magic",
+      "published": "Thu, 31 Dec 2026 14:00:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Magic Face Pacers Amid Major Injury Concerns in Indianapolis",
+          "url": "https://www.limapagi.id/en/magic-pacers-injury-concerns-indianapolis",
+          "source": "Limapagi"
+        },
+        {
+          "title": "『𝑳𝑰𝑽𝑬 𝑻𝑽』Orlando vs Indiana — Streaming Details",
+          "url": "https://www.tallahatchienews.ms/node/509606",
+          "source": "tallahatchienews.ms"
+        },
+        {
+          "title": "Magic Pacers Basketball",
+          "url": "https://www.idahostatejournal.com/sports/national/magic-pacers-basketball/image_8f554fc7-de54-5b33-bf73-688454685d38.html",
+          "source": "Idaho State Journal"
+        }
+      ]
+    },
+    {
+      "title": "timberwolves vs nuggets",
+      "published": "Thu, 31 Dec 2026 13:30:00 -0800",
+      "traffic": "500+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Denver Nuggets vs Minnesota Timberwolves Prediction, Picks & Odds | NBA Thursday",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/denver-nuggets-vs-minnesota-timberwolves-prediction-odds-6020055/",
+          "source": "Sportsgambler"
+        },
+        {
+          "title": "Miami Hurricane vs. Pittsburgh Pant: free picks & statistics 01/02/2027",
+          "url": "https://basketball.realgm.com/betting/picks/miami-hurricanes-vs-pittsburgh-panthers-prediction-01-02-2027/",
+          "source": "RealGM"
+        },
+        {
+          "title": "Timberwolves’ Chris Finch drops truth bomb on developing rivalry ‘by nature’ with Nuggets",
+          "url": "https://sports.yahoo.com/nba/articles/timberwolves-chris-finch-drops-truth-220858052.html",
+          "source": "Yahoo Sports"
+        }
+      ]
+    },
+    {
+      "title": "cavaliers vs clippers",
+      "published": "Thu, 31 Dec 2026 13:30:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "[#!LIVESTREAMs!]™Clippers vs Cavaliers Live FREE NBA Match In 31 December 2026",
+          "url": "https://steady.page/en/allsportsnetwork/posts/f63272fe-db09-4d50-9260-18b9b8cad207",
+          "source": "Steady"
+        },
+        {
+          "title": "Donovan Mitchell helps Cavs spoil Darius Garland’s Cleveland return in 135-123 win over Clippers",
+          "url": "https://www.cleveland.com/cavs/2026/12/donovan-mitchell-helps-cavs-spoil-darius-garlands-cleveland-return-in-135-123-win-over-clippers.html",
+          "source": "Cleveland.com"
+        },
+        {
+          "title": "Clippers Cavaliers Basketball",
+          "url": "https://www.couriernews.com/sports/clippers-cavaliers-basketball/image_762a52a5-5da9-5eb6-a104-f63932f82588.html",
+          "source": "couriernews.com"
+        }
+      ]
+    },
+    {
+      "title": "slot",
+      "published": "Thu, 31 Dec 2026 13:20:00 -0800",
+      "traffic": "500+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Viral Pria Berpakaian Loreng TNI Diduga Main Slot Judi Online di Minimarket Cileungsi Bogor",
+          "url": "https://wow.tribunnews.com/news/423822/viral-pria-berpakaian-loreng-tni-diduga-main-slot-judi-online-di-minimarket-cileungsi-bogor",
+          "source": "TribunWow.com"
+        }
+      ]
+    },
+    {
+      "title": "3",
+      "published": "Thu, 31 Dec 2026 12:50:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "New Year's Eve fireworks canceled in Fort Pierce due to Amendment 3 concerns",
+          "url": "https://www.wpbf.com/article/fort-pierce-new-years-fireworks-canceled-amendment-3/74824692",
+          "source": "WPBF"
+        },
+        {
+          "title": "No Fort Pierce Fireworks This New Year's Eve",
+          "url": "https://www.wptv.com/news/local-news/our-community/fort-pierce/no-fort-pierce-fireworks-this-new-years-eve",
+          "source": "WPTV"
+        },
+        {
+          "title": "Fireworks celebration fizzles, apparent victim of Amendment 3",
+          "url": "https://www.hometownnewstc.com/news/st_lucie/fireworks-celebration-fizzles-apparent-victim-of-amendment-3/article_29fee91d-a550-5fc3-a866-096b28d665a4.html",
+          "source": "Hometown News Treasure Coast"
+        }
+      ]
+    },
+    {
+      "title": "persipura",
+      "published": "Thu, 31 Dec 2026 11:10:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Persipura Rekrut Aldo Claudio dan Evaluasi Skuad Paruh Musim",
+          "url": "https://bsinews.id/persipura-rekrut-aldo-claudio",
+          "source": "bsinews.id"
+        },
+        {
+          "title": "Owen Rahadiyan Bicara Pergerakan Persipura Jayapura di Bursa Transfer",
+          "url": "https://www.jawapos.com/sepak-bola-indonesia/2612290220/owen-rahadiyan-bicara-pergerakan-persipura-jayapura-di-bursa-transfer?page=all",
+          "source": "Jawa Pos"
+        },
+        {
+          "title": "Tinggalkan Barito Putera, Renan Alves Disorot Persipura, Jadi Buruan PSS Sleman Hingga Semen Padang",
+          "url": "https://banjarmasin.tribunnews.com/superball/1389171/tinggalkan-barito-putera-renan-alves-disorot-persipura-jadi-buruan-pss-sleman-hingga-semen-padang?page=3",
+          "source": "Tribunnews.com"
+        }
+      ]
+    },
+    {
+      "title": "al ittihad",
+      "published": "Thu, 31 Dec 2026 10:50:00 -0800",
       "traffic": "1000+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "What's open and closed on New Year's Eve and New Year's Day 2027 in CT",
-          "url": "https://www.ctinsider.com/news/article/new-years-eve-whats-open-closed-ct-2027-22599571.php",
-          "source": "CT Insider"
+          "title": "Video: Dengan Jersey Khusus, Hamdallah Ungkap Alasan Tak Rayakan Status Top Skor Sepanjang Masa",
+          "url": "https://www.goal.com/id/berita/video-dengan-jersey-khusus-hamdallah-ungkap-alasan-tak-rayakan-status-top-skor-sepanjang-masa/blte2f0712dad582d66",
+          "source": "Goal.com"
         },
         {
-          "title": "Connecticut Sets New Year Holiday Hours for Businesses and Services",
-          "url": "https://beritajejaring.co.id/en/connecticut-new-year-holiday-hours",
-          "source": "BeritaJejaring.co.id"
+          "title": "Prediksi Al-Ittihad vs Al-Taawoun, Head to Head Statistik Liga Arab Saudi",
+          "url": "https://jambi.tribunnews.com/superball/1214516/prediksi-al-ittihad-vs-al-taawoun-head-to-head-statistik-liga-arab-saudi",
+          "source": "Tribunjambi.com"
         },
         {
-          "title": "Are Big Y, Stew Leonard's open on New Year's Day in CT?",
-          "url": "https://www.norwichbulletin.com/story/grocery/stores/2026/12/31/connecticut-grocery-store-hours-for-new-years-eve-2026-new-years-day-2027/93426698007/",
-          "source": "Norwich Bulletin"
+          "title": "Richard Ríos Merasa Tidak Nyaman di Pergelangan Kaki, Al Ittihad Akan Memeriksanya",
+          "url": "https://www.tufutbolero.com/id/berita/richard-rios-merasa-tidak-nyaman-di-pergelangan-kaki-al-a7afe7",
+          "source": "Tu Futbolero"
         }
       ]
     },
     {
-      "title": "kapan puasa 2027",
-      "published": "Thu, 31 Dec 2026 09:10:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Jadwal Puasa Ayyamul Bidh Januari 2027, Lengkap dengan Niat dan Keutamaannya",
-          "url": "https://www.rumahzakat.org/jadwal-puasa-ayyamul-bidh-januari-2027/",
-          "source": "Rumah Zakat"
-        },
-        {
-          "title": "Kapan Awal Bulan Syaban 1448 H? Cek Kalender Hijriah Januari 2027",
-          "url": "https://www.detik.com/jatim/budaya/d-8819742/kapan-awal-bulan-syaban-1448-h-cek-kalender-hijriah-januari-2027",
-          "source": "detikcom"
-        },
-        {
-          "title": "Kapan Malam Nisfu Syaban 2027? Cek Kalender Lengkap Bulan Syaban 1448 H Versi Kemenag dan KHGT",
-          "url": "https://bangka.tribunnews.com/news/1707542/kapan-malam-nisfu-syaban-2027-cek-kalender-lengkap-bulan-syaban-1448-h-versi-kemenag-dan-khgt",
-          "source": "Bangkapos.com"
-        }
-      ]
-    },
-    {
-      "title": "winter",
-      "published": "Thu, 31 Dec 2026 09:10:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Live updates: Worst of Southern California storm still ahead",
-          "url": "https://ktla.com/weather/southern-california-storm-updates/",
-          "source": "KTLA"
-        },
-        {
-          "title": "Dangerous storm arrives in SoCal, triggering road closures, flash flood warnings",
-          "url": "https://www.latimes.com/california/story/2026-12-31/socal-new-years-storm",
-          "source": "Los Angeles Times"
-        },
-        {
-          "title": "A Month’s Rain in a Few Days: What to Know About California’s Storm",
-          "url": "https://www.nytimes.com/2026/12/31/climate/california-storm-sierra-snow.html",
-          "source": "The New York Times"
-        }
-      ]
-    },
-    {
-      "title": "tahun berapa ini",
-      "published": "Thu, 31 Dec 2026 09:00:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Umat Muslim Dapat Menunaikan Salat Taubat pada Malam Tahun Baru 2027",
-          "url": "https://beritajejaring.co.id/salat-taubat-malam-tahun-baru",
-          "source": "BeritaJejaring.co.id"
-        },
-        {
-          "title": "Sholat Malam Tahun Baru 2027 Mulai Jam Berapa? Ini Jadwal dan Bacaan Niatnya",
-          "url": "https://sumsel.tribunnews.com/lifestyle/1040241/sholat-malam-tahun-baru-2027-mulai-jam-berapa-ini-jadwal-dan-bacaan-niatnya",
-          "source": "Tribunsumsel.com"
-        },
-        {
-          "title": "Cerita Warga Luar DKI Ramaikan Bundaran HI Rayakan Malam Tahun Baru",
-          "url": "https://www.cnnindonesia.com/nasional/20261231215841-20-1445072/cerita-warga-luar-dki-ramaikan-bundaran-hi-rayakan-malam-tahun-baru",
-          "source": "CNN Indonesia"
-        }
-      ]
-    },
-    {
-      "title": "detik",
-      "published": "Thu, 31 Dec 2026 09:00:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Lautan Manusia Kepung Pasar Asemka, Ramai-Ramai Buru Kembang Api",
-          "url": "https://www.cnbcindonesia.com/news/20261231161414-7-798884/lautan-manusia-kepung-pasar-asemka-ramai-ramai-buru-kembang-api",
-          "source": "CNBC Indonesia"
-        },
-        {
-          "title": "Cerita Pedagang Terompet Asemka Raup Cuan dari Konser BTS hingga Tahun Baru - kumparan.com",
-          "url": "https://kumparan.com/kumparannews/cerita-pedagang-terompet-asemka-raup-cuan-dari-konser-bts-hingga-tahun-baru-28s6lpbaYt7",
-          "source": "Kumparan.com"
-        },
-        {
-          "title": "Penjualan Kembang Api di Surabaya Turun, Pedagang Keluhkan Pasokan Terbatas",
-          "url": "https://surabaya.kompas.com/read/2026/12/31/061613178/penjualan-kembang-api-di-surabaya-turun-pedagang-keluhkan-pasokan-terbatas",
-          "source": "Kompas.com"
-        }
-      ]
-    },
-    {
-      "title": "count down",
-      "published": "Thu, 31 Dec 2026 09:00:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Will Netflix have a 2027 New Year’s Eve countdown? Free NYE countdowns for kids",
-          "url": "https://decider.com/2026/12/31/netflix-new-years-eve-countdown-kids-2027-free-nye-countdown-kids-youtube/",
-          "source": "Decider"
-        },
-        {
-          "title": "『𝙇𝙄𝙑𝙀』New Year's Eve Fireworks — December 31",
-          "url": "https://steady.page/en/new-year-s-eve-online-2/posts/caa24454-477a-4b65-9516-8cc4a9e0d019",
-          "source": "Steady"
-        },
-        {
-          "title": "Ryan Seacrest and Rita Ora on ‘Dick Clark’s New Year’s Rockin’ Eve’s’ Disney+ Expansion, Competing Broadcasts and “Big Global Plans” for Show’s Future",
-          "url": "https://www.imdb.com/news/ni66173048/?ref_=nwc_art_perm",
-          "source": "IMDb"
-        }
-      ]
-    },
-    {
-      "title": "hari ini",
-      "published": "Thu, 31 Dec 2026 08:50:00 -0800",
+      "title": "jj gabriel",
+      "published": "Thu, 31 Dec 2026 10:20:00 -0800",
       "traffic": "500+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Jadwal Sholat Palembang Sekitarnya Hari Ini 1 Januari 2027",
-          "url": "https://www.detik.com/sumbagsel/berita/d-8821136/jadwal-sholat-palembang-sekitarnya-hari-ini-1-januari-2027",
-          "source": "detikcom"
+          "title": "Official Statement: JJ Gabriel",
+          "url": "https://www.realmadrid.com/en-US/news/club/announcements/comunicado-oficial-jj-gabriel-31-12-2026",
+          "source": "Real Madrid CF | Web Oficial"
         },
         {
-          "title": "Kemenag Rilis Jadwal Salat Palembang dan Niat Lima Waktu",
-          "url": "https://peradaban.id/jadwal-salat-palembang-niat-lima-waktu",
-          "source": "Peradaban.id"
+          "title": "JJ Gabriel transfer: Real Madrid agree deal to sign 16-year-old from Manchester United",
+          "url": "https://www.bbc.com/sport/football/articles/cjy566g6ggvro",
+          "source": "BBC"
         },
         {
-          "title": "Jadwal Sholat Palembang Hari Ini Berdasarkan Astronomi",
-          "url": "https://infobanua.co.id/2026/12/28/jadwal-sholat-palembang-hari-ini-berdasarkan-astronomi/",
-          "source": "infobanua.co.id"
+          "title": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
+          "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
+          "source": "The Guardian"
         }
       ]
-    },
-    {
-      "title": "harga pertalite",
-      "published": "Thu, 31 Dec 2026 08:50:00 -0800",
-      "traffic": "500+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Pemerintah Soal Kenaikan Harga Pertalite: Geopolitik Tak Bisa Kita Kontrol",
-          "url": "https://finance.detik.com/energi/d-8821795/pemerintah-soal-kenaikan-harga-pertalite-geopolitik-tak-bisa-kita-kontrol",
-          "source": "detikFinance"
-        },
-        {
-          "title": "Video: Ekonom Ungkap Efek Kenaikan Minyak- Rupiah Melemah ke APBN 2026",
-          "url": "https://www.cnbcindonesia.com/news/20261231114639-8-798747/video-ekonom-ungkap-efek-kenaikan-minyak-rupiah-melemah-ke-apbn-2026",
-          "source": "CNBC Indonesia"
-        },
-        {
-          "title": "IESR Usulkan Reformasi Skema Subsidi Energi pada 2027, Ini Rinciannya",
-          "url": "https://industri.kontan.co.id/news/iesr-usulkan-reformasi-skema-subsidi-energi-pada-2027-ini-rinciannya",
-          "source": "kontan.co.id"
-        }
-      ]
-    },
-    {
-      "title": "new year countdown 2027",
-      "published": "Thu, 31 Dec 2026 08:50:00 -0800",
-      "traffic": "200+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Long Island villages host New Year's Eve ball drop events",
-          "url": "https://www.newsday.com/lifestyle/long-island-events/town-ball-drops-waw66z16",
-          "source": "Newsday"
-        },
-        {
-          "title": "Family-friendly New Year’s Eve celebrations planned across Long Island with early ball drops, fireworks and more",
-          "url": "https://www.newsbreak.com/news-12-1587832/5100056178208-family-friendly-new-year-s-eve-celebrations-planned-across-long-island-with-early-ball-drops-fireworks-and-more",
-          "source": "NewsBreak: Local News & Alerts"
-        },
-        {
-          "title": "Family-friendly New Year’s Eve celebrations planned across Long Island with early ball drops, fireworks and more",
-          "url": "https://westchester.news12.com/2026/12/30/family-friendly-new-years-eve-celebrations-planned-across-long-island-with-early-ball-drops-fireworks-and-more/3Kk01K6hXF0NusvKP2fHiy",
-          "source": "News12 | Westchester"
-        }
-      ]
-    },
-    {
-      "title": "mandok hata tahun baru",
-      "published": "Thu, 31 Dec 2026 08:50:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": []
     }
   ]
 }

@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-24T22:11:44.612696+00:00",
-      "trends_updated_at": "2026-12-24T22:09:12.781035+00:00",
-      "total_trends": 10,
-      "news_count": 46,
-      "topics": [
-        {
-          "title": "alejandro balde",
-          "traffic": "100+"
-        },
-        {
-          "title": "subuh jakarta",
-          "traffic": "1000+"
-        },
-        {
-          "title": "listyo sigit prabowo",
-          "traffic": "200+"
-        },
-        {
-          "title": "home",
-          "traffic": "100+"
-        },
-        {
-          "title": "donyell malen",
-          "traffic": "200+"
-        },
-        {
-          "title": "robinho",
-          "traffic": "200+"
-        },
-        {
-          "title": "liga utama inggris",
-          "traffic": "200+"
-        },
-        {
-          "title": "gleison bremer",
-          "traffic": "200+"
-        },
-        {
-          "title": "beşiktaş vs eskişehirspor",
-          "traffic": "2000+"
-        },
-        {
-          "title": "al kuwait sc",
-          "traffic": "200+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-25T02:46:26.626466+00:00",
       "trends_updated_at": "2026-12-25T02:44:04.056945+00:00",
       "total_trends": 10,
@@ -1294,6 +1246,54 @@
         {
           "title": "mandok hata tahun baru",
           "traffic": "100+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-31T22:50:05.803852+00:00",
+      "trends_updated_at": "2026-12-31T22:48:30.202290+00:00",
+      "total_trends": 10,
+      "news_count": 32,
+      "topics": [
+        {
+          "title": "kebangkrutan",
+          "traffic": "200+"
+        },
+        {
+          "title": "andoni iraola",
+          "traffic": "500+"
+        },
+        {
+          "title": "pacers vs magic",
+          "traffic": "100+"
+        },
+        {
+          "title": "timberwolves vs nuggets",
+          "traffic": "500+"
+        },
+        {
+          "title": "cavaliers vs clippers",
+          "traffic": "100+"
+        },
+        {
+          "title": "slot",
+          "traffic": "500+"
+        },
+        {
+          "title": "3",
+          "traffic": "100+"
+        },
+        {
+          "title": "persipura",
+          "traffic": "100+"
+        },
+        {
+          "title": "al ittihad",
+          "traffic": "1000+"
+        },
+        {
+          "title": "jj gabriel",
+          "traffic": "500+"
         }
       ]
     }

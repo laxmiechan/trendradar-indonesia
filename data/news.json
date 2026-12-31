@@ -1,708 +1,232 @@
 {
-  "updated_at": "2026-12-31T17:27:49.384880+00:00",
-  "fetched_at": "2026-12-31T17:27:49.384880+00:00",
-  "latest_seen_at": "2026-12-31T17:00:00+00:00",
-  "search_window_hours": 24,
-  "total_news": 100,
+  "updated_at": "2026-12-31T22:48:30.259868+00:00",
+  "fetched_at": "2026-12-31T22:48:30.259868+00:00",
+  "latest_seen_at": "2026-12-31T22:15:00+00:00",
+  "search_window_hours": 3,
+  "total_news": 32,
   "articles": [
     {
-      "title": "Cara Menghilangkan Pop - up AI yang Muncul di Google Docs",
-      "url": "https://joglosemar.co/matikan-pop-up-ai-google-docs/",
-      "source": "joglosemar.co",
-      "published": "20261231T170000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Mensesneg : Presiden Prabowo Tak Hadiri Perayaan Pergantian Tahun di Bundaran HI : Okezone News",
-      "url": "https://news.okezone.com/read/2026/12/31/337/3263126/mensesneg-presiden-prabowo-tak-hadiri-perayaan-pergantian-tahun-di-bundaran-hi",
-      "source": "news.okezone.com",
-      "published": "20261231T170000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Jepang , Korea Selatan , Korea Utara hingga Timor Leste Resmi Masuki Tahun Baru 2027 : Okezone News",
-      "url": "https://news.okezone.com/read/2026/12/31/18/3263141/jepang-korea-selatan-korea-utara-hingga-timor-leste-resmi-masuki-tahun-baru-2027",
-      "source": "news.okezone.com",
-      "published": "20261231T170000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Jelang Pergantian Tahun Baru 2027 , Doa Bersama Lintas Agama Digelar di Monas : Okezone News",
-      "url": "https://news.okezone.com/read/2026/12/31/338/3263148/jelang-pergantian-tahun-baru-2027-doa-bersama-lintas-agama-digelar-di-monas",
-      "source": "news.okezone.com",
-      "published": "20261231T170000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Dita Karang Dilamar Jun Curry Ahn di New Jersey",
-      "url": "https://joglosemar.co/dita-karang-dilamar-jun-curry-ahn-new-jersey/",
-      "source": "joglosemar.co",
-      "published": "20261231T170000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "10 Hal yang Sebaiknya Dilakukan saat Menyambut Tahun Baru , Jangan Hanya Sekadar Perayaan !",
-      "url": "https://www.viva.co.id/gaya-hidup/1954518-10-hal-yang-sebaiknya-dilakukan-saat-menyambut-tahun-baru-jangan-hanya-sekadar-perayaan",
-      "source": "viva.co.id",
-      "published": "20261231T170000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Natal Nasional 2026 Digelar 8 Januari di Istora Senayan",
-      "url": "https://joglosemar.co/natal-nasional-2026-8-januari-istora-senayan-552-titik/",
-      "source": "joglosemar.co",
-      "published": "20261231T170000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "KBRI Bucharest dorong perdagangan RI - Rumania tumbuh 152 persen",
-      "url": "https://www.antaranews.com/berita/5945435/kbri-bucharest-dorong-perdagangan-ri-rumania-tumbuh-152-persen",
-      "source": "antaranews.com",
-      "published": "20261231T164500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Pesan Tahun Baru 2027 dari Prabowo : Jaga Persaudaraan dan Gotong Royong",
-      "url": "https://www.liputan6.com/news/read/8362927/pesan-tahun-baru-2027-dari-prabowo-jaga-persaudaraan-dan-gotong-royong",
-      "source": "liputan6.com",
-      "published": "20261231T163000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Tak Muncul di Bundaran HI Saat Malam Tahun Baru , Mensesneg Ungkap Presiden Prabowo Tetap Memantau",
-      "url": "https://www.viva.co.id/berita/nasional/1954491-tak-muncul-di-bundaran-hi-saat-malam-tahun-baru-mensesneg-ungkap-presiden-prabowo-tetap-memantau",
-      "source": "viva.co.id",
-      "published": "20261231T163000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "7 Rekomendasi Drama Korea dan Film Korea Penuh Aksi Menegangkan , Bikin Adrenalin Terpacu !",
-      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1954507-7-rekomendasi-drama-korea-dan-film-korea-penuh-aksi-menegangkan-bikin-adrenalin-terpacu",
-      "source": "viva.co.id",
-      "published": "20261231T163000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Prabowo Tak Hadiri Malam Tahun Baru di Bundaran HI",
-      "url": "https://www.liputan6.com/news/read/8362958/prabowo-tak-hadiri-malam-tahun-baru-di-bundaran-hi",
-      "source": "liputan6.com",
-      "published": "20261231T163000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Buron Kasus Jasad Wanita di Kebun Sawit Mesuji Ditangkap",
-      "url": "https://www.liputan6.com/regional/read/8362933/buron-kasus-jasad-wanita-di-kebun-sawit-mesuji-ditangkap",
-      "source": "liputan6.com",
-      "published": "20261231T163000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Pengacara Bantah Pembunuhan Silva Direncanakan , Sebut Spontanitas Anak",
-      "url": "https://www.liputan6.com/regional/read/8362899/pengacara-bantah-pembunuhan-silva-direncanakan-sebut-spontanitas-anak",
-      "source": "liputan6.com",
-      "published": "20261231T163000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Pengamat Soroti Performa Jay Idzes di Sassuolo , Kapten Timnas Indonesia Makin Tak Tergantikan",
-      "url": "https://www.viva.co.id/bola/1954473-pengamat-soroti-performa-jay-idzes-di-sassuolo-kapten-timnas-indonesia-makin-tak-tergantikan",
-      "source": "viva.co.id",
-      "published": "20261231T163000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Trump Teken Larangan Mobil China Masuk AS hingga 2042",
-      "url": "https://www.liputan6.com/bisnis/read/8362928/trump-teken-larangan-mobil-china-masuk-as-hingga-2042",
-      "source": "liputan6.com",
-      "published": "20261231T163000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Malam Tahun Baru , 49 Ribu Kendaraan Masuk Puncak Bogor",
-      "url": "https://www.liputan6.com/news/read/8362911/malam-tahun-baru-49-ribu-kendaraan-masuk-puncak-bogor",
-      "source": "liputan6.com",
-      "published": "20261231T163000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Dasco ajak masyarakat terus jaga persaudaraan memasuki tahun 2027",
-      "url": "https://www.antaranews.com/berita/5945451/dasco-ajak-masyarakat-terus-jaga-persaudaraan-memasuki-tahun-2027",
-      "source": "antaranews.com",
-      "published": "20261231T163000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Luka Modric Jawab Masa Depan di AC Milan",
-      "url": "https://www.liputan6.com/bola/read/8362872/luka-modric-jawab-masa-depan-di-ac-milan",
-      "source": "liputan6.com",
-      "published": "20261231T163000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "4 Terdakwa Kasus Pembunuhan Silva Dituntut 20 Tahun Penjara",
-      "url": "https://www.liputan6.com/regional/read/8362936/4-terdakwa-kasus-pembunuhan-silva-dituntut-20-tahun-penjara",
-      "source": "liputan6.com",
-      "published": "20261231T163000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Respons 4 Terdakwa Anak Kasus Silva Usai Dituntut 20 Tahun Penjara",
-      "url": "https://www.liputan6.com/news/read/8362943/respons-4-terdakwa-anak-kasus-silva-usai-dituntut-20-tahun-penjara",
-      "source": "liputan6.com",
-      "published": "20261231T163000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Pertamina Drilling Andalkan Walking Rig Eksplorasi Migas Banyu Aji",
-      "url": "https://www.liputan6.com/news/read/8362874/pertamina-drilling-andalkan-walking-rig-eksplorasi-migas-banyu-aji",
-      "source": "liputan6.com",
-      "published": "20261231T163000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "302 Ribu Mustahik Keluar dari Kemiskinan , 15 Ribu Naik Kelas Jadi Muzaki",
-      "url": "https://www.jpnn.com/news/302-ribu-mustahik-keluar-dari-kemiskinan-15-ribu-naik-kelas-jadi-muzaki",
+      "title": "Begini Harapan Mutia Ayu di Tahun 2027",
+      "url": "https://www.jpnn.com/news/begini-harapan-mutia-ayu-di-tahun-2027",
       "source": "jpnn.com",
-      "published": "20261231T161500Z",
+      "published": "20261231T221500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Taufiq Kiemas Menyatukan Keislaman dan Kebangsaan dalam Satu Tarikan Napas",
-      "url": "https://www.jpnn.com/news/taufiq-kiemas-menyatukan-keislaman-dan-kebangsaan-dalam-satu-tarikan-napas",
+      "title": "Inflasi Diproyeksikan Melandai pada 2027 , Defisit Melebar",
+      "url": "https://www.jpnn.com/news/inflasi-diproyeksikan-melandai-pada-2027-defisit-melebar",
       "source": "jpnn.com",
-      "published": "20261231T161500Z",
+      "published": "20261231T221500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Epson Indonesia Dekati Pelanggan Industri Lewat Pameran hingga Caravan Roadshow",
-      "url": "https://jatim.jpnn.com/jatim-terkini/51478/epson-indonesia-dekati-pelanggan-industri-lewat-pameran-hingga-caravan-roadshow",
-      "source": "jatim.jpnn.com",
-      "published": "20261231T161500Z",
+      "title": "Beberapa Tantangan Pemerintah Dalam Ekonomi Dan Politik Tahun 2027 dengan Dukungan Teori dan Data Publik",
+      "url": "https://www.lensaindonesia.com/beberapa-tantangan-pemerintah-dalam-ekonomi-dan-politik-tahun-2027-dengan-dukungan-teori-dan-data-publik/",
+      "source": "lensaindonesia.com",
+      "published": "20261231T221500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Malam Pergantian Tahun , Ustazah Syifa Fauzia Ingatkan Nikmat Waktu",
-      "url": "https://news.republika.co.id/berita/tqx2tw393/malam-pergantian-tahun-ustazah-syifa-fauzia-ingatkan-nikmat-waktu",
-      "source": "news.republika.co.id",
-      "published": "20261231T161500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Bea Cukai Edukasi Ketentuan Barang Bawaan kepada Calon Jemaah Haji dan Pekerja Migran",
-      "url": "https://www.jpnn.com/news/bea-cukai-edukasi-ketentuan-barang-bawaan-kepada-calon-jemaah-haji-dan-pekerja-migran",
-      "source": "jpnn.com",
-      "published": "20261231T161500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Tutup 2026 , Karantina Jatim Lepas Ekspor Perdana Olahan Unggas Asal Pasuruan ke Timor Leste",
-      "url": "https://www.jpnn.com/news/tutup-tahun-2026-karantina-jatim-lepas-ekspor-perdana-olahan-unggas-pt-wonokoyo",
-      "source": "jpnn.com",
-      "published": "20261231T161500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Kisah Andini Melati , Dari Penyanyi Jadi Juara Baca Alquran Braile",
-      "url": "https://analisis.republika.co.id/berita/tqx1zl393/kisah-andini-melati-dari-penyanyi-jadi-juara-baca-alquran-braile",
-      "source": "analisis.republika.co.id",
-      "published": "20261231T161500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Karantina Jatim Musnahkan 28 Ton Kulit Kerbau dari India , Ada Risiko PMK dan LSD",
-      "url": "https://www.viva.co.id/bisnis/1954502-karantina-jatim-musnahkan-28-ton-kulit-kerbau-dari-india-ada-risiko-pmk-dan-lsd",
+      "title": "Kapan UMP 2027 Mulai Berlaku ? Ini Tanggal Resmi dan Ketentuan yang Perlu Diketahui Pekerja",
+      "url": "https://www.viva.co.id/bisnis/1954513-kapan-ump-2027-mulai-berlaku-ini-tanggal-resmi-dan-ketentuan-yang-perlu-diketahui-pekerja",
       "source": "viva.co.id",
-      "published": "20261231T161500Z",
+      "published": "20261231T221500Z",
       "language": "Indonesian"
     },
     {
-      "title": "PTK Berbagi Kasih Natal & Sambut Tahun Baru Bersama Anak - Anak Pondok Kasih Agape",
-      "url": "https://www.jpnn.com/news/ptk-berbagi-kasih-natal-sambut-tahun-baru-bersama-anak-anak-pondok-kasih-agape",
+      "title": "Subsidi BBM 2027 Diperkirakan Melonjak hingga Rp800 Triliun",
+      "url": "https://www.jpnn.com/news/subsidi-bbm-2027-diperkirakan-melonjak-hingga-rp800-triliun",
       "source": "jpnn.com",
-      "published": "20261231T161500Z",
+      "published": "20261231T221500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Daftar Lengkap Pemenang KBS Drama Awards 2026 , Namkoong Min dan Jang Hyuk Raih Daesang",
-      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1954497-daftar-lengkap-pemenang-kbs-drama-awards-2026-namkoong-min-dan-jang-hyuk-raih-daesang",
+      "title": "JJ Gabriel Akhirnya Resmi Diboyong ke Bernabeu",
+      "url": "https://www.viva.co.id/bola/1954540-jj-gabriel-akhirnya-resmi-diboyong-ke-bernabeu",
       "source": "viva.co.id",
-      "published": "20261231T161500Z",
+      "published": "20261231T221500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Mengenal Teknologi REAL QD - Mini LED di Balik TV Terbaru TCL 2027",
-      "url": "https://www.liputan6.com/tekno/read/8362861/mengenal-teknologi-real-qd-mini-led-di-balik-tv-terbaru-tcl-2027",
-      "source": "liputan6.com",
-      "published": "20261231T161500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Istana : Presiden Prabowo ajak masyarakat sambut 2027 dengan optimisme",
-      "url": "https://kaltara.antaranews.com/berita/526883/istana-presiden-prabowo-ajak-masyarakat-sambut-2027-dengan-optimisme",
-      "source": "kaltara.antaranews.com",
-      "published": "20261231T160000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "3 Publik Figur Indonesia yang Mantap Berhenti Merokok , Bukan Sekadar Gaya Hidup : Okezone Women",
-      "url": "https://women.okezone.com/read/2026/12/31/482/3263014/3-publik-figur-indonesia-yang-mantap-berhenti-merokok-bukan-sekadar-gaya-hidup",
-      "source": "women.okezone.com",
-      "published": "20261231T160000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Drama Perfect Crown Tuai Kontroversi , Kemenangan di MBC Drama Awards 2026 Picu Amarah Publik",
-      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1954494-drama-perfect-crown-tuai-kontroversi-kemenangan-di-mbc-drama-awards-2026-picu-amarah-publik",
+      "title": "Drone Show Tahun Baru 2027 di Bundaran HI Bikin Heboh , Ada Tulisan  Saya ARMY Jakarta",
+      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1954534-drone-show-tahun-baru-2027-di-bundaran-hi-bikin-heboh-ada-tulisan-saya-army-jakarta",
       "source": "viva.co.id",
-      "published": "20261231T160000Z",
+      "published": "20261231T221500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Bakom nyatakan ekspor SDA satu pintu tutup celah manipulasi nilai",
-      "url": "https://www.antaranews.com/berita/5945391/bakom-nyatakan-ekspor-sda-satu-pintu-tutup-celah-manipulasi-nilai",
-      "source": "antaranews.com",
-      "published": "20261231T160000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "PFI ingatkan pentingnya cara pandang AI dalam filantropi",
-      "url": "https://www.antaranews.com/berita/5945423/pfi-ingatkan-pentingnya-cara-pandang-ai-dalam-filantropi",
-      "source": "antaranews.com",
-      "published": "20261231T160000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Kuliah DKV di UBSI : Padukan Desain Grafis dengan Teknologi AI , AR / VR , hingga Animasi",
-      "url": "https://news.republika.co.id/berita/tqx1a5490/kuliah-dkv-di-ubsi-padukan-desain-grafis-dengan-teknologi-ai-arvr-hingga-animasi",
-      "source": "news.republika.co.id",
-      "published": "20261231T154500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Honda Dunk Irit 75 , 3 Km per Liter , Hanya Dijual di Jepang",
-      "url": "https://joglosemar.co/honda-dunk-75-km-per-liter/",
+      "title": "641 . 290 Penumpang Commuter Line Area 6 Yogyakarta Selama Nataru",
+      "url": "https://joglosemar.co/641290-penumpang-commuter-line-area-6-yogyakarta-nataru/",
       "source": "joglosemar.co",
-      "published": "20261231T154500Z",
+      "published": "20261231T213000Z",
       "language": "Indonesian"
     },
     {
-      "title": "16 , 8 Juta Orang Gunakan Angkutan Umum untuk Bermobilitas pada Nataru 2026 - 2027",
-      "url": "https://news.republika.co.id/berita/tqwzai425/168-juta-orang-gunakan-angkutan-umum-untuk-bermobilitas-pada-nataru-20262027",
-      "source": "news.republika.co.id",
-      "published": "20261231T154500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Alexandr Wang Sebut AI Berpotensi Ungguli Manusia dalam Bisnis",
-      "url": "https://joglosemar.co/alexandr-wang-ai-lampaui-manusia-bisnis/",
+      "title": "Longsor Hantam Kafe Telaga Menjer , 13 Orang Luka",
+      "url": "https://joglosemar.co/tebing-longsor-kafe-telaga-menjer-13-orang-luka/",
       "source": "joglosemar.co",
-      "published": "20261231T154500Z",
+      "published": "20261231T213000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Mutasi Gen RS1 Pomeranian , Peluang Model Penyakit Mata Manusia",
-      "url": "https://joglosemar.co/varian-gen-rs1-pomeranian-penyakit-mata/",
+      "title": "Tanpa Car Free Night , Hotel di Puncak Tetap Diserbu Wisatawan ! Mayoritas Kamar Hampir Penuh",
+      "url": "https://koran-jakarta.com/2027-01-01/tanpa-car-free-night-hotel-di-puncak-tetap-diserbu-wisatawan-mayoritas-kamar-hampir-penuh",
+      "source": "koran-jakarta.com",
+      "published": "20261231T213000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "6 Persen Subsidi BBM Dinikmati Orang Kaya , Beban APBN Tembus Rp475 Triliun",
+      "url": "https://koran-jakarta.com/2027-01-01/6-persen-subsidi-bbm-dinikmati-orang-kaya-beban-apbn-tembus-rp475-triliun",
+      "source": "koran-jakarta.com",
+      "published": "20261231T213000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Berita Foto : Kapolri Sambangi Ancol untuk Tinjau Pengamanan Tahun Baru 2027",
+      "url": "https://koran-jakarta.com/2027-01-01/kapolri-sambangi-ancol-untuk-tinjau-pengamanan-tahun-baru-2027",
+      "source": "koran-jakarta.com",
+      "published": "20261231T213000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Arus Balik Tahun Baru 2027 Membludak ! Jasamarga Prediksi 54 . 844 Kendaraan Masuk Jakarta pada 3 Januari",
+      "url": "https://koran-jakarta.com/2027-01-01/arus-balik-tahun-baru-2027-membludak-jasamarga-prediksi-54844-kendaraan-masuk-jakarta-pada-3-januari",
+      "source": "koran-jakarta.com",
+      "published": "20261231T213000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Investasi Jawa Tengah 2026 Serap 340 . 334 Pekerja",
+      "url": "https://joglosemar.co/investasi-jawa-tengah-2026-serap-340334-pekerja/",
       "source": "joglosemar.co",
-      "published": "20261231T154500Z",
+      "published": "20261231T213000Z",
       "language": "Indonesian"
     },
     {
-      "title": "PKS Lahan Hutan , Pupuk Bersubsidi dan Masa Depan Kopi Specialty Bondowoso",
-      "url": "https://beritajatim.com/pks-lahan-hutan-pupuk-bersubsidi-dan-masa-depan-kopi-specialty-bondowoso",
-      "source": "beritajatim.com",
-      "published": "20261231T154500Z",
+      "title": "Kereta Bandara YIA Jumat 1 Januari 2027 , Cek Jadwal Lengkapnya",
+      "url": "https://jogjapolitan.harianjogja.com/r-1284492/kereta-bandara-yia-jumat-1-januari-2027-cek-jadwal-lengkapnya",
+      "source": "jogjapolitan.harianjogja.com",
+      "published": "20261231T213000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Pemkab Banyuwangi dan PMI Kembali Bangun Rumah Aman Gempa Metode Retrofitting",
-      "url": "https://beritajatim.com/pemkab-banyuwangi-dan-pmi-kembali-bangun-rumah-aman-gempa-metode-retrofitting",
-      "source": "beritajatim.com",
-      "published": "20261231T154500Z",
+      "title": "Cek Jadwal Prameks Jogja - Kutoarjo pada Jumat 1 Januari 2027",
+      "url": "https://jogjapolitan.harianjogja.com/r-1284493/cek-jadwal-prameks-jogja-kutoarjo-pada-jumat-1-januari-2027",
+      "source": "jogjapolitan.harianjogja.com",
+      "published": "20261231T213000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Prodi Perhotelan UBSI Raih Akreditasi Unggul , Siapkan Lulusan Siap Kerja di Industri Hospitality",
-      "url": "https://news.republika.co.id/berita/tqx0n4490/prodi-perhotelan-ubsi-raih-akreditasi-unggul-siapkan-lulusan-siap-kerja-di-industri-hospitality",
-      "source": "news.republika.co.id",
-      "published": "20261231T154500Z",
+      "title": "Awali Tahun 2027 dengan Tradisi Khusus , Paspampres Gelar Serah Terima Pengawalan Istana",
+      "url": "https://koran-jakarta.com/2027-01-01/awali-tahun-2027-dengan-tradisi-khusus-paspampres-gelar-serah-terima-pengawalan-istana",
+      "source": "koran-jakarta.com",
+      "published": "20261231T213000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Beras Premium Bulog ke Ritel Naik 213 Persen",
-      "url": "https://joglosemar.co/beras-premium-bulog-ritel-naik-213-persen/",
-      "source": "joglosemar.co",
-      "published": "20261231T154500Z",
+      "title": "Jelang Lebaran 2027 , Pasokan Beras Premium di Ritel Baru Terpenuhi 11 Persen",
+      "url": "https://koran-jakarta.com/2027-01-01/jelang-lebaran-2027-pasokan-beras-premium-di-ritel-baru-terpenuhi-11-persen",
+      "source": "koran-jakarta.com",
+      "published": "20261231T213000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Presiden Prabowo Pantau Perayaan Malam Tahun Baru 2027",
-      "url": "https://www.metrotvnews.com/read/bD2C8Mj7-presiden-prabowo-pantau-perayaan-malam-tahun-baru-2027",
+      "title": "Jadwal KRL Solo - Jogja 1 Januari 2027 , Berangkat dari Stasiun Palur",
+      "url": "https://jogjapolitan.harianjogja.com/r-1284491/jadwal-krl-solo-jogja-1-januari-2027-berangkat-dari-stasiun-palur",
+      "source": "jogjapolitan.harianjogja.com",
+      "published": "20261231T213000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Real Madrid Kembali Berburu Bintang Muda , Kini Bidik JJ Gabriel dari Manchester United",
+      "url": "https://koran-jakarta.com/2027-01-01/real-madrid-kembali-berburu-bintang-muda-kini-bidik-jj-gabriel-dari-manchester-united",
+      "source": "koran-jakarta.com",
+      "published": "20261231T213000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Malam Tahun Baru di Istana Merdeka Makin Meriah , Paspampres Tampilkan Atraksi Berkuda dan Kolone Senapan",
+      "url": "https://koran-jakarta.com/2027-01-01/malam-tahun-baru-di-istana-merdeka-makin-meriah-paspampres-tampilkan-atraksi-berkuda-dan-kolone-senapan",
+      "source": "koran-jakarta.com",
+      "published": "20261231T213000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Tanpa Korban Jiwa , Kebakaran Kilang LPG Cilamaya Ditangani dengan Baik",
+      "url": "https://www.metrotvnews.com/read/N4ECv4ry-tanpa-korban-jiwa-kebakaran-kilang-lpg-cilamaya-ditangani-dengan-baik",
       "source": "metrotvnews.com",
-      "published": "20261231T154500Z",
+      "published": "20261231T210000Z",
       "language": "Indonesian"
     },
     {
-      "title": "IPW Apresiasi Patsus Kompol SA dalam Dugaan Pungutan Gelar Perkara",
-      "url": "https://beritajatim.com/ipw-apresiasi-patsus-kompol-sa-dalam-dugaan-pungutan-gelar-perkara",
-      "source": "beritajatim.com",
-      "published": "20261231T154500Z",
+      "title": "Mengenal Tradisi Makan 12 Anggur saat Tahun Baru , Bisa Dapat Pasangan Hidup ?",
+      "url": "https://www.metrotvnews.com/read/b7WCrg5W-mengenal-tradisi-makan-12-anggur-saat-tahun-baru-bisa-dapat-pasangan-hidup",
+      "source": "metrotvnews.com",
+      "published": "20261231T210000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Negara Pertama Sambut Tahun Baru 2027 , Kiribati Mendahului Indonesia",
-      "url": "https://joglosemar.co/kiribati-pertama-sambut-tahun-baru-2027/",
+      "title": "Ilham Habibie Tulis Pesan Perpisahan Menyentuh untuk Thareq Kemal , Kenang Masa Kecil Penuh Canda Tawa",
+      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1954532-ilham-habibie-tulis-pesan-perpisahan-menyentuh-untuk-thareq-kemal-kenang-masa-kecil-penuh-canda-tawa",
+      "source": "viva.co.id",
+      "published": "20261231T210000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Masuk Gratis , Ragunan Diprediksi Diserbu 100 Ribu Pengunjung di Momen Tahun Baru : Okezone News",
+      "url": "https://news.okezone.com/read/2027/01/01/338/3263114/masuk-gratis-ragunan-diprediksi-diserbu-100-ribu-pengunjung-di-momen-tahun-baru",
+      "source": "news.okezone.com",
+      "published": "20261231T210000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Jangan Salah Pilih Hari Pulang ! 54 Ribu Kendaraan Diprediksi Serbu Jakarta pada 3 Januari",
+      "url": "https://www.viva.co.id/berita/nasional/1954533-jangan-salah-pilih-hari-pulang-54-ribu-kendaraan-diprediksi-serbu-jakarta-pada-3-januari",
+      "source": "viva.co.id",
+      "published": "20261231T210000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Pertunjukan 2 . 027 Drone Jakarta saat Tahun Baru Catatkan Rekor MURI",
+      "url": "https://www.metrotvnews.com/read/kpLCvamy-pertunjukan-2-027-drone-jakarta-saat-tahun-baru-catatkan-rekor-muri",
+      "source": "metrotvnews.com",
+      "published": "20261231T210000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "2 . 304 RTLH Semarang Diperbaiki , Target 900 Rumah pada 2027",
+      "url": "https://joglosemar.co/2304-rtlh-semarang-diperbaiki-target-900-2027/",
       "source": "joglosemar.co",
-      "published": "20261231T154500Z",
+      "published": "20261231T201500Z",
       "language": "Indonesian"
     },
     {
-      "title": "105 Personel Polres Magetan Naik Pangkat , Kapolres Pesan Jaga Integritas",
-      "url": "https://beritajatim.com/105-personel-polres-magetan-naik-pangkat-kapolres-pesan-jaga-integritas",
-      "source": "beritajatim.com",
-      "published": "20261231T154500Z",
+      "title": "20 Lokasi Kembang Api Semarang Dijaga 1 . 659 Personel",
+      "url": "https://joglosemar.co/20-lokasi-kembang-api-semarang-1659-personel/",
+      "source": "joglosemar.co",
+      "published": "20261231T201500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Saat Banyak Orang Liburan , Petugas Tetap Siaga ! Presiden Sampaikan Terima Kasih atas Dedikasi Mereka",
-      "url": "https://koran-jakarta.com/2026-12-31/saat-banyak-orang-liburan-petugas-tetap-siaga-presiden-sampaikan-terima-kasih-atas-dedikasi-mereka",
-      "source": "koran-jakarta.com",
-      "published": "20261231T153000Z",
+      "title": "Mensesneg : Presiden Prabowo Tidak Hadiri Malam Tahun Baru",
+      "url": "https://jakarta.jpnn.com/jakarta-terkini/3686/mensesneg-presiden-prabowo-tidak-hadiri-malam-tahun-baru",
+      "source": "jakarta.jpnn.com",
+      "published": "20261231T200000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Malam Tahun Baru Makin Praktis ! KAI Commuter Tambah 30 Perjalanan , Cek Jadwalnya !",
-      "url": "https://koran-jakarta.com/2026-12-31/malam-tahun-baru-makin-praktis-kai-commuter-tambah-30-perjalanan-cek-jadwalnya",
-      "source": "koran-jakarta.com",
-      "published": "20261231T153000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Ditjenpas Pecat 93 Pegawai Terlibat Peredaran Narkoba",
-      "url": "https://koran-jakarta.com/2026-12-31/ditjenpas-pecat-93-pegawai-terlibat-peredaran-narkoba",
-      "source": "koran-jakarta.com",
-      "published": "20261231T153000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Istana : Terima kasih kerja sama masyarakat pastikan Nataru tertib",
-      "url": "https://www.antaranews.com/berita/5945379/istana-terima-kasih-kerja-sama-masyarakat-pastikan-nataru-tertib",
+      "title": "Real Madrid capai kesepakatan dengan MU untuk rekrut JJ Gabriel",
+      "url": "https://www.antaranews.com/berita/5945599/real-madrid-capai-kesepakatan-dengan-mu-untuk-rekrut-jj-gabriel",
       "source": "antaranews.com",
-      "published": "20261231T153000Z",
+      "published": "20261231T200000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Ini 17 Syarat Calon Anggota KPU dan Bawaslu 2027 - 2032",
-      "url": "https://koran-jakarta.com/2026-12-31/ini-17-syarat-calon-anggota-kpu-dan-bawaslu-2027-2032",
-      "source": "koran-jakarta.com",
-      "published": "20261231T153000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Kabar Baik , Malam Tahun Baru LRT Jabodebek Perpanjang Jadwal Keberangkatan Terakhir",
-      "url": "https://koran-jakarta.com/2026-12-31/kabar-baik-malam-tahun-baru-lrt-jabodebek-perpanjang-jadwal-keberangkatan-terakhir",
-      "source": "koran-jakarta.com",
-      "published": "20261231T153000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Tahun Baru Tinggal Menghitung Jam , Kapolri Sampaikan Kabar Terbaru soal Keamanan",
-      "url": "https://koran-jakarta.com/2026-12-31/tahun-baru-tinggal-menghitung-jam-kapolri-sampaikan-kabar-terbaru-soal-keamanan",
-      "source": "koran-jakarta.com",
-      "published": "20261231T153000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Skena Ditetapkan sebagai Kata Tahun Ini ( KTI ) 2026",
-      "url": "https://koran-jakarta.com/2026-12-31/skena-ditetapkan-sebagai-kata-tahun-ini-kti-2026",
-      "source": "koran-jakarta.com",
-      "published": "20261231T153000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Jaga Jatim dari Potensi PMK - LAD , Karantina Musnahkan 28 Ton Kulit Kerbau Asal India",
-      "url": "https://www.jawapos.com/nasional/2612310533/jaga-jatim-dari-potensi-pmk-lad-karantina-musnahkan-28-ton-kulit-kerbau-asal-india",
-      "source": "jawapos.com",
-      "published": "20261231T151500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "ITDC targetkan 10 . 000 warga rayakan malam Tahun Baru 2027 di Mandalika",
-      "url": "https://www.antaranews.com/berita/5945351/itdc-targetkan-10000-warga-rayakan-malam-tahun-baru-2027-di-mandalika",
+      "title": "Meriahkan Tahun Baru , Paspampres gelar Serah Terima Kawal Istana",
+      "url": "https://www.antaranews.com/berita/5945595/meriahkan-tahun-baru-paspampres-gelar-serah-terima-kawal-istana",
       "source": "antaranews.com",
-      "published": "20261231T151500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Panitia Konser Tahun Baru 2027 di Monas Gercep Bersihkan Panggung usai Hujan Deras",
-      "url": "https://lifestyle.sindonews.com/read/1789025/166/panitia-konser-tahun-baru-2027-di-monas-gercep-bersihkan-panggung-usai-hujan-deras-1798722736",
-      "source": "lifestyle.sindonews.com",
-      "published": "20261231T151500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Bakom : Penegakan hukum pasar modal kunci jaga kepercayaan investor",
-      "url": "https://www.antaranews.com/berita/5945347/bakom-penegakan-hukum-pasar-modal-kunci-jaga-kepercayaan-investor",
-      "source": "antaranews.com",
-      "published": "20261231T151500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Langit Bundaran HI Dihiasi 2 . 027 Drone Diiringi Penampilan Pasming Based",
-      "url": "https://lifestyle.sindonews.com/read/1789031/166/langit-bundaran-hi-dihiasi-2027-drone-diiringi-penampilan-pasming-based-1798726333",
-      "source": "lifestyle.sindonews.com",
-      "published": "20261231T151500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Jenazah Thareq Kemal Habibie Dimakamkan di TPU Tanah Kusir setelah Salat Jumat",
-      "url": "https://nasional.sindonews.com/read/1789023/15/jenazah-thareq-kemal-habibie-dimakamkan-di-tpu-tanah-kusir-setelah-salat-jumat-1798722735",
-      "source": "nasional.sindonews.com",
-      "published": "20261231T151500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Warga Padati Bundaran HI Sambut Malam Tahun Baru 2027",
-      "url": "https://daerah.sindonews.com/read/1789043/6/warga-padati-bundaran-hi-sambut-malam-tahun-baru-2027-1798726345",
-      "source": "daerah.sindonews.com",
-      "published": "20261231T151500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Pengunjung Ragunan Capai 42 . 618 Orang Jelang Tahun Baru",
-      "url": "https://www.jawapos.com/jabodetabek/2612310542/pengunjung-ragunan-capai-42618-orang-jelang-tahun-baru",
-      "source": "jawapos.com",
-      "published": "20261231T151500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Mensesneg : Presiden Tak Hadiri Perayaan Pergantian Tahun di Bundaran HI",
-      "url": "https://daerah.sindonews.com/read/1789051/6/mensesneg-presiden-tak-hadiri-perayaan-pergantian-tahun-di-bundaran-hi-1798726355",
-      "source": "daerah.sindonews.com",
-      "published": "20261231T151500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Stasiun MRT Bundaran HI Dipadati Warga yang Rayakan Malam Tahun Baru 2027",
-      "url": "https://daerah.sindonews.com/read/1789017/6/stasiun-mrt-bundaran-hi-dipadati-warga-yang-rayakan-malam-tahun-baru-2027-1798722755",
-      "source": "daerah.sindonews.com",
-      "published": "20261231T151500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "PDIP gelar tahlil 84 tahun kelahiran Taufiq Kiemas",
-      "url": "https://www.antaranews.com/berita/5945339/pdipgelar-tahlil-84-tahun-kelahiran-taufiq-kiemas",
-      "source": "antaranews.com",
-      "published": "20261231T151500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Deltras Sidoarjo Berburu Pemain Brasil , Edson Junior dan Daniel Alemao Siap Perkuat The Lobster !",
-      "url": "https://www.jawapos.com/sepak-bola-indonesia/2612310534/deltras-sidoarjo-berburu-pemain-brasil-edson-junior-dan-daniel-alemao-siap-perkuat-the-lobster",
-      "source": "jawapos.com",
-      "published": "20261231T151500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Istana : Presiden Prabowo ajak masyarakat sambut 2027 dengan optimisme",
-      "url": "https://www.antaranews.com/berita/5945335/istana-presiden-prabowo-ajak-masyarakat-sambut-2027-dengan-optimisme",
-      "source": "antaranews.com",
-      "published": "20261231T151500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "BRI Manado adaptif perubahan digitalisasi tahun 2027",
-      "url": "https://manado.antaranews.com/berita/330883/bri-manado-adaptif-perubahan-digitalisasi",
-      "source": "manado.antaranews.com",
-      "published": "20261231T151500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Kapolri Ungkap Kondisi Keamanan Malam Tahun Baru 2027 dari Aceh hingga Papua",
-      "url": "https://nasional.sindonews.com/read/1789047/14/kapolri-ungkap-kondisi-keamanan-malam-tahun-baru-2027-dari-aceh-hingga-papua-1798726325",
-      "source": "nasional.sindonews.com",
-      "published": "20261231T151500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Bareskrim sebut peran dua polisi dalam kasus bandar narkoba di Kaltim",
-      "url": "https://kaltara.antaranews.com/berita/526879/bareskrim-sebut-peran-dua-polisi-dalam-kasus-bandar-narkoba-di-kaltim",
-      "source": "kaltara.antaranews.com",
-      "published": "20261231T151500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Pelunasan Haji Reguler 2027 Lampaui Kuota , 211 . 311 Jemaah Sudah Lunasi Bipih",
-      "url": "https://www.jawapos.com/haji/2612310530/pelunasan-haji-reguler-2027-lampaui-kuota-211311-jemaah-sudah-lunasi-bipih",
-      "source": "jawapos.com",
-      "published": "20261231T151500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Pendaftaran Calon Anggota KPU dan Bawaslu Dimulai 7 Januari 2027",
-      "url": "https://nasional.sindonews.com/read/1789027/12/pendaftaran-calon-anggota-kpu-dan-bawaslu-dimulai-7-januari-2027-1798722740",
-      "source": "nasional.sindonews.com",
-      "published": "20261231T151500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Honda Kenalkan Vario 125 Street , Street Style dan Irit ! : Okezone Ototekno",
-      "url": "https://ototekno.okezone.com/read/2026/12/31/15/3263076/honda-kenalkan-vario-125-street-street-style-dan-irit",
-      "source": "ototekno.okezone.com",
-      "published": "20261231T150000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Kemenaker Targetkan 300 . 000 Peserta Pelatihan Vokasi pada 2027",
-      "url": "https://www.beritasatu.com/ekonomi/3052966/kemenaker-targetkan-300000-peserta-pelatihan-vokasi-pada-2027",
-      "source": "beritasatu.com",
-      "published": "20261231T144500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Teh Nusantara Kalah Pamor Dibanding Macha , Anak Muda Ini Turun Tangan",
-      "url": "https://www.liputan6.com/bisnis/read/8362341/teh-nusantara-kalah-pamor-dibanding-macha-anak-muda-ini-turun-tangan",
-      "source": "liputan6.com",
-      "published": "20261231T144500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Krakatau Steel Masuk ke Daftar Efek Margin BEI di Januari 2027",
-      "url": "https://www.liputan6.com/bisnis/read/8362930/krakatau-steel-masuk-ke-daftar-efek-margin-bei-di-januari-2027",
-      "source": "liputan6.com",
-      "published": "20261231T144500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Epson Indonesia Memperkuat Ekosistem Bisnis dengan Solusi Teknologi Lintas Sektor",
-      "url": "https://bali.jpnn.com/bali-terkini/46580/epson-indonesia-memperkuat-ekosistem-bisnis-dengan-solusi-teknologi-lintas-sektor",
-      "source": "bali.jpnn.com",
-      "published": "20261231T144500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Prof Nasaruddin Ajak Jamaah Doakan Stabilitas Politik dan Ekonomi Indonesia pada 2027",
-      "url": "https://news.republika.co.id/berita/tqwxuh484/prof-nasaruddin-ajak-jamaah-doakan-stabilitas-politik-dan-ekonomi-indonesia-pada-2027",
-      "source": "news.republika.co.id",
-      "published": "20261231T144500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "MUI Ungkap Temuan di Balik Fatwa Sesat LDII",
-      "url": "https://www.liputan6.com/news/read/8362871/mui-ungkap-temuan-di-balik-fatwa-sesat-ldii",
-      "source": "liputan6.com",
-      "published": "20261231T144500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Dana Kelolaan Industri Pengelolaan Investasi Sentuh Rp 977 , 9 Triliun pada 2026",
-      "url": "https://www.liputan6.com/bisnis/read/8362908/dana-kelolaan-industri-pengelolaan-investasi-sentuh-rp-9779-triliun-pada-2026",
-      "source": "liputan6.com",
-      "published": "20261231T144500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Perkuat Layanan Infrastruktur Digital , Telkom Akses dan Telkominfra Teken Akta Penggabungan",
-      "url": "https://www.jpnn.com/news/perkuat-layanan-infrastruktur-digital-telkom-akses-dan-telkominfra-teken-akta-penggabungan",
-      "source": "jpnn.com",
-      "published": "20261231T144500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Epson Indonesia Perkuat Ekosistem Bisnis Lewat Berbagai Inisiatif Strategis Sepanjang 2026",
-      "url": "https://www.jpnn.com/news/epson-indonesia-perkuat-ekosistem-bisnis-lewat-berbagai-inisiatif-strategis-sepanjang-2026",
-      "source": "jpnn.com",
-      "published": "20261231T144500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Pertamina Trans Kontinental Berbagi Kasih Natal dan Sambut Tahun Baru Bersama Anak - Anak Pondok Kasih",
-      "url": "https://esgnow.republika.co.id/berita/tqwwsc522/pertamina-trans-kontinental-berbagi-kasih-natal-dan-sambut-tahun-baru-bersama-anakanak-pondok-kasih",
-      "source": "esgnow.republika.co.id",
-      "published": "20261231T144500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Sejumlah Wilayah Bekasi Banjir Jelang Tahun Baru 2027",
-      "url": "https://www.beritasatu.com/jabar/3052958/sejumlah-wilayah-bekasi-banjir-jelang-tahun-baru-2027",
-      "source": "beritasatu.com",
-      "published": "20261231T144500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "PBSI Benahi Komposisi Pelatih Pelatnas , Perkuat Persiapan Menuju Olimpiade 2028",
-      "url": "https://skor.id/posts/800298/pbsi-benahi-komposisi-pelatih-pelatnas-perkuat-persiapan-menuju-olimpiade-2028",
-      "source": "skor.id",
-      "published": "20261231T144500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Malam Tahun Baru , Polisi Lakukan Penutupan dari Cianjur Menuju Puncak",
-      "url": "https://www.beritasatu.com/jabar/3052970/malam-tahun-baru-polisi-lakukan-penutupan-dari-cianjur-menuju-puncak",
-      "source": "beritasatu.com",
-      "published": "20261231T144500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Dominasi Gen Z dan AI Jadi Tantangan , Pemilu 2029 Bakal Berbeda",
-      "url": "https://www.beritasatu.com/nasional/3052960/dominasi-gen-z-dan-ai-jadi-tantangan-pemilu-2029-bakal-berbeda",
-      "source": "beritasatu.com",
-      "published": "20261231T144500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Timsel Tetapkan 17 Syarat Calon Anggota KPU - Bawaslu 2027 - 2032",
-      "url": "https://www.beritasatu.com/nasional/3052976/timsel-tetapkan-17-syarat-calon-anggota-kpu-bawaslu-2027-2032",
-      "source": "beritasatu.com",
-      "published": "20261231T144500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Jangan Asal Nyalakan Petasan Malam Tahun Baru , Ini Peringatan Kapolri",
-      "url": "https://www.viva.co.id/berita/nasional/1954479-jangan-asal-nyalakan-petasan-malam-tahun-baru-ini-peringatan-kapolri",
-      "source": "viva.co.id",
-      "published": "20261231T143000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Nilai Pasar Bintang Super League Berubah : Beckham Putra Makin Mahal , Jeremejeff Malah Turun",
-      "url": "https://www.viva.co.id/bola/1954481-nilai-pasar-bintang-super-league-berubah-beckham-putra-makin-mahal-jeremejeff-malah-turun",
-      "source": "viva.co.id",
-      "published": "20261231T143000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Sambut Tahun Baru 2027 , Pertamina Pastikan Pasokan Energi Andal dan Siapkan Penyaluran Bioetanol : Okezone Economy",
-      "url": "https://economy.okezone.com/read/2026/12/31/11/3263094/sambut-tahun-baru-2027-pertamina-pastikan-pasokan-energi-andal-dan-siapkan-penyaluran-bioetanol",
-      "source": "economy.okezone.com",
-      "published": "20261231T143000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Libur tahun baru , Presiden berterima kasih kepada petugas yang bekerja",
-      "url": "https://www.antaranews.com/berita/5945275/libur-tahun-baru-presiden-berterima-kasih-kepada-petugas-yang-bekerja",
-      "source": "antaranews.com",
-      "published": "20261231T141500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "DPM Wujudkan Program PPM Berkelanjutan untuk Masyarakat Dairi Sepanjang 2026",
-      "url": "https://analisadaily.com/berita/baca/2026/12/31/1081078/dpm-wujudkan-program-ppm-berkelanjutan-untuk-masyarakat-dairi-sepanjang-2026/",
-      "source": "analisadaily.com",
-      "published": "20261231T141500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Hiperseksual Bisa Jadi Pelarian dari Trauma , Kata Psikolog",
-      "url": "https://www.dw.com/id/hiperseksualitas-bukan-sekadar-soal-hasrat-seksual-apa-pemicunya/a-80320429",
-      "source": "dw.com",
-      "published": "20261231T141500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "60 Tahun Tanpa Listrik PLN , 50 KK di Dusun Saraan Menanti Terang",
-      "url": "https://analisadaily.com/berita/baca/2026/12/31/1081081/60-tahun-tanpa-listrik-pln-50-kk-di-dusun-saraan-menanti-terang/",
-      "source": "analisadaily.com",
-      "published": "20261231T141500Z",
+      "published": "20261231T200000Z",
       "language": "Indonesian"
     }
   ]
