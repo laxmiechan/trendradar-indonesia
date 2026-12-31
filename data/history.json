@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-23T22:48:50.845120+00:00",
-      "trends_updated_at": "2026-12-23T22:47:24.010883+00:00",
-      "total_trends": 10,
-      "news_count": 3,
-      "topics": [
-        {
-          "title": "piero hincapié",
-          "traffic": "100+"
-        },
-        {
-          "title": "dugaan",
-          "traffic": "200+"
-        },
-        {
-          "title": "mauricio pochettino",
-          "traffic": "200+"
-        },
-        {
-          "title": "dolar ke rupiah",
-          "traffic": "200+"
-        },
-        {
-          "title": "ucapan natal 2026",
-          "traffic": "200+"
-        },
-        {
-          "title": "berita",
-          "traffic": "1000+"
-        },
-        {
-          "title": "jadwal adzan",
-          "traffic": "200+"
-        },
-        {
-          "title": "jadwal salat",
-          "traffic": "2000+"
-        },
-        {
-          "title": "waktu sholat hari ini",
-          "traffic": "200+"
-        },
-        {
-          "title": "niat puasa ayyamul bidh",
-          "traffic": "1000+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-24T03:09:30.622753+00:00",
       "trends_updated_at": "2026-12-24T03:06:45.920042+00:00",
       "total_trends": 10,
@@ -1342,6 +1294,54 @@
         {
           "title": "jadwal liga inggris",
           "traffic": "2000+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-31T01:54:55.722326+00:00",
+      "trends_updated_at": "2026-12-31T01:52:31.942827+00:00",
+      "total_trends": 10,
+      "news_count": 100,
+      "topics": [
+        {
+          "title": "portal",
+          "traffic": "100+"
+        },
+        {
+          "title": "lhkpn",
+          "traffic": "200+"
+        },
+        {
+          "title": "bulls vs celtics",
+          "traffic": "200+"
+        },
+        {
+          "title": "pangkat polisi",
+          "traffic": "100+"
+        },
+        {
+          "title": "raptors vs wizards",
+          "traffic": "200+"
+        },
+        {
+          "title": "megawati hangestri pertiwi",
+          "traffic": "200+"
+        },
+        {
+          "title": "ucapan selamat tahun baru 2027",
+          "traffic": "100+"
+        },
+        {
+          "title": "myasn",
+          "traffic": "2000+"
+        },
+        {
+          "title": "happy new year",
+          "traffic": "100+"
+        },
+        {
+          "title": "pistons vs pelicans",
+          "traffic": "200+"
         }
       ]
     }
