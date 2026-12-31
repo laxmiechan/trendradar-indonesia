@@ -2,102 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-24T10:10:04.203515+00:00",
-      "trends_updated_at": "2026-12-24T10:07:57.553036+00:00",
-      "total_trends": 10,
-      "news_count": 37,
-      "topics": [
-        {
-          "title": "gbk",
-          "traffic": "500+"
-        },
-        {
-          "title": "aaron chia",
-          "traffic": "100+"
-        },
-        {
-          "title": "bus",
-          "traffic": "500+"
-        },
-        {
-          "title": "mdtv",
-          "traffic": "200+"
-        },
-        {
-          "title": "kementerian kesehatan republik indonesia",
-          "traffic": "200+"
-        },
-        {
-          "title": "saifullah yusuf",
-          "traffic": "100+"
-        },
-        {
-          "title": "tobey maguire",
-          "traffic": "100+"
-        },
-        {
-          "title": "gta vi",
-          "traffic": "200+"
-        },
-        {
-          "title": "sbs gayo daejeon 2026 lineup day 1",
-          "traffic": "200+"
-        },
-        {
-          "title": "pattani fc",
-          "traffic": "100+"
-        }
-      ]
-    },
-    {
-      "timestamp": "2026-12-24T17:26:38.340410+00:00",
-      "trends_updated_at": "2026-12-24T17:24:36.244282+00:00",
-      "total_trends": 10,
-      "news_count": 46,
-      "topics": [
-        {
-          "title": "al kuwait sc",
-          "traffic": "100+"
-        },
-        {
-          "title": "hk hongkong",
-          "traffic": "100+"
-        },
-        {
-          "title": "paul blart",
-          "traffic": "100+"
-        },
-        {
-          "title": "al ahly",
-          "traffic": "200+"
-        },
-        {
-          "title": "eva yi xie princeton",
-          "traffic": "100+"
-        },
-        {
-          "title": "liga mesir",
-          "traffic": "500+"
-        },
-        {
-          "title": "trabzonspor vs sebat gençlikspor",
-          "traffic": "2000+"
-        },
-        {
-          "title": "al sharjah vs al ain",
-          "traffic": "2000+"
-        },
-        {
-          "title": "raja casablanca",
-          "traffic": "200+"
-        },
-        {
-          "title": "al ahly cairo",
-          "traffic": "200+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-24T22:11:44.612696+00:00",
       "trends_updated_at": "2026-12-24T22:09:12.781035+00:00",
       "total_trends": 10,
@@ -1341,6 +1245,54 @@
         },
         {
           "title": "fireworks",
+          "traffic": "100+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-31T17:30:37.000930+00:00",
+      "trends_updated_at": "2026-12-31T17:27:49.319519+00:00",
+      "total_trends": 10,
+      "news_count": 100,
+      "topics": [
+        {
+          "title": "new year's day",
+          "traffic": "1000+"
+        },
+        {
+          "title": "kapan puasa 2027",
+          "traffic": "100+"
+        },
+        {
+          "title": "winter",
+          "traffic": "100+"
+        },
+        {
+          "title": "tahun berapa ini",
+          "traffic": "200+"
+        },
+        {
+          "title": "detik",
+          "traffic": "200+"
+        },
+        {
+          "title": "count down",
+          "traffic": "200+"
+        },
+        {
+          "title": "hari ini",
+          "traffic": "500+"
+        },
+        {
+          "title": "harga pertalite",
+          "traffic": "500+"
+        },
+        {
+          "title": "new year countdown 2027",
+          "traffic": "200+"
+        },
+        {
+          "title": "mandok hata tahun baru",
           "traffic": "100+"
         }
       ]
