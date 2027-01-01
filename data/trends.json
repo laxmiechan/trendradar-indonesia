@@ -1,224 +1,208 @@
 {
-  "updated_at": "2026-12-31T22:48:30.202290+00:00",
+  "updated_at": "2027-01-01T03:42:01.703330+00:00",
   "total_trends": 10,
   "trends": [
     {
-      "title": "kebangkrutan",
-      "published": "Thu, 31 Dec 2026 14:10:00 -0800",
+      "title": "luka dončić",
+      "published": "Thu, 31 Dec 2026 19:30:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Lakers 131-113 Rockets (Dec 29, 2026) Game Recap",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910219",
+          "source": "ESPN"
+        },
+        {
+          "title": "BASKETBALL-NBA-LAL-HOU/",
+          "url": "https://herald-review.com/image_64998ad1-1e8b-5a2c-a9a2-863a814890f7.html",
+          "source": "Herald-Review.com"
+        },
+        {
+          "title": "Luka Doncic discusses how quad felt in big night after returning from injury",
+          "url": "https://lakersnation.com/luka-doncic-quad-feels-better-after-scoring-40-in-return-to-action/",
+          "source": "Lakers Nation"
+        }
+      ]
+    },
+    {
+      "title": "auckland fc vs adelaide utd",
+      "published": "Thu, 31 Dec 2026 19:20:00 -0800",
+      "traffic": "500+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Adelaide United umumkan skuad untuk dua laga awal 2027",
+          "url": "https://www.tufutbolero.com/id/berita/adelaide-united-umumkan-skuad-untuk-dua-laga-awal-2027-d33625",
+          "source": "Tu Futbolero"
+        },
+        {
+          "title": "Prediksi Skor Auckland FC vs Adelaide United, Head to Head Statistik A-League",
+          "url": "https://jambi.tribunnews.com/superball/1214555/prediksi-skor-auckland-fc-vs-adelaide-united-head-to-head-statistik-a-league",
+          "source": "Tribunjambi.com"
+        },
+        {
+          "title": "Prediksi Skor Auckland FC vs Adelaide United: Tuan Rumah Bidik Kemenangan di Laga Tahun Baru",
+          "url": "https://www.jawapos.com/sepak-bola-dunia/2701010002/prediksi-skor-auckland-fc-vs-adelaide-united-tuan-rumah-bidik-kemenangan-di-laga-tahun-baru",
+          "source": "Jawa Pos"
+        }
+      ]
+    },
+    {
+      "title": "xabi alonso",
+      "published": "Thu, 31 Dec 2026 19:20:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Xabi Alonso praises 'massive impact' of Morgan Rogers since arrival at Chelsea",
+          "url": "https://www.espn.com/soccer/story/_/id/50923843/chelsea-xabi-alonso-morgan-rogers",
+          "source": "ESPN"
+        },
+        {
+          "title": "Wesley Fofana apologises to Chelsea fans for contract comment: ‘It was a mistake’ - The Athletic",
+          "url": "https://www.nytimes.com/athletic/7896019/2026/12/29/wesley-fofana-chelsea-apology/",
+          "source": "The New York Times"
+        },
+        {
+          "title": "Football gossip: Fofana, Amad, Fernandez, Donnarumma, Gakpo, Quansah",
+          "url": "https://www.bbc.com/sport/football/articles/cw800ygnnkzlo",
+          "source": "BBC"
+        }
+      ]
+    },
+    {
+      "title": "terdakwa",
+      "published": "Thu, 31 Dec 2026 19:10:00 -0800",
       "traffic": "200+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Krisis Makin Parah, 790 Restoran Bangkrut sepanjang 2026",
-          "url": "https://www.cnbcindonesia.com/news/20261231094658-4-798675/krisis-makin-parah-790-restoran-bangkrut-sepanjang-2026",
+          "title": "Hukum: Sidang pembunuhan siswa SMAN 7 Malang Silva, empat terdakwa dituntut 20 tahun penjara",
+          "url": "https://www.bbc.com/indonesia/articles/cqrmmjmg4wxzo",
+          "source": "BBC"
+        },
+        {
+          "title": "3 ABH Kasus Pembunuhan Silva Dibopong Usai Dituntut 20 Tahun Bui",
+          "url": "https://news.detik.com/berita/d-8822444/3-abh-kasus-pembunuhan-silva-dibopong-usai-dituntut-20-tahun-bui",
+          "source": "detikNews"
+        },
+        {
+          "title": "Analisis Ahli soal Alasan Pemisahan Pemeriksaan Terdakwa Perundungan Silva, Singgung Intervensi",
+          "url": "https://www.kompas.tv/nasional/710800/analisis-ahli-soal-alasan-pemisahan-pemeriksaan-terdakwa-perundungan-silva-singgung-intervensi",
+          "source": "Kompas.tv"
+        }
+      ]
+    },
+    {
+      "title": "film zona merah",
+      "published": "Thu, 31 Dec 2026 19:10:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": []
+    },
+    {
+      "title": "cinema 21",
+      "published": "Thu, 31 Dec 2026 19:10:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Cinema XXI Buka Lowongan Kerja Buat Lulusan Sarjana, Cek Syaratnya",
+          "url": "https://www.liputan6.com/bisnis/read/8362484/cinema-xxi-buka-lowongan-kerja-buat-lulusan-sarjana-cek-syaratnya",
+          "source": "Liputan6.com"
+        }
+      ]
+    },
+    {
+      "title": "francesco pio esposito",
+      "published": "Thu, 31 Dec 2026 19:10:00 -0800",
+      "traffic": "100+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Pio: \"Complimenti e critiche, con me si esagera. I soldi non mi cambiano. Gigio? Ci conosciamo fin da bambini\"",
+          "url": "https://www.gazzetta.it/Calcio/Serie-A/Inter/31-12-2026/pio-esposito-intervista-inter.shtml",
+          "source": "La Gazzetta dello Sport"
+        },
+        {
+          "title": "Le prime pagine dei quotidiani italiani e stranieri di oggi, giovedì 31 dicembre",
+          "url": "https://www.tuttomercatoweb.com/serie-a/prime-pagine-quotidiani-italiani-stranieri-oggi-giovedi-31-dicembre-2308536",
+          "source": "TUTTOmercatoWEB"
+        },
+        {
+          "title": "Le Prime Pagine di Sportpress24 - Giovedi 31 Dicembre 2026",
+          "url": "https://www.sportpress24.com/2026/12/31/le-prime-pagine-di-sportpress24-giovedi-31-dicembre-2026/",
+          "source": "SportPress24"
+        }
+      ]
+    },
+    {
+      "title": "pesawat terbang",
+      "published": "Thu, 31 Dec 2026 19:00:00 -0800",
+      "traffic": "2000+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Pesawat RI Jatuh Tepat di Hari Tahun Baru, 102 Orang Tewas",
+          "url": "https://www.cnbcindonesia.com/news/20261231105003-4-798709/pesawat-ri-jatuh-tepat-di-hari-tahun-baru-102-orang-tewas",
           "source": "CNBC Indonesia"
         },
         {
-          "title": "Gelombang kebangkrutan restoran AS diperkirakan berlanjut pada 2027",
-          "url": "https://www.idnfinancials.com/id/news/73993/gelombang-kebangkrutan-restoran-as-diperkirakan-berlanjut-pada-2027",
-          "source": "IDNFinancials"
+          "title": "Oktober 2026: Aksi Tak Senonoh Wanita di Pesawat, Maskapai Baru Terbang di CGK",
+          "url": "https://travel.detik.com/travel-news/d-8821018/oktober-2026-aksi-tak-senonoh-wanita-di-pesawat-maskapai-baru-terbang-di-cgk",
+          "source": "detikTravel"
         },
         {
-          "title": "Kebangkrutan Restoran AS Tembus Rekor dengan 790 Pengajuan",
-          "url": "https://www.limapagi.id/kebangkrutan-restoran-as-rekor",
-          "source": "Limapagi"
+          "title": "Catat! Aturan Baru Bawa Power Bank di Pesawat Lion Group Mulai 2027",
+          "url": "https://travel.detik.com/travel-news/d-8822057/catat-aturan-baru-bawa-power-bank-di-pesawat-lion-group-mulai-2027",
+          "source": "detikTravel"
         }
       ]
     },
     {
-      "title": "andoni iraola",
-      "published": "Thu, 31 Dec 2026 14:10:00 -0800",
-      "traffic": "500+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Federico Chiesa provides 'energy' for Liverpool's historic comeback win at Villa",
-          "url": "https://www.espn.com/soccer/story/_/id/50924166/liverpool-aston-villa-federico-chiesa-andoni-iraola",
-          "source": "ESPN"
-        },
-        {
-          "title": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game",
-          "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
-          "source": "The Guardian"
-        },
-        {
-          "title": "Premier League reaction LIVE: Arsenal, Liverpool, Man Utd, Chelsea, Brentford & Bournemouth win",
-          "url": "https://www.bbc.com/sport/football/live/c98rrkr4p24xt",
-          "source": "BBC"
-        }
-      ]
-    },
-    {
-      "title": "pacers vs magic",
-      "published": "Thu, 31 Dec 2026 14:00:00 -0800",
+      "title": "jalen green",
+      "published": "Thu, 31 Dec 2026 19:00:00 -0800",
       "traffic": "100+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Magic Face Pacers Amid Major Injury Concerns in Indianapolis",
-          "url": "https://www.limapagi.id/en/magic-pacers-injury-concerns-indianapolis",
-          "source": "Limapagi"
+          "title": "Jalen Green Cetak 19 Poin Saat Pelicans Kalah dari Pistons",
+          "url": "https://peradaban.id/jalen-green-pelicans-kalah-pistons",
+          "source": "Peradaban.id"
         },
         {
-          "title": "『𝑳𝑰𝑽𝑬 𝑻𝑽』Orlando vs Indiana — Streaming Details",
-          "url": "https://www.tallahatchienews.ms/node/509606",
-          "source": "tallahatchienews.ms"
+          "title": "Pistons vs Pelicans, Dua Kali Detroit Cetak 9 Poin Tanpa Balas",
+          "url": "https://suaratimur.com/berita/pistons-vs-pelicans-kuarter-ketiga",
+          "source": "SuaraTimur"
         },
         {
-          "title": "Magic Pacers Basketball",
-          "url": "https://www.idahostatejournal.com/sports/national/magic-pacers-basketball/image_8f554fc7-de54-5b33-bf73-688454685d38.html",
-          "source": "Idaho State Journal"
+          "title": "Pistons vs Pelicans: Jalen Duren Kembali, Detroit Incar Kemenangan Ketiga Beruntun",
+          "url": "https://www.inforiau.co/pistons-vs-pelicans-jalen-duren-kembali-detroit-incar-kemenangan-ketiga-beruntun-45143",
+          "source": "Inforiau"
         }
       ]
     },
     {
-      "title": "timberwolves vs nuggets",
-      "published": "Thu, 31 Dec 2026 13:30:00 -0800",
-      "traffic": "500+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Denver Nuggets vs Minnesota Timberwolves Prediction, Picks & Odds | NBA Thursday",
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/denver-nuggets-vs-minnesota-timberwolves-prediction-odds-6020055/",
-          "source": "Sportsgambler"
-        },
-        {
-          "title": "Miami Hurricane vs. Pittsburgh Pant: free picks & statistics 01/02/2027",
-          "url": "https://basketball.realgm.com/betting/picks/miami-hurricanes-vs-pittsburgh-panthers-prediction-01-02-2027/",
-          "source": "RealGM"
-        },
-        {
-          "title": "Timberwolves’ Chris Finch drops truth bomb on developing rivalry ‘by nature’ with Nuggets",
-          "url": "https://sports.yahoo.com/nba/articles/timberwolves-chris-finch-drops-truth-220858052.html",
-          "source": "Yahoo Sports"
-        }
-      ]
-    },
-    {
-      "title": "cavaliers vs clippers",
-      "published": "Thu, 31 Dec 2026 13:30:00 -0800",
+      "title": "baterai listrik",
+      "published": "Thu, 31 Dec 2026 19:00:00 -0800",
       "traffic": "100+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "[#!LIVESTREAMs!]™Clippers vs Cavaliers Live FREE NBA Match In 31 December 2026",
-          "url": "https://steady.page/en/allsportsnetwork/posts/f63272fe-db09-4d50-9260-18b9b8cad207",
-          "source": "Steady"
+          "title": "Baterai Listrik China Masuk Fase Baru, Rabat PPN Ekspor 22 Produk Dihapus 1 Januari 2027",
+          "url": "https://gadget.qoo10.co.id/berita-utama/baterai-listrik-china-masuk-fase-baru-rabat-ppn-ekspor-22-produk-dihapus-1-januari-2027/",
+          "source": "gadget.qoo10.co.id"
         },
         {
-          "title": "Donovan Mitchell helps Cavs spoil Darius Garland’s Cleveland return in 135-123 win over Clippers",
-          "url": "https://www.cleveland.com/cavs/2026/12/donovan-mitchell-helps-cavs-spoil-darius-garlands-cleveland-return-in-135-123-win-over-clippers.html",
-          "source": "Cleveland.com"
+          "title": "Indonesia Uji Baterai Kendaraan Listrik dari Panas Bumi",
+          "url": "https://oto.detik.com/mobil-listrik/d-8822110/indonesia-uji-baterai-kendaraan-listrik-dari-panas-bumi",
+          "source": "detikOto"
         },
         {
-          "title": "Clippers Cavaliers Basketball",
-          "url": "https://www.couriernews.com/sports/clippers-cavaliers-basketball/image_762a52a5-5da9-5eb6-a104-f63932f82588.html",
-          "source": "couriernews.com"
-        }
-      ]
-    },
-    {
-      "title": "slot",
-      "published": "Thu, 31 Dec 2026 13:20:00 -0800",
-      "traffic": "500+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Viral Pria Berpakaian Loreng TNI Diduga Main Slot Judi Online di Minimarket Cileungsi Bogor",
-          "url": "https://wow.tribunnews.com/news/423822/viral-pria-berpakaian-loreng-tni-diduga-main-slot-judi-online-di-minimarket-cileungsi-bogor",
-          "source": "TribunWow.com"
-        }
-      ]
-    },
-    {
-      "title": "3",
-      "published": "Thu, 31 Dec 2026 12:50:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "New Year's Eve fireworks canceled in Fort Pierce due to Amendment 3 concerns",
-          "url": "https://www.wpbf.com/article/fort-pierce-new-years-fireworks-canceled-amendment-3/74824692",
-          "source": "WPBF"
-        },
-        {
-          "title": "No Fort Pierce Fireworks This New Year's Eve",
-          "url": "https://www.wptv.com/news/local-news/our-community/fort-pierce/no-fort-pierce-fireworks-this-new-years-eve",
-          "source": "WPTV"
-        },
-        {
-          "title": "Fireworks celebration fizzles, apparent victim of Amendment 3",
-          "url": "https://www.hometownnewstc.com/news/st_lucie/fireworks-celebration-fizzles-apparent-victim-of-amendment-3/article_29fee91d-a550-5fc3-a866-096b28d665a4.html",
-          "source": "Hometown News Treasure Coast"
-        }
-      ]
-    },
-    {
-      "title": "persipura",
-      "published": "Thu, 31 Dec 2026 11:10:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Persipura Rekrut Aldo Claudio dan Evaluasi Skuad Paruh Musim",
-          "url": "https://bsinews.id/persipura-rekrut-aldo-claudio",
-          "source": "bsinews.id"
-        },
-        {
-          "title": "Owen Rahadiyan Bicara Pergerakan Persipura Jayapura di Bursa Transfer",
-          "url": "https://www.jawapos.com/sepak-bola-indonesia/2612290220/owen-rahadiyan-bicara-pergerakan-persipura-jayapura-di-bursa-transfer?page=all",
-          "source": "Jawa Pos"
-        },
-        {
-          "title": "Tinggalkan Barito Putera, Renan Alves Disorot Persipura, Jadi Buruan PSS Sleman Hingga Semen Padang",
-          "url": "https://banjarmasin.tribunnews.com/superball/1389171/tinggalkan-barito-putera-renan-alves-disorot-persipura-jadi-buruan-pss-sleman-hingga-semen-padang?page=3",
-          "source": "Tribunnews.com"
-        }
-      ]
-    },
-    {
-      "title": "al ittihad",
-      "published": "Thu, 31 Dec 2026 10:50:00 -0800",
-      "traffic": "1000+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Video: Dengan Jersey Khusus, Hamdallah Ungkap Alasan Tak Rayakan Status Top Skor Sepanjang Masa",
-          "url": "https://www.goal.com/id/berita/video-dengan-jersey-khusus-hamdallah-ungkap-alasan-tak-rayakan-status-top-skor-sepanjang-masa/blte2f0712dad582d66",
-          "source": "Goal.com"
-        },
-        {
-          "title": "Prediksi Al-Ittihad vs Al-Taawoun, Head to Head Statistik Liga Arab Saudi",
-          "url": "https://jambi.tribunnews.com/superball/1214516/prediksi-al-ittihad-vs-al-taawoun-head-to-head-statistik-liga-arab-saudi",
-          "source": "Tribunjambi.com"
-        },
-        {
-          "title": "Richard Ríos Merasa Tidak Nyaman di Pergelangan Kaki, Al Ittihad Akan Memeriksanya",
-          "url": "https://www.tufutbolero.com/id/berita/richard-rios-merasa-tidak-nyaman-di-pergelangan-kaki-al-a7afe7",
-          "source": "Tu Futbolero"
-        }
-      ]
-    },
-    {
-      "title": "jj gabriel",
-      "published": "Thu, 31 Dec 2026 10:20:00 -0800",
-      "traffic": "500+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Official Statement: JJ Gabriel",
-          "url": "https://www.realmadrid.com/en-US/news/club/announcements/comunicado-oficial-jj-gabriel-31-12-2026",
-          "source": "Real Madrid CF | Web Oficial"
-        },
-        {
-          "title": "JJ Gabriel transfer: Real Madrid agree deal to sign 16-year-old from Manchester United",
-          "url": "https://www.bbc.com/sport/football/articles/cjy566g6ggvro",
-          "source": "BBC"
-        },
-        {
-          "title": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
-          "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
-          "source": "The Guardian"
+          "title": "BRIN Kembangkan Ekstraksi Litium dari Panas Bumi untuk Bahan Baku Baterai",
+          "url": "https://ekonomi.republika.co.id/berita/tqtd3c348/brin-kembangkan-ekstraksi-litium-dari-panas-bumi-untuk-bahan-baku-baterai",
+          "source": "republika.co.id"
         }
       ]
     }

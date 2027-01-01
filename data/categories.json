@@ -1,9 +1,38 @@
 {
-  "updated_at": "2026-12-31T22:50:05.766367+00:00",
+  "updated_at": "2027-01-01T03:44:26.764219+00:00",
   "categories": {
     "Politik": [],
     "Ekonomi": [],
-    "Teknologi": [],
+    "Teknologi": [
+      {
+        "title": "Pasukan Siber AI Bobol Ribuan Data Nasabah , Perusahaan - perusahaan Ini Justru Panen Untung",
+        "url": "https://ekbis.sindonews.com/read/1789101/178/pasukan-siber-ai-bobol-ribuan-data-nasabah-perusahaan-perusahaan-ini-justru-panen-untung-1798765276",
+        "source": "ekbis.sindonews.com",
+        "published": "20270101T023000Z",
+        "category": "Teknologi"
+      },
+      {
+        "title": "PFI ingatkan pentingnya cara pandang AI dalam filantropi",
+        "url": "https://www.antaranews.com/berita/5945423/pfi-ingatkan-pentingnya-cara-pandang-ai-dalam-filantropi",
+        "source": "antaranews.com",
+        "published": "20261231T160000Z",
+        "category": "Teknologi"
+      },
+      {
+        "title": "Kuliah DKV di UBSI : Padukan Desain Grafis dengan Teknologi AI , AR / VR , hingga Animasi",
+        "url": "https://news.republika.co.id/berita/tqx1a5490/kuliah-dkv-di-ubsi-padukan-desain-grafis-dengan-teknologi-ai-arvr-hingga-animasi",
+        "source": "news.republika.co.id",
+        "published": "20261231T154500Z",
+        "category": "Teknologi"
+      },
+      {
+        "title": "Serangan Siber Lumpuhkan Bank di Asia dan Eropa",
+        "url": "https://www.dw.com/id/serangan-siber-meluas-bank-dan-bisnis-global-batasi-layanan-digital/a-80324494",
+        "source": "dw.com",
+        "published": "20261231T141500Z",
+        "category": "Teknologi"
+      }
+    ],
     "Olahraga": [
       {
         "title": "Kisah Cinta Mitzi Abigail dengan Anthony Ginting , Bintang Bulu Tangkis Indonesia yang Resmi Keluar Pelatnas PBSI : Okezone Women",
