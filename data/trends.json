@@ -1,224 +1,234 @@
 {
-  "updated_at": "2027-01-01T12:30:14.024014+00:00",
+  "updated_at": "2027-01-01T20:20:55.589652+00:00",
   "total_trends": 10,
   "trends": [
     {
-      "title": "west brom vs preston north end",
-      "published": "Fri, 1 Jan 2027 04:10:00 -0800",
+      "title": "david beckham",
+      "published": "Fri, 1 Jan 2027 11:40:00 -0800",
       "traffic": "100+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "West Brom 0-6 Preston: Lowly North End rip high-flying Albion apart at Hawthorns",
-          "url": "https://www.bbc.co.uk/sport/football/live/cx5yyp0p9vdyt",
-          "source": "BBC"
+          "title": "Sir David Beckham's heartfelt tribute to Sir Alex Ferguson",
+          "url": "https://www.manutd.com/en/news/sir-david-beckham-heartfelt-tribute-to-sir-alex-ferguson",
+          "source": "Manchester United"
         },
         {
-          "title": "EFL 72+ Podcast: Preston's huge win & is Aaron Ramsey right for Bristol City?",
-          "url": "https://www.bbc.com/sport/football/articles/cwvggql3jng5o?xtor=AL-72-%5Bpartner%5D-%5Baol.com%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
-          "source": "BBC"
+          "title": "David Beckham on Sir Alex Ferguson at 85: 'For me he is the greatest'",
+          "url": "https://m.dongqiudi.com/en/news/563856",
+          "source": "懂球帝"
         },
         {
-          "title": "Morrison Admits West Brom Failed to Learn From Mistakes",
-          "url": "https://cwibc.co.id/en/morrison-west-brom-preston-defeat",
+          "title": "Watch: Extended cut of Sir Alex's anniversary speech",
+          "url": "https://www.manutd.com/en/news/watch-extended-cut-sir-alex-ferguson-40th-anniversary-speech",
+          "source": "Manchester United"
+        }
+      ]
+    },
+    {
+      "title": "1",
+      "published": "Fri, 1 Jan 2027 11:10:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Five Things to Know: Badgers take on No. 1 Illinois",
+          "url": "https://uwbadgers.com/news/2026/12/31/mens-basketball-five-things-to-know-badgers-take-on-no-1-illinois",
+          "source": "Wisconsin Badgers"
+        },
+        {
+          "title": "Illinois basketball vs. Wisconsin: How to watch, odds, injuries, announcers & more",
+          "url": "https://writingillini.com/illinois-basketball-vs-wisconsin-how-to-watch-odds-injuries-announcers-more",
+          "source": "Writing Illini"
+        },
+        {
+          "title": "How to Watch No. 1 Illinois at Wisconsin: Game Time, TV Channel, Online Streaming and Odds",
+          "url": "https://www.thechampaignroom.com/illinois-fighting-illini-basketball-news/60211/how-to-watch-no-1-illinois-at-wisconsin-game-time-tv-channel-online-streaming-and-odds-fighting-illini-ncaa-big-ten",
+          "source": "The Champaign Room"
+        }
+      ]
+    },
+    {
+      "title": "video",
+      "published": "Fri, 1 Jan 2027 10:40:00 -0800",
+      "traffic": "1000+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Pink Ranger Hacker Seizes Site Selling Hidden-Camera Videos",
+          "url": "https://gizmodo.com/pink-ranger-hacker-strikes-again-seizing-site-that-sold-secretly-filmed-videos-of-women-2000858911",
+          "source": "Gizmodo"
+        },
+        {
+          "title": "Pink Ranger hacker wipes voyeur site, swaps spy footage for toilet videos",
+          "url": "https://cybernews.com/security/martha-root-voyeur-site-seized-videos-wiped/",
+          "source": "Cybernews"
+        },
+        {
+          "title": "Martha Root Erases 75000 Secret Videos From Exploitation Site",
+          "url": "https://cwibc.co.id/en/martha-root-erases-secret-videos",
           "source": "cwibc.co.id"
         }
       ]
     },
     {
-      "title": "birmingham vs cardiff",
-      "published": "Fri, 1 Jan 2027 04:10:00 -0800",
+      "title": "scorsese baby daddy",
+      "published": "Fri, 1 Jan 2027 10:00:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Watch SZA Bug Out in Aerobics Class in New “Scorsese Baby Daddy” Video",
+          "url": "https://pitchfork.com/story/watch-sza-bug-out-in-aerobics-class-in-new-scorsese-baby-daddy-video/",
+          "source": "Pitchfork"
+        },
+        {
+          "title": "SZA Leads an Alien Aerobics Class in “Scorsese Baby Daddy”",
+          "url": "https://hypebeast.com/2026/12/sza-scorsese-baby-daddy-music-video-bradley-calder-lana",
+          "source": "Hypebeast"
+        },
+        {
+          "title": "Where to Watch SZA’s Two New LANA Videos",
+          "url": "https://theearlyregistration.com/2027/01/01/sza-scorsese-baby-daddy-diamond-boy-videos/",
+          "source": "The Early Registration"
+        }
+      ]
+    },
+    {
+      "title": "arthur sales",
+      "published": "Fri, 1 Jan 2027 09:30:00 -0800",
+      "traffic": "200+",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "related_news": [
+        {
+          "title": "Mamelodi Sundowns Forward Arthur Sales Dies at 24 Following Serious Training Ground Injury",
+          "url": "https://www.beinsports.com/en-us/soccer/fifa-intercontinental-cup/articles/soccer-in-mourning-mamelodi-sundowns-forward-arthur-sales-dies-at-24-2027-01-01",
+          "source": "beIN SPORTS"
+        },
+        {
+          "title": "Orlando Pirates coach Abdeslam Ouaddou pays tribute to Arthur Sales",
+          "url": "https://m.dongqiudi.com/en/article/100114875",
+          "source": "懂球帝"
+        },
+        {
+          "title": "More tragedy for Mamelodi Sundowns as Brazilian forward dies",
+          "url": "https://www.flashscore.com/news/more-tragedy-for-mamelodi-sundowns-as-brazilian-forward-dies/tnAdaQ5T/",
+          "source": "Flashscore.com"
+        }
+      ]
+    },
+    {
+      "title": "10",
+      "published": "Fri, 1 Jan 2027 09:30:00 -0800",
       "traffic": "100+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Cardiff confident of keeping 19-goal midfielder Moylan",
-          "url": "https://www.bbc.com/sport/football/articles/cm8xx47jwk7ro",
+          "title": "Truck explosion in New York City injures at least three",
+          "url": "https://www.bbc.com/news/articles/ck3008qlzrg3o",
           "source": "BBC"
         },
         {
-          "title": "Preview: Birmingham City v Cardiff City",
-          "url": "https://www.bcfc.com/pages/en/media-article/preview-birmingham-city-v-cardiff-city",
-          "source": "Birmingham City Football Club"
+          "title": "Eight injured in vehicle explosion in East Village, authorites say",
+          "url": "https://ny1.com/nyc/all-boroughs/public-safety/2027/01/01/east-village-vehicle-explosion",
+          "source": "Spectrum News NY1"
         },
         {
-          "title": "Moylan’s finishing ‘of the highest level’: BBM | Western Mail - newspaper",
-          "url": "https://www.magzter.com/stories/newspaper/Western-Mail/MOYLANS-FINISHING-OF-THE-HIGHEST-LEVEL-BBM",
-          "source": "Magzter"
+          "title": "Vehicle Explodes in Lower Manhattan, Injuring 8",
+          "url": "https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.html",
+          "source": "The New York Times"
         }
       ]
     },
     {
-      "title": "isya surabaya",
-      "published": "Fri, 1 Jan 2027 04:00:00 -0800",
-      "traffic": "10000+",
+      "title": "klasemen bristol city vs west ham",
+      "published": "Fri, 1 Jan 2027 09:20:00 -0800",
+      "traffic": "500+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Jadwal Sholat di Cirebon Hari Ini, Jumat 1 Januari 2027",
-          "url": "https://www.detik.com/jabar/cirebon-raya/d-8821349/jadwal-sholat-di-cirebon-hari-ini-jumat-1-januari-2027",
-          "source": "detikcom"
+          "title": "Susunan Pemain Bristol City vs West Ham United di Championship: Tomas Soucek Main, Kapten Jarrod Bowen Absen",
+          "url": "https://www.pikiran-rakyat.com/bola/pr-0110643114/susunan-pemain-bristol-city-vs-west-ham-united-di-championship-tomas-soucek-main-kapten-jarrod-bowen-absen",
+          "source": "Pikiran-Rakyat.com"
         },
         {
-          "title": "JADWAL SALAT UNTUK DENPASAR DAN SEKITARNYA JUMAT (1/1/2027)",
-          "url": "https://radarbali.jawapos.com/bali/2701010001/jadwal-salat-untuk-denpasar-dan-sekitarnya-jumat-112027",
-          "source": "Radar Bali"
+          "title": "Prediksi Bristol City vs West Ham: Head To Head, Susunan Pemain, Tebak Skor",
+          "url": "https://www.indosport.com/sepakbola/20261230/prediksi-bristol-city-vs-west-ham-head-to-head-susunan-pemain-tebak-skor",
+          "source": "Indosport.com"
         },
         {
-          "title": "Jadwal Sholat dan Imsakiyah Puasa Wilayah Surabaya Jumat, 1 Januari 2027",
-          "url": "https://wow.tribunnews.com/news/423887/jadwal-sholat-dan-imsakiyah-puasa-wilayah-surabaya-jumat-1-januari-2027",
-          "source": "TribunWow.com"
+          "title": "West Ham Perkuat Kekompakan Jelang Hadapi Bristol City",
+          "url": "https://www.limapagi.id/west-ham-kekompakan-hadapi-bristol-city",
+          "source": "Limapagi"
         }
       ]
     },
     {
-      "title": "jadwal timnas indonesia",
-      "published": "Fri, 1 Jan 2027 03:50:00 -0800",
-      "traffic": "100+",
+      "title": "al nasr",
+      "published": "Fri, 1 Jan 2027 09:20:00 -0800",
+      "traffic": "1000+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Resolusi Timnas Indonesia di 2027: Ranking 100, 8 Besar Piala Asia",
-          "url": "https://www.cnnindonesia.com/olahraga/20261231221008-142-1445074/resolusi-timnas-indonesia-di-2027-ranking-100-8-besar-piala-asia",
-          "source": "CNN Indonesia"
+          "title": "Al Nasr vs Al Dhafra live: events and commentary, 07 January 2027 | footboom1.com",
+          "url": "https://www.footboom1.com/en/football/live-zone/al-nasr-al-dhafra-2027-01-07",
+          "source": "Footboom"
         },
         {
-          "title": "FIFA Matchday Maret 2027: Thailand-Vietnam Kompak Away ke Timur Tengah, Timnas Indonesia Lagi-Lagi Main di Kandang",
-          "url": "https://www.viva.co.id/bola/1954508-fifa-matchday-maret-2027-thailand-vietnam-kompak-away-ke-timur-tengah-timnas-indonesia-lagi-lagi-main-di-kandang",
-          "source": "VIVA.co.id"
+          "title": "How to get Ajman vs Al-Nasr SC tickets: ADNOC Pro League prices, fixture information, last-minute sales & more",
+          "url": "https://www.goal.com/en-ae/tickets-travel/match/ajman-al-nasr-sc-tickets/A~blt62bc5c43b8799e07",
+          "source": "Goal.com"
         },
         {
-          "title": "Bocoran dari PSSI Soal Calon Lawan Timnas Indonesia di FIFA Matchday Maret 2027",
-          "url": "https://bola.kompas.com/read/2026/12/31/08542738/bocoran-dari-pssi-soal-calon-lawan-timnas-indonesia-di-fifa-matchday-maret-2027?page=all",
-          "source": "Kompas.com"
+          "title": "How to buy Al-Wasl vs Al-Nasr ADNOC Pro League tickets?",
+          "url": "https://www.goal.com/en-ca/tickets-travel/match/al-wasl-al-nasr-sc-tickets/A~blt53445bfbca5be9f5",
+          "source": "Goal.com"
         }
       ]
     },
     {
-      "title": "millwall vs wolves",
-      "published": "Fri, 1 Jan 2027 03:40:00 -0800",
+      "title": "burnley vs sheff utd",
+      "published": "Fri, 1 Jan 2027 09:10:00 -0800",
       "traffic": "2000+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Millwall vs Wolves: Siaran TV, Streaming Langsung, dan Waktu Kick-off | Goal.com Indonesia",
-          "url": "https://www.goal.com/id/berita/saksikan-millwall-vs-wolverhampton-wanderers-hari-ini-siapa-yang-menyiarkan-laga-ini-di-tv-dan-streaming-langsung/bltef63a5a64ec55619",
+          "title": "Match Summary",
+          "url": "https://www.bbc.com/sport/football/live/cqvg2ye4ydx4t",
+          "source": "BBC"
+        },
+        {
+          "title": "Watch Burnley vs Sheffield United live today: Who is broadcasting the match on TV and via live stream?",
+          "url": "https://www.goal.com/en-ca/news/live-stream-online-tv-where-to-watch-burnley-v-sheffield-united/blt078072b27728a665",
           "source": "Goal.com"
         },
         {
-          "title": "Susunan Pemain Millwall vs Wolverhampton Wanderers di Championsip: Wolves Tanpa Pencetak Gol Terbanyak Mereka",
-          "url": "https://www.pikiran-rakyat.com/bola/pr-0110643068/susunan-pemain-millwall-vs-wolverhampton-wanderers-di-championsip-wolves-tanpa-pencetak-gol-terbanyak-mereka",
-          "source": "Pikiran-Rakyat.com"
-        },
-        {
-          "title": "Prediksi Skor Millwall vs Wolverhampton Wanderers, Head to Head Statistik EFL Championship",
-          "url": "https://jambi.tribunnews.com/superball/1214595/prediksi-skor-millwall-vs-wolverhampton-wanderers-head-to-head-statistik-efl-championship",
-          "source": "Tribunjambi.com"
+          "title": "HT: Burnley 0-2 Sheff Utd as Donovan and Ayew strike early",
+          "url": "https://m.dongqiudi.com/en/article/100114936",
+          "source": "懂球帝"
         }
       ]
     },
     {
-      "title": "eden hazard",
-      "published": "Fri, 1 Jan 2027 03:40:00 -0800",
-      "traffic": "100+",
+      "title": "crysencio summerville",
+      "published": "Fri, 1 Jan 2027 08:40:00 -0800",
+      "traffic": "500+",
       "link": "https://trends.google.com/trending/rss?geo=ID",
       "related_news": [
         {
-          "title": "Hazard: Aku Nggak Iri sama Ronaldo, Kalau Messi Beda Level",
-          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8821599/hazard-aku-nggak-iri-sama-ronaldo-kalau-messi-beda-level",
-          "source": "detikSport"
+          "title": "Al-Hilal dankt aangever Summerville na winst in topper tegen Ronaldo's Al-Nassr",
+          "url": "https://www.vi.nl/nieuws/al-hilal-dankt-aangever-summerville-na-winst-in-topper-tegen-ronaldo-s-al-nassr",
+          "source": "Voetbal International"
         },
         {
-          "title": "‘Dari segi permainan, saya tidak kalah dari Cristiano Ronaldo’",
-          "url": "https://www.goal.com/id/berita/dari-segi-permainan-saya-tidak-kalah-dari-cristiano-ronaldo/bltce73aec3d321d614",
-          "source": "Goal.com"
+          "title": "Saudi Pro League: Seizoen Live & binnenkort Aflevering 29",
+          "url": "https://www.kijk.nl/programmas/saudi-pro-league/ewVXD24JMr7",
+          "source": "KIJK"
         },
         {
-          "title": "Bintang Flop Real Madrid Klaim Setara Ronaldo, tapi Tidak dengan Messi",
-          "url": "https://www.bolasport.com/read/314443396/bintang-flop-real-madrid-klaim-setara-ronaldo-tapi-tidak-dengan-messi",
-          "source": "Bolasport.com"
-        }
-      ]
-    },
-    {
-      "title": "al-nassr vs al-hilal",
-      "published": "Fri, 1 Jan 2027 03:20:00 -0800",
-      "traffic": "1000+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Resmi: Al-Hilal Pastikan Status Inzaghi untuk Laga Kontra Al-Nassr",
-          "url": "https://www.goal.com/id/berita/resmi-al-hilal-pastikan-status-inzaghi-untuk-laga-kontra-al-nassr/bltdb0b2343afbc0eff",
-          "source": "Goal.com"
-        },
-        {
-          "title": "Al Nassr Main Hari Ini, Cristiano Ronaldo Dekati 1.000 Gol Lagi?",
-          "url": "https://www.cnnindonesia.com/olahraga/20270101072638-142-1445109/al-nassr-main-hari-ini-cristiano-ronaldo-dekati-1000-gol-lagi",
-          "source": "CNN Indonesia"
-        },
-        {
-          "title": "Al Nassr dan Al Hilal Siap Jalani Duel Panas, Efisiensi Peluang Jadi Sorotan",
-          "url": "https://rri.co.id/bandung/sepak-bola/3016101/al-nassr-dan-al-hilal-siap-jalani-duel-panas-efisiensi-peluang-jadi-sorotan",
-          "source": "RRI.co.id"
-        }
-      ]
-    },
-    {
-      "title": "trans7",
-      "published": "Fri, 1 Jan 2027 03:10:00 -0800",
-      "traffic": "1000+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Jadwal Tayang dan Sinopsis Movievaganza Tahun Baru 2027",
-          "url": "https://www.cnnindonesia.com/hiburan/20261230185800-220-1444595/jadwal-tayang-dan-sinopsis-movievaganza-tahun-baru-2027",
-          "source": "CNN Indonesia"
-        },
-        {
-          "title": "Jadwal Film TV Malam Tahun Baru 2027 dan Awal Januari: Ada Agak Laen, Jumbo, hingga The Beekeeper",
-          "url": "https://www.medcom.id/hiburan/film/Zke1D6rk-jadwal-film-tv-malam-tahun-baru-2027-dan-awal-januari-ada-agak-laen-jumbo-hingga-the-beekeeper",
-          "source": "Medcom.id"
-        },
-        {
-          "title": "Sambut Tahun Baru 2027, Cek Jadwal Film Horor di Trans7, ANTV, RCTI, dan MDTV Tayang Hari Ini 31 Desember 2026 - Suara Merdeka",
-          "url": "https://www.suaramerdeka.com/hiburan/0418111466/sambut-tahun-baru-2027-cek-jadwal-film-horor-di-trans7-antv-rcti-dan-mdtv-tayang-hari-ini-31-desember-2026?page=3",
-          "source": "Suara Merdeka"
-        }
-      ]
-    },
-    {
-      "title": "coach",
-      "published": "Fri, 1 Jan 2027 03:00:00 -0800",
-      "traffic": "100+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "WashU's Lisa Stone hit by car, suffers potentially life-threatening injuries",
-          "url": "https://www.espn.com/womens-college-basketball/story/_/id/50932789/washu-lisa-stone-hit-vehicle-jogging-hospital",
-          "source": "ESPN"
-        },
-        {
-          "title": "WashU basketball coach Lisa Stone suffers life-threatening injuries after being hit by car: Reports - The Athletic",
-          "url": "https://www.nytimes.com/athletic/7901492/2026/12/31/lisa-stone-washington-university-womens-basketball-coach-life-threatening-injury/",
-          "source": "The New York Times"
-        },
-        {
-          "title": "WashU coach Lisa Stone struck by car while jogging in Las Vegas area",
-          "url": "https://www.fox5vegas.com/2026/12/30/pedestrian-critically-injured-crash-near-silverado-ranch-las-vegas-boulevard/",
-          "source": "FOX5 Vegas"
-        }
-      ]
-    },
-    {
-      "title": "kartu tanda penduduk",
-      "published": "Fri, 1 Jan 2027 02:40:00 -0800",
-      "traffic": "1000+",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "related_news": [
-        {
-          "title": "Disdukcapil Tanahbumbu Kalsel Pastikan Data Warga Aman dari Serangan Siber",
-          "url": "https://banjarmasin.tribunnews.com/kalsel/1389188/disdukcapil-tanahbumbu-kalsel-pastikan-data-warga-aman-dari-serangan-siber",
-          "source": "Tribunnews.com"
+          "title": "Ronaldo en Al-Nassr verliezen topper tegen Al-Hilal, mede dankzij assist Summerville",
+          "url": "https://nos.nl/artikel/2646123-ronaldo-en-al-nassr-verliezen-topper-tegen-al-hilal-mede-dankzij-assist-summerville",
+          "source": "NOS"
         }
       ]
     }
