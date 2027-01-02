@@ -1,204 +1,687 @@
 {
-  "updated_at": "2027-01-02T01:29:52.903256+00:00",
-  "fetched_at": "2027-01-02T01:29:52.903256+00:00",
-  "latest_seen_at": "2027-01-02T01:00:00+00:00",
-  "search_window_hours": 3,
-  "total_news": 28,
+  "updated_at": "2027-01-02T08:20:13.649996+00:00",
+  "fetched_at": "2027-01-02T08:20:13.649996+00:00",
+  "latest_seen_at": "2027-01-02T08:00:00+00:00",
+  "search_window_hours": 24,
+  "total_news": 97,
   "articles": [
     {
-      "title": "Awal Tahun yang Indah untuk Timnas Indonesia dan Elkan Baggott",
-      "url": "https://www.viva.co.id/bola/1954757-awal-tahun-yang-indah-untuk-timnas-indonesia-dan-elkan-baggott",
-      "source": "viva.co.id",
-      "published": "20270102T010000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "PBSI Rombak Tim Pelatih 2027 Demi Target Olimpiade Los Angeles 2028",
-      "url": "https://beritajatim.com/pbsi-rombak-tim-pelatih-2027-demi-target-olimpiade-los-angeles-2028",
-      "source": "beritajatim.com",
-      "published": "20270102T004500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "CAR Industri Turun , BTN Siapkan Tambahan Modal Rp 4 Triliun",
-      "url": "https://keuangan.kontan.co.id/news/car-industri-turun-btn-siapkan-tambahan-modal-rp-4-triliun",
-      "source": "keuangan.kontan.co.id",
-      "published": "20270102T004500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "129 Wisatawan Singapura Tiba di Batam pada Hari Pertama 2027 , Disambut Tari Jogi dan Kompang – Metropolis",
-      "url": "https://metropolis.batampos.co.id/129-wisatawan-singapura-tiba-di-batam-pada-hari-pertama-2027-disambut-tari-jogi-dan-kompang/",
-      "source": "metropolis.batampos.co.id",
-      "published": "20270102T004500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Simak selengkapnya harga emas tiga jenama Pegadaian pada Sabtu ini",
-      "url": "https://www.antaranews.com/berita/5946767/simak-selengkapnya-harga-emas-tiga-jenama-pegadaian-pada-sabtu-ini",
+      "title": "Jelajahi Pesona Sumatra dengan Kereta Api , Penjualan Tiket Nataru Tembus Setengah Juta , Tumbuh 10 , 78 Persen",
+      "url": "https://www.antaranews.com/berita/5947151/jelajahi-pesona-sumatra-dengan-kereta-api-penjualan-tiket-nataru-tembus-setengah-juta-tumbuh-1078-persen",
       "source": "antaranews.com",
-      "published": "20270102T004500Z",
+      "published": "20270102T080000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Ekonomi kemarin , manfaat sistem NADI hingga zero ODOL",
-      "url": "https://www.antaranews.com/berita/5946755/ekonomi-kemarin-manfaat-sistem-nadi-hingga-zero-odol",
-      "source": "antaranews.com",
-      "published": "20270102T004500Z",
+      "title": "Dari Padel sampai Hyrox , Kenali Risiko Cedera di Balik Olahraga Kekinian dan Cara Mencegahnya",
+      "url": "https://ameera.republika.co.id/berita/tr03f8425/dari-padel-sampai-hyrox-kenali-risiko-cedera-di-balik-olahraga-kekinian-dan-cara-mencegahnya",
+      "source": "ameera.republika.co.id",
+      "published": "20270102T080000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Mayoritas kota di Indonesia hujan ringan - lebat disertai petir",
-      "url": "https://www.antaranews.com/berita/5946759/mayoritas-kota-di-indonesia-hujan-ringan-lebat-disertai-petir",
-      "source": "antaranews.com",
-      "published": "20270102T004500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Warga LDII Bantah Tudingan Sesat yang Diberikan MUI – News",
-      "url": "https://news.batampos.co.id/warga-ldii-bantah-tudingan-sesat-yang-diberikan-mui/",
-      "source": "news.batampos.co.id",
-      "published": "20270102T004500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Cuaca Jakarta diprediksi hujan mulai siang hingga malam",
-      "url": "https://www.antaranews.com/berita/5946771/cuaca-jakarta-diprediksi-hujan-mulai-siang-hingga-malam",
-      "source": "antaranews.com",
-      "published": "20270102T004500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Hidup di 2027",
-      "url": "https://insight.kontan.co.id/news/hidup-di-2027",
-      "source": "insight.kontan.co.id",
-      "published": "20270102T004500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Sabtu ini harga emas Antam tak bergerak di angka Rp2 , 427 juta / gr",
-      "url": "https://www.antaranews.com/berita/5946779/sabtu-ini-harga-emas-antam-tak-bergerak-di-angka-rp2427-juta-gr",
-      "source": "antaranews.com",
-      "published": "20270102T004500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Rakerprov KONI Kepri Hasilkan Tujuh Rekomendasi , Mulai Perda Keolahragaan hingga GOR Representatif – Olahraga",
-      "url": "https://olahraga.batampos.co.id/rakerprov-koni-kepri-hasilkan-tujuh-rekomendasi-mulai-perda-keolahragaan-hingga-gor-representatif/",
-      "source": "olahraga.batampos.co.id",
-      "published": "20270102T004500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Menag Ajak Umat Islam Doakan Bangsa Indonesia dan Peduli Palestina",
-      "url": "https://khazanah.republika.co.id/berita/tqzipe430/menag-ajak-umat-islam-doakan-bangsa-indonesia-dan-peduli-palestina",
-      "source": "khazanah.republika.co.id",
-      "published": "20270102T001500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "PBSI Umumkan 72 Atlet Pelatnas 2027 , Alwi Farhan dan Ubed Jadi Andalan Generasi Baru",
-      "url": "https://skor.id/posts/800395/pbsi-umumkan-72-atlet-pelatnas-2027-alwi-farhan-dan-ubed-jadi-andalan-generasi-baru",
-      "source": "skor.id",
-      "published": "20270102T001500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Pindah ke Bandung , Hangtuah Bakal Gunakan GOR Si Jalak Harupat sebagai Kandang di IBL 2027",
-      "url": "https://skor.id/posts/800394/pindah-ke-bandung-hangtuah-bakal-gunakan-gor-si-jalak-harupat-sebagai-kandang-di-ibl-2027",
-      "source": "skor.id",
-      "published": "20270102T001500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Chido Obi Kembali ke Manchester United Usai Jalani Peminjaman di Belanda",
-      "url": "https://news.republika.co.id/berita/tqzjhc348/chido-obi-kembali-ke-manchester-united-usai-jalani-peminjaman-di-belanda",
+      "title": "Hari Pertama Penerapan Tarif Integrasi Terkendala , JakLingko Minta Maaf",
+      "url": "https://news.republika.co.id/berita/tr03c3487/hari-pertama-penerapan-tarif-integrasi-terkendala-jaklingko-minta-maaf",
       "source": "news.republika.co.id",
-      "published": "20270102T001500Z",
+      "published": "20270102T080000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Penumpang Angkutan Umum Tembus 18 , 1 Juta Orang hingga H - 1 Tahun Baru",
-      "url": "https://ekonomi.republika.co.id/berita/tqzid1490/penumpang-angkutan-umum-tembus-181-juta-orang-hingga-h1-tahun-baru",
+      "title": "Respons Serangan Ilegal AS - Israel ke Iran , QUTB Global Dorong Sanksi Tegas tanpa Standar Ganda",
+      "url": "https://news.republika.co.id/berita/tr04z6320/respons-serangan-ilegal-asisrael-ke-iran-qutb-global-dorong-sanksi-tegas-tanpa-standar-ganda",
+      "source": "news.republika.co.id",
+      "published": "20270102T080000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Bulog perluas pasokan beras premium jaga stok di ritel modern",
+      "url": "https://www.antaranews.com/berita/5947127/bulog-perluas-pasokan-beras-premium-jaga-stok-di-ritel-modern",
+      "source": "antaranews.com",
+      "published": "20270102T080000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "10 kampus dengan jurusan Psikologi terbaik untuk SNBT 2027",
+      "url": "https://www.antaranews.com/berita/5947139/10-kampus-dengan-jurusan-psikologi-terbaik-untuk-snbt-2027",
+      "source": "antaranews.com",
+      "published": "20270102T080000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Daftar 10 PTN dengan jurusan farmasi yang banyak diminati",
+      "url": "https://www.antaranews.com/berita/5947155/daftar-10-ptn-dengan-jurusan-farmasi-yang-banyak-diminati",
+      "source": "antaranews.com",
+      "published": "20270102T080000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Giro dItalia buka rangkaian tiga Grand Tour 2027 pada Mei",
+      "url": "https://www.antaranews.com/berita/5947143/giro-ditalia-buka-rangkaian-tiga-grand-tour-2027-pada-mei",
+      "source": "antaranews.com",
+      "published": "20270102T080000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "M8 World Championship : Hasil , Jadwal , dan Klasemen Lengkap",
+      "url": "https://skor.id/posts/800443/m8-world-championship-hasil-jadwal-dan-klasemen-lengkap",
+      "source": "skor.id",
+      "published": "20270102T080000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Senator Muslim Abdul El - Sayed Kecam Trump yang Awali 2027 dengan Serangan ke Iran",
+      "url": "https://news.republika.co.id/berita/tr03o0348/senator-muslim-abdul-elsayed-kecam-trump-yang-awali-2027-dengan-serangan-ke-iran",
+      "source": "news.republika.co.id",
+      "published": "20270102T080000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Salurkan Pupuk Sejak 1 Januari 2027 , Petani : Pupuknya Untuk Musim Tanam Awal Tahun",
+      "url": "https://lampost.co/nasional/salurkan-pupuk-sejak-1-januari-2027-petani-pupuknya-untuk-musim-tanam-awal-tahun/",
+      "source": "lampost.co",
+      "published": "20270102T074500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Pusat Data AI Banyak Pakai Listrik dan Air , Bioenergi Jadi Opsi Pembiayaan Hijau",
+      "url": "https://www.jawapos.com/teknologi/2701020298/pusat-data-ai-banyak-pakai-listrik-dan-air-bioenergi-jadi-opsi-pembiayaan-hijau",
+      "source": "jawapos.com",
+      "published": "20270102T074500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Tarif Transjakarta Jadi Rp 5 . 000 , Berikut 5 Aturan Terbaru yang Wajib Penumpang Tahu",
+      "url": "https://www.jawapos.com/jabodetabek/2701020312/tarif-transjakarta-jadi-rp-5000-berikut-5-aturan-terbaru-yang-wajib-penumpang-tahu",
+      "source": "jawapos.com",
+      "published": "20270102T074500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Bedol Desa ! Java United Diisukan Boyong Pemain dan Pelatih ke PSS Sleman",
+      "url": "https://www.jawapos.com/sepak-bola-indonesia/2701020266/bedol-desa-java-united-diisukan-boyong-pemain-dan-pelatih-ke-pss-sleman",
+      "source": "jawapos.com",
+      "published": "20270102T074500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Manchester United rekrut pemain untuk jangka panjang",
+      "url": "https://www.antaranews.com/berita/5947099/manchester-united-rekrut-pemain-untuk-jangka-panjang",
+      "source": "antaranews.com",
+      "published": "20270102T074500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Diduga alami  microsleep , sopir angkot picu kecelakaan maut di Jaktim",
+      "url": "https://www.antaranews.com/berita/5947083/diduga-alami-microsleep-sopir-angkot-picu-kecelakaan-maut-di-jaktim",
+      "source": "antaranews.com",
+      "published": "20270102T074500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Sopir Microsleep Picu Angkot Tabrak Motor , Akibatkan Remaja 16 Tahun Tewas",
+      "url": "https://www.jawapos.com/jabodetabek/2701020311/sopir-microsleep-picu-angkot-tabrak-motor-akibatkan-remaja-16-tahun-tewas",
+      "source": "jawapos.com",
+      "published": "20270102T074500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "KAI Sumut perpanjang operasional KA Sribilah hingga 5 Januari 2027",
+      "url": "https://www.antaranews.com/berita/5947115/kai-sumut-perpanjang-operasional-ka-sribilah-hingga-5-januari-2027",
+      "source": "antaranews.com",
+      "published": "20270102T074500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Persib Masuk 7 Besar Ranking Klub Asia , Ungguli Al Nassr dan Cristiano Ronaldo",
+      "url": "https://www.jawapos.com/sepak-bola-indonesia/2701020316/persib-masuk-7-besar-ranking-klub-asia-ungguli-al-nassr-dan-cristiano-ronaldo",
+      "source": "jawapos.com",
+      "published": "20270102T074500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Park Bo Young dan Gong Myoung menjalin hubungan romantis",
+      "url": "https://www.antaranews.com/berita/5947075/park-bo-young-dan-gong-myoung-menjalin-hubungan-romantis",
+      "source": "antaranews.com",
+      "published": "20270102T074500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Kisah Reno Munz : Lahir di Jakarta , Digembleng Xabi Alonso , Berpeluang Bela Timnas Indonesia",
+      "url": "https://www.jawapos.com/sepak-bola-indonesia/2701020268/kisah-reno-munz-lahir-di-jakarta-digembleng-xabi-alonso-berpeluang-bela-timnas-indonesia",
+      "source": "jawapos.com",
+      "published": "20270102T074500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Era skor 3x15 buka peluang Alwi Farhan bersaing dengan elite dunia",
+      "url": "https://www.antaranews.com/berita/5947119/era-skor-3x15-buka-peluang-alwi-farhan-bersaing-dengan-elite-dunia",
+      "source": "antaranews.com",
+      "published": "20270102T074500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Gubernur ajak IKA Unhas sebagai mitra strategis pembangunan Sulsel",
+      "url": "https://www.antaranews.com/berita/5947123/gubernur-ajak-ika-unhas-sebagai-mitra-strategis-pembangunan-sulsel",
+      "source": "antaranews.com",
+      "published": "20270102T074500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Prediksi Skor Rayo Vallecano vs Atletico Madrid : Emil Audero Hadapi Julian Alvarez",
+      "url": "https://www.jawapos.com/sepak-bola-dunia/2701020292/prediksi-skor-rayo-vallecano-vs-atletico-madrid-emil-audero-hadapi-julian-alvarez",
+      "source": "jawapos.com",
+      "published": "20270102T074500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Kebutuhan Kelapa Muda Melonjak Akibat Wisata , Pemkab Gunungkidul Tanam 24 Ribu Bibit Kelapa",
+      "url": "https://wisata.viva.co.id/wisata/32167-kebutuhan-kelapa-muda-melonjak-akibat-wisata-pemkab-gunungkidul-tanam-24-ribu-bibit-kelapa",
+      "source": "wisata.viva.co.id",
+      "published": "20270102T073000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Bukan Sekadar Foto , Wisata Religi dan Sejarah Kian Jadi Cara Baru Menikmati Liburan",
+      "url": "https://wisata.viva.co.id/wisata/32170-bukan-sekadar-foto-wisata-religi-dan-sejarah-kian-jadi-cara-baru-menikmati-liburan",
+      "source": "wisata.viva.co.id",
+      "published": "20270102T073000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Diduga alami  microsleep , sopir angkot picu kecelakaan maut di Jaktim",
+      "url": "https://cedarnews.net/indonesian/1392536/diduga-alami-microsleep-sopir-angkot-picu-kecelakaan/",
+      "source": "cedarnews.net",
+      "published": "20270102T073000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Kalender Purnama 2027 : Ada Wolf Moon hingga Cold Moon",
+      "url": "https://ototekno.harianjogja.com/r-1284622/kalender-purnama-2027-ada-wolf-moon-hingga-cold-moon",
+      "source": "ototekno.harianjogja.com",
+      "published": "20270102T073000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Wapres Amran : Jadikan perbedaan sebagai kekuatan membangun bangsa",
+      "url": "https://www.antaranews.com/berita/5947103/wapres-amran-jadikan-perbedaan-sebagai-kekuatan-membangun-bangsa",
+      "source": "antaranews.com",
+      "published": "20270102T073000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "KAI Catat Penjualan Tiket Kereta Api Tembus 4 , 29 Juta hingga Jelang Akhir Libur Nataru",
+      "url": "https://koran-jakarta.com/2027-01-02/kai-catat-penjualan-tiket-kereta-api-tembus-429-juta-hingga-jelang-akhir-libur-nataru",
+      "source": "koran-jakarta.com",
+      "published": "20270102T073000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Wapres : Investasi jantung pertumbuhan , realisasi perlu dipercepat",
+      "url": "https://www.antaranews.com/berita/5947087/wapres-investasi-jantung-pertumbuhan-realisasi-perlu-dipercepat",
+      "source": "antaranews.com",
+      "published": "20270102T073000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Kata - kata Elkan Baggott usai Tampil 90 Menit saat Millwall Hajar Wolves 2 - 0",
+      "url": "https://www.viva.co.id/bola/1954813-kata-kata-elkan-baggott-usai-tampil-90-menit-saat-millwall-hajar-wolves-2-0",
+      "source": "viva.co.id",
+      "published": "20270102T073000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Body Scrub untuk Kulit Halus dan Sehat , Ini Cara Tepat Menggunakannya",
+      "url": "https://www.liputan6.com/lifestyle/read/8342415/body-scrub-untuk-kulit-halus-dan-sehat-ini-cara-tepat-menggunakannya",
+      "source": "liputan6.com",
+      "published": "20270102T073000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Bukan Lagi Silver , Ini Tren Warna Cat Mobil yang Makin Dilirik",
+      "url": "https://www.viva.co.id/otomotif/1954812-bukan-lagi-silver-ini-tren-warna-cat-mobil-yang-makin-dilirik",
+      "source": "viva.co.id",
+      "published": "20270102T073000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Tol Cipali Lancar , Kendaraan Menuju Jakarta Mendominasi",
+      "url": "https://koran-jakarta.com/2027-01-02/tol-cipali-lancar-kendaraan-menuju-jakarta-mendominasi",
+      "source": "koran-jakarta.com",
+      "published": "20270102T073000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Zero ODOL 2027 : 52 Titik WIM Dipasang , Kerusakan Jalan Ditarget Turun",
+      "url": "https://joglosemar.co/zero-odol-kerusakan-jalan-berkurang/",
+      "source": "joglosemar.co",
+      "published": "20270102T073000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Harga Kedelai Tembus HAP , Pemerintah Siapkan SPHP 100 Ribu Ton untuk Perajin Tahu - Tempe",
+      "url": "https://koran-jakarta.com/2027-01-02/harga-kedelai-tembus-hap-pemerintah-siapkan-sphp-100-ribu-ton-untuk-perajin-tahu-tempe",
+      "source": "koran-jakarta.com",
+      "published": "20270102T073000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Polri Catat 148 Kecelakaan pada Hari Pertama 2027",
+      "url": "https://news.harianjogja.com/r-1284621/polri-catat-148-kecelakaan-pada-hari-pertama-2027",
+      "source": "news.harianjogja.com",
+      "published": "20270102T073000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Harga Cabai Rawit Merah Tembus Rp86 . 850 per Kg , Telur Ayam Rp29 . 400",
+      "url": "https://www.viva.co.id/bisnis/1954802-harga-cabai-rawit-merah-tembus-rp86850-per-kg-telur-ayam-rp29400",
+      "source": "viva.co.id",
+      "published": "20270102T073000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Kasus Pembunuhan Dua Pria di Cilincing Terungkap , Pelaku Utama Ditangkap",
+      "url": "https://koran-jakarta.com/2027-01-02/kasus-pembunuhan-dua-pria-di-cilincing-terungkap-pelaku-utama-ditangkap",
+      "source": "koran-jakarta.com",
+      "published": "20270102T073000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Apakah Sudah Saatnya Menghentikan  Saat Teduh ? - Christianity Today dalam Bahasa Indonesia",
+      "url": "https://id.christianitytoday.com/2025/09/saat-teduh-devosi-pribadi-komunal-alkitab-id/",
+      "source": "id.christianitytoday.com",
+      "published": "20270102T073000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "BBM Diesel Euro 4 Belum Merata , Biaya Ganti Injektor Capai Rp18 Juta",
+      "url": "https://joglosemar.co/bbm-diesel-euro-4-belum-merata-mesin-modern/",
+      "source": "joglosemar.co",
+      "published": "20270102T073000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Wapres ajak alumni Unhas jadi obor penerang di seluruh Nusantara",
+      "url": "https://www.antaranews.com/berita/5947095/wapres-ajak-alumni-unhas-jadi-obor-penerang-di-seluruh-nusantara",
+      "source": "antaranews.com",
+      "published": "20270102T073000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Inggris Tarik Staf Kedubes dari Iran , Kedubes Teheran Beroperasi Jarak Jauh",
+      "url": "https://joglosemar.co/inggris-tarik-staf-kedubes-iran/",
+      "source": "joglosemar.co",
+      "published": "20270102T073000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "LMSWakaf . com : Platform Belajar Nazhir Buatan Dosen Universitas Alma Ata",
+      "url": "https://joglosemar.co/dosen-alma-ata-lmswakaf-platform-wakaf/",
+      "source": "joglosemar.co",
+      "published": "20270102T073000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Manchester United Diminta Berubah ! Pochettino Desak Klub Rekrut Pemain untuk Jangka Panjang",
+      "url": "https://koran-jakarta.com/2027-01-02/manchester-united-diminta-berubah-pochettino-desak-klub-rekrut-pemain-untuk-jangka-panjang",
+      "source": "koran-jakarta.com",
+      "published": "20270102T073000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Persib Bandung Jadi Raja ASEAN , Ungguli Klub Malaysia di Ranking AFC",
+      "url": "https://bandung.viva.co.id/persib-bandung/61427-persib-bandung-jadi-raja-asean-ungguli-klub-malaysia-di-ranking-afc",
+      "source": "bandung.viva.co.id",
+      "published": "20270102T073000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Sepeda Anak United Bike Berkarakter Disney dan Marvel MY2027",
+      "url": "https://joglosemar.co/karakter-kartun-superhero-sepeda-anak/",
+      "source": "joglosemar.co",
+      "published": "20270102T073000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Mengapa Bos Arema Hadir di Kegiatan Besar AFC",
+      "url": "https://koran-jakarta.com/2027-01-02/mengapa-bos-arema-hadir-di-kegiatan-besar-afc",
+      "source": "koran-jakarta.com",
+      "published": "20270102T073000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "12 Negara yang Dinilai Relatif Aman jika Perang Dunia III Terjadi",
+      "url": "https://news.harianjogja.com/r-1284616/12-negara-yang-dinilai-relatif-aman-jika-perang-dunia-iii-terjadi",
+      "source": "news.harianjogja.com",
+      "published": "20270102T073000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Tertinggal di Rest Area Tol Lampung , Tas Berisi Rp60 Juta dan Dua Cincin Berlian Kembali Utuh",
+      "url": "https://lampung.viva.co.id/berita/11175-tertinggal-di-rest-area-tol-lampung-tas-berisi-rp60-juta-dan-dua-cincin-berlian-kembali-utuh",
+      "source": "lampung.viva.co.id",
+      "published": "20270102T073000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "HP Mulai Lemot Gegara WhatsApp ? Ini 7 Langkah Membersihkan Memori agar Kembali Lega",
+      "url": "https://www.viva.co.id/gaya-hidup/digilife/1954810-hp-mulai-lemot-gegara-whatsapp-ini-7-langkah-membersihkan-memori-agar-kembali-lega",
+      "source": "viva.co.id",
+      "published": "20270102T073000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "The Prajan Hotel & Villas Rayakan Tahun Baru dengan Nuansa Klasik Indische",
+      "url": "https://www.harianjogja.com/r-1284619/the-prajan-hotel-villas-rayakan-tahun-baru-dengan-nuansa-klasik-indische",
+      "source": "harianjogja.com",
+      "published": "20270102T073000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Kepada Media Belgia , Bek Timnas Jerman Ini Akui Lahir di Jakarta , Berpeluang Bela Timnas Indonesia ?",
+      "url": "https://www.viva.co.id/bola/1954808-kepada-media-belgia-bek-timnas-jerman-ini-akui-lahir-di-jakarta-berpeluang-bela-timnas-indonesia",
+      "source": "viva.co.id",
+      "published": "20270102T071500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Justin Hubner Jadi Bek Terbaik Paruh Musim Eredivisie , Kalahkan Dua Pemain Ajax dan PSV",
+      "url": "https://www.viva.co.id/bola/1954809-justin-hubner-jadi-bek-terbaik-paruh-musim-eredivisie-kalahkan-dua-pemain-ajax-dan-psv",
+      "source": "viva.co.id",
+      "published": "20270102T071500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Tekad Arlyansyah Abdulmanan Bawa Persija Jakarta Juara Super League 2026 - 2027 : Okezone Bola",
+      "url": "https://bola.okezone.com/read/2027/01/02/49/3263342/tekad-arlyansyah-abdulmanan-bawa-persija-jakarta-juara-super-league-2026-2027",
+      "source": "bola.okezone.com",
+      "published": "20270102T071500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Arus lalu lintas di Tol Cipali didominasi kendaraan menuju Jakarta",
+      "url": "https://www.antaranews.com/berita/5947059/arus-lalu-lintas-di-tol-cipali-didominasi-kendaraan-menuju-jakarta",
+      "source": "antaranews.com",
+      "published": "20270102T070000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "PNBP Imigrasi Tembus Rp11 , 1 Triliun , Pengawasan WNA Berujung 6 . 607 Deportasi",
+      "url": "https://www.viva.co.id/bisnis/1954800-pnbp-imigrasi-tembus-rp111-triliun-pengawasan-wna-berujung-6607-deportasi",
+      "source": "viva.co.id",
+      "published": "20270102T070000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Stephen Curry belum terbiasa tanpa Draymond Green",
+      "url": "https://www.antaranews.com/berita/5947063/stephen-curry-belum-terbiasa-tanpa-draymond-green",
+      "source": "antaranews.com",
+      "published": "20270102T070000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Gading Rayakan Tahun Baru bareng Gisel dan Gempi , Keberadaan Medina Dina Jadi Sorotan : Okezone Celebrity",
+      "url": "https://celebrity.okezone.com/read/2027/01/02/33/3263295/gading-rayakan-tahun-baru-bareng-gisel-dan-gempi-keberadaan-medina-dina-jadi-sorotan",
+      "source": "celebrity.okezone.com",
+      "published": "20270102T070000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Calvin Verdonk Punya Kontrak hingga 2028 , Performa Gacor Bikin Lille Enggan Melepas !",
+      "url": "https://bandung.viva.co.id/bola/61422-calvin-verdonk-punya-kontrak-hingga-2028-performa-gacor-bikin-lille-enggan-melepas",
+      "source": "bandung.viva.co.id",
+      "published": "20270102T070000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Perang AS - Israel vs Iran Memanas , Rupiah Terancam Melemah ke Rp18 . 700 per USD : Okezone Economy",
+      "url": "https://economy.okezone.com/read/2027/01/02/320/3263318/perang-as-israel-vs-iran-memanas-rupiah-terancam-melemah-ke-rp18-700-per-usd",
+      "source": "economy.okezone.com",
+      "published": "20270102T070000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Anggota DPR dorong pemprov percepat legalisasi pertambangan rakyat di Kalteng",
+      "url": "https://kalteng.antaranews.com/berita/859231/anggota-dpr-dorong-pemprov-percepat-legalisasi-pertambangan-rakyat-di-kalteng",
+      "source": "kalteng.antaranews.com",
+      "published": "20270102T070000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Mavericks taklukkan Rockets 114 - 104 meski tanpa Cooper Flagg",
+      "url": "https://www.antaranews.com/berita/5947055/mavericks-taklukkan-rockets-114-104-meski-tanpa-cooper-flagg",
+      "source": "antaranews.com",
+      "published": "20270102T070000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Wapres imbau kolaborasi pastikan lompatan eksponensial Indonesia",
+      "url": "https://www.antaranews.com/berita/5947067/wapres-imbau-kolaborasi-pastikan-lompatan-eksponensial-indonesia",
+      "source": "antaranews.com",
+      "published": "20270102T070000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Elkan Baggott Terima Pujian Setinggi Langit dari Pelatih Milwall , Bek Timnas Indonesia Disebut Begini",
+      "url": "https://www.viva.co.id/bola/1954806-elkan-baggott-terima-pujian-setinggi-langit-dari-pelatih-milwall-bek-timnas-indonesia-disebut-begini",
+      "source": "viva.co.id",
+      "published": "20270102T070000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "16 Hari Masa Angkutan Nataru 2026 / 2027 , KAI Sumut Catat Penumpang Kereta Api Tembus 173 . 383 Orang",
+      "url": "https://medan.viva.co.id/sumut/16362-16-hari-masa-angkutan-nataru-20262027-kai-sumut-catat-penumpang-kereta-api-tembus-173383-orang",
+      "source": "medan.viva.co.id",
+      "published": "20270102T070000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "17 Wasit Indonesia Masuk Daftar FIFA International Lists 2027 , Ada 3 Nama Baru ! : Okezone Bola",
+      "url": "https://bola.okezone.com/read/2027/01/02/51/3263306/17-wasit-indonesia-masuk-daftar-fifa-international-lists-2027-ada-3-nama-baru",
+      "source": "bola.okezone.com",
+      "published": "20270102T070000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "One Way Jakarta - Puncak Berlaku , 4 . 300 Kendaraan Melintas per Jam",
+      "url": "https://www.liputan6.com/regional/read/8363391/one-way-jakarta-puncak-berlaku-4300-kendaraan-melintas-per-jam",
+      "source": "liputan6.com",
+      "published": "20270102T064500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Keandalan Infrastruktur Kabel Laut Jadi Kunci Konektivitas Digital Papua",
+      "url": "https://ekonomi.republika.co.id/berita/tr01qe522/keandalan-infrastruktur-kabel-laut-jadi-kunci-konektivitas-digital-papua",
       "source": "ekonomi.republika.co.id",
-      "published": "20270102T001500Z",
+      "published": "20270102T064500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Ramadhan Semakin Dekat , Menag Ingatkan Pentingnya Persiapan Sejak Rajab dan Syaban",
-      "url": "https://khazanah.republika.co.id/berita/tqzi9y430/ramadhan-semakin-dekat-menag-ingatkan-pentingnya-persiapan-sejak-rajab-dan-syaban",
-      "source": "khazanah.republika.co.id",
-      "published": "20270102T001500Z",
+      "title": "Kondisi Terkini Lalu Lintas Menuju Wisata Pantai Anyer",
+      "url": "https://www.liputan6.com/news/read/8363363/kondisi-terkini-lalu-lintas-menuju-wisata-pantai-anyer",
+      "source": "liputan6.com",
+      "published": "20270102T064500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Salah Baca Al - Fatihah Berisiko Batalkan Sholat , Ustadz Furqan Ajak Jamaah Perbaiki Bacaan",
-      "url": "https://khazanah.republika.co.id/berita/tqzhvf430/salah-baca-alfatihah-berisiko-batalkan-sholat-ustadz-furqan-ajak-jamaah-perbaiki-bacaan",
-      "source": "khazanah.republika.co.id",
-      "published": "20270102T001500Z",
+      "title": "Kilas Balik Politik Hukum , dan Keamanan Indonesia 2026",
+      "url": "https://www.jpnn.com/news/kilas-balik-politik-hukum-dan-keamanan-indonesia-2026",
+      "source": "jpnn.com",
+      "published": "20270102T064500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Calvert - Lewin Cetak Satu Gol dan Satu Assist ke Mantan Klubnya , Leeds Bekuk Everton 3 - 1",
-      "url": "https://news.republika.co.id/berita/tqzj5f348/calvertlewin-cetak-satu-gol-dan-satu-assist-ke-mantan-klubnya-leeds-bekuk-everton-31",
+      "title": "Jajaki Peluang Bisnis di Arab , Heikal Menginap di Kampung Haji Indonesia",
+      "url": "https://news.republika.co.id/berita/tqzzzx484/jajaki-peluang-bisnis-di-arab-heikal-menginap-di-kampung-haji-indonesia",
       "source": "news.republika.co.id",
-      "published": "20270102T001500Z",
+      "published": "20270102T064500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Bungkam Everton 3 - 1 , Leeds United Kembali Keempat Besar Liga Inggris",
-      "url": "https://www.jpnn.com/news/bungkam-everton-3-1-leeds-united-kembali-keempat-besar-liga-inggris",
+      "title": "5 Amalan Pagi untuk Memohon Kecukupan Rezeki dan Terhindar dari Utang , Lengkap Doanya",
+      "url": "https://www.liputan6.com/islami/read/8362714/5-amalan-pagi-untuk-memohon-kecukupan-rezeki-dan-terhindar-dari-utang-lengkap-doanya",
+      "source": "liputan6.com",
+      "published": "20270102T064500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Peta Baru Logistik : Kargo Listrik 2 Ton Mengudara di Langit Hong Kong",
+      "url": "https://www.liputan6.com/otomotif/read/8362956/peta-baru-logistik-kargo-listrik-2-ton-mengudara-di-langit-hong-kong",
+      "source": "liputan6.com",
+      "published": "20270102T064500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Pochettino Yakin MU Bisa Akhiri Catatan Buruk Laga Tandang Saat Hadapi Brighton",
+      "url": "https://news.republika.co.id/berita/tr001z348/pochettino-yakin-mu-bisa-akhiri-catatan-buruk-laga-tandang-saat-hadapi-brighton",
+      "source": "news.republika.co.id",
+      "published": "20270102T064500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Cegah Pencemaran , Direksi Pelindo Energi Logistik Tinjau Pelabuhan Tanjung Priok",
+      "url": "https://www.jpnn.com/news/cegah-pencemaran-direksi-pelindo-energi-logistik-tinjau-pelabuhan-tanjung-priok",
       "source": "jpnn.com",
-      "published": "20270102T000000Z",
+      "published": "20270102T064500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Jadwal SIM Keliling Sabtu 2 Januari 2027 di Jakarta , Bekasi , Bogor , dan Bandung",
-      "url": "https://www.viva.co.id/otomotif/1954699-jadwal-sim-keliling-sabtu-2-januari-2027-di-jakarta-bekasi-bogor-dan-bandung",
-      "source": "viva.co.id",
-      "published": "20270102T000000Z",
+      "title": "Ibu Tega Buang Bayi di Selokan Jakarta Barat",
+      "url": "https://jakarta.jpnn.com/jakarta-terkini/3689/ibu-tega-buang-bayi-di-selokan-jakarta-barat",
+      "source": "jakarta.jpnn.com",
+      "published": "20270102T064500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Ramalan Zodiak Sabtu 2 Januari 2027 : Capricorn Bersinar , Taurus dan Leo Berpeluang Beruntung",
-      "url": "https://www.viva.co.id/gaya-hidup/1954714-ramalan-zodiak-sabtu-2-januari-2027-capricorn-bersinar-taurus-dan-leo-berpeluang-beruntung",
-      "source": "viva.co.id",
-      "published": "20270102T000000Z",
+      "title": "Satu Wakil Indonesia Tersingkir dari KIC 2026",
+      "url": "https://skor.id/posts/800435/satu-wakil-indonesia-tersingkir-dari-kic-2026",
+      "source": "skor.id",
+      "published": "20270102T064500Z",
       "language": "Indonesian"
     },
     {
-      "title": "2027 Tahun Kambing Api : Cek Peruntungan dan Perubahan Besar yang Menanti 12 Shio",
-      "url": "https://www.viva.co.id/gaya-hidup/1954712-2027-tahun-kambing-api-cek-peruntungan-dan-perubahan-besar-yang-menanti-12-shio",
-      "source": "viva.co.id",
-      "published": "20270102T000000Z",
+      "title": "Cek Harga Emas 24 Karat 2 Januari 2027 di Antam , Pegadaian hingga Hartadinata",
+      "url": "https://www.liputan6.com/bisnis/read/8363385/cek-harga-emas-24-karat-2-januari-2027-di-antam-pegadaian-hingga-hartadinata",
+      "source": "liputan6.com",
+      "published": "20270102T064500Z",
       "language": "Indonesian"
     },
     {
-      "title": "3 Berita Artis Terheboh : Tur BTS Berlanjut ke Australia , Irish Bella Melahirkan Bayi Laki - Laki",
-      "url": "https://www.jpnn.com/news/3-berita-artis-terheboh-tur-bts-berlanjut-ke-australia-irish-bella-melahirkan-bayi-laki-laki",
+      "title": "Pertamina Patra Niaga Pastikan Ketahanan Energi Nasional Terjaga Selama Libur Nataru",
+      "url": "https://www.jpnn.com/news/pertamina-patra-niaga-pastikan-ketahanan-energi-nasional-terjaga-selama-libur-nataru",
       "source": "jpnn.com",
-      "published": "20270102T000000Z",
+      "published": "20270102T064500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Bayern Muenchen Tim Terelit di Eropa pada 2026 , Kalahkan PSG dan Real Madrid dalam Koefisien Poin UEFA",
-      "url": "https://www.viva.co.id/bola/1954752-bayern-muenchen-tim-terelit-di-eropa-pada-2026-kalahkan-psg-dan-real-madrid-dalam-koefisien-poin-uefa",
-      "source": "viva.co.id",
-      "published": "20270101T230000Z",
+      "title": "Trump Siapkan Opsi Serangan Lanjutan AS ke Kuba , Iran Bantah Pasok Senjata ke Havana",
+      "url": "https://news.republika.co.id/berita/tqzzh2348/trump-siapkan-opsi-serangan-lanjutan-as-ke-kuba-iran-bantah-pasok-senjata-ke-havana",
+      "source": "news.republika.co.id",
+      "published": "20270102T064500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Ramalan Cinta dan Karir Zodiak Aries Sabtu , 2 Januari 2027",
-      "url": "https://www.jawapos.com/zodiak/2701020020/ramalan-cinta-dan-karir-zodiak-aries-sabtu-2-januari-2027",
-      "source": "jawapos.com",
-      "published": "20270101T224500Z",
+      "title": "Ratusan Kecelakaan Terjadi di Hari Pertama Tahun 2027",
+      "url": "https://www.liputan6.com/news/read/8363394/ratusan-kecelakaan-terjadi-di-hari-pertama-tahun-2027",
+      "source": "liputan6.com",
+      "published": "20270102T064500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Jadwal Waktu Shalat Hari Ini Sabtu , 2 Januari 2027 Untuk Wilayah Subang dan Sekitarnya",
-      "url": "https://www.jawapos.com/islami/2701020016/jadwal-waktu-shalat-hari-ini-sabtu-2-januari-2027-untuk-wilayah-subang-dan-sekitarnya",
-      "source": "jawapos.com",
-      "published": "20270101T224500Z",
+      "title": "Bukan Emas , Perak Bisa Jadi Bintang Investasi 2027",
+      "url": "https://www.liputan6.com/bisnis/read/8363269/bukan-emas-perak-bisa-jadi-bintang-investasi-2027",
+      "source": "liputan6.com",
+      "published": "20270102T064500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Pertamina Patra Niaga Siaga Nataru , 7 Kilang Beroperasi 24 Jam",
+      "url": "https://www.liputan6.com/bisnis/read/8363373/pertamina-patra-niaga-siaga-nataru-7-kilang-beroperasi-24-jam",
+      "source": "liputan6.com",
+      "published": "20270102T064500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Truk Sampah Hantam Separator Depan Mal Taman Anggrek",
+      "url": "https://www.liputan6.com/news/read/8363375/truk-sampah-hantam-separator-depan-mal-taman-anggrek",
+      "source": "liputan6.com",
+      "published": "20270102T064500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Tol Bocimi Seksi 3 Dibuka Satu Arah , Ini Jadwalnya",
+      "url": "https://www.liputan6.com/regional/read/8363403/tol-bocimi-seksi-3-dibuka-satu-arah-ini-jadwalnya",
+      "source": "liputan6.com",
+      "published": "20270102T064500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "E - Money Tak Bisa Dipakai saat Tarif Integrasi Meluas , JakLingko Buka Suara",
+      "url": "https://www.liputan6.com/news/read/8363420/e-money-tak-bisa-dipakai-saat-tarif-integrasi-meluas-jaklingko-buka-suara",
+      "source": "liputan6.com",
+      "published": "20270102T064500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Lantik Pengurus IKA Unhas , Wapres Amran Ajak 200 Ribu Alumni Bersatu Kawal Hilirisasi",
+      "url": "https://www.liputan6.com/bisnis/read/8363400/lantik-pengurus-ika-unhas-wapres-amran-ajak-200-ribu-alumni-bersatu-kawal-hilirisasi",
+      "source": "liputan6.com",
+      "published": "20270102T064500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Dibandingkan dengan Malaysia , Indonesia Dinilai Kurang Tegas Soal Serangan AS ke Kuba",
+      "url": "https://jogja.jpnn.com/jogja-terkini/15943/dibandingkan-dengan-malaysia-indonesia-dinilai-kurang-tegas-soal-serangan-as-ke-kuba",
+      "source": "jogja.jpnn.com",
+      "published": "20270102T064500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Profil Nicolo Bulega : Tempuh Jalan Berliku Menuju MotoGP",
+      "url": "https://www.liputan6.com/bola/read/8363198/profil-nicolo-bulega-tempuh-jalan-berliku-menuju-motogp",
+      "source": "liputan6.com",
+      "published": "20270102T064500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Infografis : Perang Panas di Garasi Ferrari",
+      "url": "https://www.liputan6.com/bola/read/8363281/infografis-perang-panas-di-garasi-ferrari",
+      "source": "liputan6.com",
+      "published": "20270102T064500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "PB Mathlaul Anwar Menolak Keras Keanggotaan Israel di Dewan Eksekutif UNICEF",
+      "url": "https://www.jpnn.com/news/pb-mathla-ul-anwar-menolak-keras-keanggotaan-israel-di-dewan-eksekutif-unicef",
+      "source": "jpnn.com",
+      "published": "20270102T064500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Anyer - Cinangka Padat , Masyarakat Diimbau Berlibur ke Tempat Lain",
+      "url": "https://www.liputan6.com/regional/read/8363387/anyer-cinangka-padat-masyarakat-diimbau-berlibur-ke-tempat-lain",
+      "source": "liputan6.com",
+      "published": "20270102T064500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Johnny Depp Dikabarkan Kembali ke Pirates of the Caribbean , Kali Ini Bukan Pemeran Utama",
+      "url": "https://www.jpnn.com/news/johnny-depp-dikabarkan-kembali-ke-pirates-of-the-caribbean-kali-ini-bukan-pemeran-utama",
+      "source": "jpnn.com",
+      "published": "20270102T064500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Transjakarta Layani Pembuatan Kartu Gratis bagi Lansia dan Penyandang Disabilitas di Halte Tosari",
+      "url": "https://www.liputan6.com/photo/read/8363383/transjakarta-layani-pembuatan-kartu-gratis-bagi-lansia-dan-penyandang-disabilitas-di-halte-tosari",
+      "source": "liputan6.com",
+      "published": "20270102T064500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Heboh Tas Isi Rp 60 Juta dan 2 Cincin Berlian Tertinggal di Tol Lampung",
+      "url": "https://www.liputan6.com/regional/read/8363423/heboh-tas-isi-rp-60-juta-dan-2-cincin-berlian-tertinggal-di-tol-lampung",
+      "source": "liputan6.com",
+      "published": "20270102T064500Z",
       "language": "Indonesian"
     }
   ]

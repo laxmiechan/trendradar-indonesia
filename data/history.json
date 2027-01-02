@@ -2,54 +2,6 @@
   "retention_days": 7,
   "snapshots": [
     {
-      "timestamp": "2026-12-26T02:36:55.531773+00:00",
-      "trends_updated_at": "2026-12-26T02:34:19.079268+00:00",
-      "total_trends": 10,
-      "news_count": 46,
-      "topics": [
-        {
-          "title": "one piece 1203",
-          "traffic": "200+"
-        },
-        {
-          "title": "peretas",
-          "traffic": "100+"
-        },
-        {
-          "title": "tentara nasional indonesia angkatan darat",
-          "traffic": "200+"
-        },
-        {
-          "title": "gaji",
-          "traffic": "200+"
-        },
-        {
-          "title": "timberwolves vs thunder",
-          "traffic": "1000+"
-        },
-        {
-          "title": "tifauzia tyassuma",
-          "traffic": "200+"
-        },
-        {
-          "title": "kejaksaan tinggi kalimantan timur",
-          "traffic": "100+"
-        },
-        {
-          "title": "aus vs nz",
-          "traffic": "200+"
-        },
-        {
-          "title": "iñigo martínez",
-          "traffic": "100+"
-        },
-        {
-          "title": "marc-andre ter stegen",
-          "traffic": "1000+"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-12-26T09:00:47.681866+00:00",
       "trends_updated_at": "2026-12-26T08:58:15.273281+00:00",
       "total_trends": 10,
@@ -1294,6 +1246,54 @@
         {
           "title": "penambangan emas",
           "traffic": "100+"
+        }
+      ]
+    },
+    {
+      "timestamp": "2027-01-02T08:22:38.698979+00:00",
+      "trends_updated_at": "2027-01-02T08:20:13.593317+00:00",
+      "total_trends": 10,
+      "news_count": 97,
+      "topics": [
+        {
+          "title": "kpu bawaslu",
+          "traffic": "200+"
+        },
+        {
+          "title": "hamza abdelkarim",
+          "traffic": "100+"
+        },
+        {
+          "title": "sydney fc vs brisbane roar",
+          "traffic": "500+"
+        },
+        {
+          "title": "qatar airways",
+          "traffic": "100+"
+        },
+        {
+          "title": "emirates",
+          "traffic": "100+"
+        },
+        {
+          "title": "live sydney",
+          "traffic": "500+"
+        },
+        {
+          "title": "film",
+          "traffic": "500+"
+        },
+        {
+          "title": "the last of us",
+          "traffic": "100+"
+        },
+        {
+          "title": "nunung syaifuddin",
+          "traffic": "200+"
+        },
+        {
+          "title": "harga emas hari ini antam",
+          "traffic": "1000+"
         }
       ]
     }
