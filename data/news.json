@@ -1,232 +1,204 @@
 {
-  "updated_at": "2026-12-31T22:48:30.259868+00:00",
-  "fetched_at": "2026-12-31T22:48:30.259868+00:00",
-  "latest_seen_at": "2026-12-31T22:15:00+00:00",
+  "updated_at": "2027-01-02T01:29:52.903256+00:00",
+  "fetched_at": "2027-01-02T01:29:52.903256+00:00",
+  "latest_seen_at": "2027-01-02T01:00:00+00:00",
   "search_window_hours": 3,
-  "total_news": 32,
+  "total_news": 28,
   "articles": [
     {
-      "title": "Begini Harapan Mutia Ayu di Tahun 2027",
-      "url": "https://www.jpnn.com/news/begini-harapan-mutia-ayu-di-tahun-2027",
-      "source": "jpnn.com",
-      "published": "20261231T221500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Inflasi Diproyeksikan Melandai pada 2027 , Defisit Melebar",
-      "url": "https://www.jpnn.com/news/inflasi-diproyeksikan-melandai-pada-2027-defisit-melebar",
-      "source": "jpnn.com",
-      "published": "20261231T221500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Beberapa Tantangan Pemerintah Dalam Ekonomi Dan Politik Tahun 2027 dengan Dukungan Teori dan Data Publik",
-      "url": "https://www.lensaindonesia.com/beberapa-tantangan-pemerintah-dalam-ekonomi-dan-politik-tahun-2027-dengan-dukungan-teori-dan-data-publik/",
-      "source": "lensaindonesia.com",
-      "published": "20261231T221500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Kapan UMP 2027 Mulai Berlaku ? Ini Tanggal Resmi dan Ketentuan yang Perlu Diketahui Pekerja",
-      "url": "https://www.viva.co.id/bisnis/1954513-kapan-ump-2027-mulai-berlaku-ini-tanggal-resmi-dan-ketentuan-yang-perlu-diketahui-pekerja",
+      "title": "Awal Tahun yang Indah untuk Timnas Indonesia dan Elkan Baggott",
+      "url": "https://www.viva.co.id/bola/1954757-awal-tahun-yang-indah-untuk-timnas-indonesia-dan-elkan-baggott",
       "source": "viva.co.id",
-      "published": "20261231T221500Z",
+      "published": "20270102T010000Z",
       "language": "Indonesian"
     },
     {
-      "title": "Subsidi BBM 2027 Diperkirakan Melonjak hingga Rp800 Triliun",
-      "url": "https://www.jpnn.com/news/subsidi-bbm-2027-diperkirakan-melonjak-hingga-rp800-triliun",
-      "source": "jpnn.com",
-      "published": "20261231T221500Z",
+      "title": "PBSI Rombak Tim Pelatih 2027 Demi Target Olimpiade Los Angeles 2028",
+      "url": "https://beritajatim.com/pbsi-rombak-tim-pelatih-2027-demi-target-olimpiade-los-angeles-2028",
+      "source": "beritajatim.com",
+      "published": "20270102T004500Z",
       "language": "Indonesian"
     },
     {
-      "title": "JJ Gabriel Akhirnya Resmi Diboyong ke Bernabeu",
-      "url": "https://www.viva.co.id/bola/1954540-jj-gabriel-akhirnya-resmi-diboyong-ke-bernabeu",
-      "source": "viva.co.id",
-      "published": "20261231T221500Z",
+      "title": "CAR Industri Turun , BTN Siapkan Tambahan Modal Rp 4 Triliun",
+      "url": "https://keuangan.kontan.co.id/news/car-industri-turun-btn-siapkan-tambahan-modal-rp-4-triliun",
+      "source": "keuangan.kontan.co.id",
+      "published": "20270102T004500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Drone Show Tahun Baru 2027 di Bundaran HI Bikin Heboh , Ada Tulisan  Saya ARMY Jakarta",
-      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1954534-drone-show-tahun-baru-2027-di-bundaran-hi-bikin-heboh-ada-tulisan-saya-army-jakarta",
-      "source": "viva.co.id",
-      "published": "20261231T221500Z",
+      "title": "129 Wisatawan Singapura Tiba di Batam pada Hari Pertama 2027 , Disambut Tari Jogi dan Kompang – Metropolis",
+      "url": "https://metropolis.batampos.co.id/129-wisatawan-singapura-tiba-di-batam-pada-hari-pertama-2027-disambut-tari-jogi-dan-kompang/",
+      "source": "metropolis.batampos.co.id",
+      "published": "20270102T004500Z",
       "language": "Indonesian"
     },
     {
-      "title": "641 . 290 Penumpang Commuter Line Area 6 Yogyakarta Selama Nataru",
-      "url": "https://joglosemar.co/641290-penumpang-commuter-line-area-6-yogyakarta-nataru/",
-      "source": "joglosemar.co",
-      "published": "20261231T213000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Longsor Hantam Kafe Telaga Menjer , 13 Orang Luka",
-      "url": "https://joglosemar.co/tebing-longsor-kafe-telaga-menjer-13-orang-luka/",
-      "source": "joglosemar.co",
-      "published": "20261231T213000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Tanpa Car Free Night , Hotel di Puncak Tetap Diserbu Wisatawan ! Mayoritas Kamar Hampir Penuh",
-      "url": "https://koran-jakarta.com/2027-01-01/tanpa-car-free-night-hotel-di-puncak-tetap-diserbu-wisatawan-mayoritas-kamar-hampir-penuh",
-      "source": "koran-jakarta.com",
-      "published": "20261231T213000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "6 Persen Subsidi BBM Dinikmati Orang Kaya , Beban APBN Tembus Rp475 Triliun",
-      "url": "https://koran-jakarta.com/2027-01-01/6-persen-subsidi-bbm-dinikmati-orang-kaya-beban-apbn-tembus-rp475-triliun",
-      "source": "koran-jakarta.com",
-      "published": "20261231T213000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Berita Foto : Kapolri Sambangi Ancol untuk Tinjau Pengamanan Tahun Baru 2027",
-      "url": "https://koran-jakarta.com/2027-01-01/kapolri-sambangi-ancol-untuk-tinjau-pengamanan-tahun-baru-2027",
-      "source": "koran-jakarta.com",
-      "published": "20261231T213000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Arus Balik Tahun Baru 2027 Membludak ! Jasamarga Prediksi 54 . 844 Kendaraan Masuk Jakarta pada 3 Januari",
-      "url": "https://koran-jakarta.com/2027-01-01/arus-balik-tahun-baru-2027-membludak-jasamarga-prediksi-54844-kendaraan-masuk-jakarta-pada-3-januari",
-      "source": "koran-jakarta.com",
-      "published": "20261231T213000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Investasi Jawa Tengah 2026 Serap 340 . 334 Pekerja",
-      "url": "https://joglosemar.co/investasi-jawa-tengah-2026-serap-340334-pekerja/",
-      "source": "joglosemar.co",
-      "published": "20261231T213000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Kereta Bandara YIA Jumat 1 Januari 2027 , Cek Jadwal Lengkapnya",
-      "url": "https://jogjapolitan.harianjogja.com/r-1284492/kereta-bandara-yia-jumat-1-januari-2027-cek-jadwal-lengkapnya",
-      "source": "jogjapolitan.harianjogja.com",
-      "published": "20261231T213000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Cek Jadwal Prameks Jogja - Kutoarjo pada Jumat 1 Januari 2027",
-      "url": "https://jogjapolitan.harianjogja.com/r-1284493/cek-jadwal-prameks-jogja-kutoarjo-pada-jumat-1-januari-2027",
-      "source": "jogjapolitan.harianjogja.com",
-      "published": "20261231T213000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Awali Tahun 2027 dengan Tradisi Khusus , Paspampres Gelar Serah Terima Pengawalan Istana",
-      "url": "https://koran-jakarta.com/2027-01-01/awali-tahun-2027-dengan-tradisi-khusus-paspampres-gelar-serah-terima-pengawalan-istana",
-      "source": "koran-jakarta.com",
-      "published": "20261231T213000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Jelang Lebaran 2027 , Pasokan Beras Premium di Ritel Baru Terpenuhi 11 Persen",
-      "url": "https://koran-jakarta.com/2027-01-01/jelang-lebaran-2027-pasokan-beras-premium-di-ritel-baru-terpenuhi-11-persen",
-      "source": "koran-jakarta.com",
-      "published": "20261231T213000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Jadwal KRL Solo - Jogja 1 Januari 2027 , Berangkat dari Stasiun Palur",
-      "url": "https://jogjapolitan.harianjogja.com/r-1284491/jadwal-krl-solo-jogja-1-januari-2027-berangkat-dari-stasiun-palur",
-      "source": "jogjapolitan.harianjogja.com",
-      "published": "20261231T213000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Real Madrid Kembali Berburu Bintang Muda , Kini Bidik JJ Gabriel dari Manchester United",
-      "url": "https://koran-jakarta.com/2027-01-01/real-madrid-kembali-berburu-bintang-muda-kini-bidik-jj-gabriel-dari-manchester-united",
-      "source": "koran-jakarta.com",
-      "published": "20261231T213000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Malam Tahun Baru di Istana Merdeka Makin Meriah , Paspampres Tampilkan Atraksi Berkuda dan Kolone Senapan",
-      "url": "https://koran-jakarta.com/2027-01-01/malam-tahun-baru-di-istana-merdeka-makin-meriah-paspampres-tampilkan-atraksi-berkuda-dan-kolone-senapan",
-      "source": "koran-jakarta.com",
-      "published": "20261231T213000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Tanpa Korban Jiwa , Kebakaran Kilang LPG Cilamaya Ditangani dengan Baik",
-      "url": "https://www.metrotvnews.com/read/N4ECv4ry-tanpa-korban-jiwa-kebakaran-kilang-lpg-cilamaya-ditangani-dengan-baik",
-      "source": "metrotvnews.com",
-      "published": "20261231T210000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Mengenal Tradisi Makan 12 Anggur saat Tahun Baru , Bisa Dapat Pasangan Hidup ?",
-      "url": "https://www.metrotvnews.com/read/b7WCrg5W-mengenal-tradisi-makan-12-anggur-saat-tahun-baru-bisa-dapat-pasangan-hidup",
-      "source": "metrotvnews.com",
-      "published": "20261231T210000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Ilham Habibie Tulis Pesan Perpisahan Menyentuh untuk Thareq Kemal , Kenang Masa Kecil Penuh Canda Tawa",
-      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1954532-ilham-habibie-tulis-pesan-perpisahan-menyentuh-untuk-thareq-kemal-kenang-masa-kecil-penuh-canda-tawa",
-      "source": "viva.co.id",
-      "published": "20261231T210000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Masuk Gratis , Ragunan Diprediksi Diserbu 100 Ribu Pengunjung di Momen Tahun Baru : Okezone News",
-      "url": "https://news.okezone.com/read/2027/01/01/338/3263114/masuk-gratis-ragunan-diprediksi-diserbu-100-ribu-pengunjung-di-momen-tahun-baru",
-      "source": "news.okezone.com",
-      "published": "20261231T210000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Jangan Salah Pilih Hari Pulang ! 54 Ribu Kendaraan Diprediksi Serbu Jakarta pada 3 Januari",
-      "url": "https://www.viva.co.id/berita/nasional/1954533-jangan-salah-pilih-hari-pulang-54-ribu-kendaraan-diprediksi-serbu-jakarta-pada-3-januari",
-      "source": "viva.co.id",
-      "published": "20261231T210000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Pertunjukan 2 . 027 Drone Jakarta saat Tahun Baru Catatkan Rekor MURI",
-      "url": "https://www.metrotvnews.com/read/kpLCvamy-pertunjukan-2-027-drone-jakarta-saat-tahun-baru-catatkan-rekor-muri",
-      "source": "metrotvnews.com",
-      "published": "20261231T210000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "2 . 304 RTLH Semarang Diperbaiki , Target 900 Rumah pada 2027",
-      "url": "https://joglosemar.co/2304-rtlh-semarang-diperbaiki-target-900-2027/",
-      "source": "joglosemar.co",
-      "published": "20261231T201500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "20 Lokasi Kembang Api Semarang Dijaga 1 . 659 Personel",
-      "url": "https://joglosemar.co/20-lokasi-kembang-api-semarang-1659-personel/",
-      "source": "joglosemar.co",
-      "published": "20261231T201500Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Mensesneg : Presiden Prabowo Tidak Hadiri Malam Tahun Baru",
-      "url": "https://jakarta.jpnn.com/jakarta-terkini/3686/mensesneg-presiden-prabowo-tidak-hadiri-malam-tahun-baru",
-      "source": "jakarta.jpnn.com",
-      "published": "20261231T200000Z",
-      "language": "Indonesian"
-    },
-    {
-      "title": "Real Madrid capai kesepakatan dengan MU untuk rekrut JJ Gabriel",
-      "url": "https://www.antaranews.com/berita/5945599/real-madrid-capai-kesepakatan-dengan-mu-untuk-rekrut-jj-gabriel",
+      "title": "Simak selengkapnya harga emas tiga jenama Pegadaian pada Sabtu ini",
+      "url": "https://www.antaranews.com/berita/5946767/simak-selengkapnya-harga-emas-tiga-jenama-pegadaian-pada-sabtu-ini",
       "source": "antaranews.com",
-      "published": "20261231T200000Z",
+      "published": "20270102T004500Z",
       "language": "Indonesian"
     },
     {
-      "title": "Meriahkan Tahun Baru , Paspampres gelar Serah Terima Kawal Istana",
-      "url": "https://www.antaranews.com/berita/5945595/meriahkan-tahun-baru-paspampres-gelar-serah-terima-kawal-istana",
+      "title": "Ekonomi kemarin , manfaat sistem NADI hingga zero ODOL",
+      "url": "https://www.antaranews.com/berita/5946755/ekonomi-kemarin-manfaat-sistem-nadi-hingga-zero-odol",
       "source": "antaranews.com",
-      "published": "20261231T200000Z",
+      "published": "20270102T004500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Mayoritas kota di Indonesia hujan ringan - lebat disertai petir",
+      "url": "https://www.antaranews.com/berita/5946759/mayoritas-kota-di-indonesia-hujan-ringan-lebat-disertai-petir",
+      "source": "antaranews.com",
+      "published": "20270102T004500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Warga LDII Bantah Tudingan Sesat yang Diberikan MUI – News",
+      "url": "https://news.batampos.co.id/warga-ldii-bantah-tudingan-sesat-yang-diberikan-mui/",
+      "source": "news.batampos.co.id",
+      "published": "20270102T004500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Cuaca Jakarta diprediksi hujan mulai siang hingga malam",
+      "url": "https://www.antaranews.com/berita/5946771/cuaca-jakarta-diprediksi-hujan-mulai-siang-hingga-malam",
+      "source": "antaranews.com",
+      "published": "20270102T004500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Hidup di 2027",
+      "url": "https://insight.kontan.co.id/news/hidup-di-2027",
+      "source": "insight.kontan.co.id",
+      "published": "20270102T004500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Sabtu ini harga emas Antam tak bergerak di angka Rp2 , 427 juta / gr",
+      "url": "https://www.antaranews.com/berita/5946779/sabtu-ini-harga-emas-antam-tak-bergerak-di-angka-rp2427-juta-gr",
+      "source": "antaranews.com",
+      "published": "20270102T004500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Rakerprov KONI Kepri Hasilkan Tujuh Rekomendasi , Mulai Perda Keolahragaan hingga GOR Representatif – Olahraga",
+      "url": "https://olahraga.batampos.co.id/rakerprov-koni-kepri-hasilkan-tujuh-rekomendasi-mulai-perda-keolahragaan-hingga-gor-representatif/",
+      "source": "olahraga.batampos.co.id",
+      "published": "20270102T004500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Menag Ajak Umat Islam Doakan Bangsa Indonesia dan Peduli Palestina",
+      "url": "https://khazanah.republika.co.id/berita/tqzipe430/menag-ajak-umat-islam-doakan-bangsa-indonesia-dan-peduli-palestina",
+      "source": "khazanah.republika.co.id",
+      "published": "20270102T001500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "PBSI Umumkan 72 Atlet Pelatnas 2027 , Alwi Farhan dan Ubed Jadi Andalan Generasi Baru",
+      "url": "https://skor.id/posts/800395/pbsi-umumkan-72-atlet-pelatnas-2027-alwi-farhan-dan-ubed-jadi-andalan-generasi-baru",
+      "source": "skor.id",
+      "published": "20270102T001500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Pindah ke Bandung , Hangtuah Bakal Gunakan GOR Si Jalak Harupat sebagai Kandang di IBL 2027",
+      "url": "https://skor.id/posts/800394/pindah-ke-bandung-hangtuah-bakal-gunakan-gor-si-jalak-harupat-sebagai-kandang-di-ibl-2027",
+      "source": "skor.id",
+      "published": "20270102T001500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Chido Obi Kembali ke Manchester United Usai Jalani Peminjaman di Belanda",
+      "url": "https://news.republika.co.id/berita/tqzjhc348/chido-obi-kembali-ke-manchester-united-usai-jalani-peminjaman-di-belanda",
+      "source": "news.republika.co.id",
+      "published": "20270102T001500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Penumpang Angkutan Umum Tembus 18 , 1 Juta Orang hingga H - 1 Tahun Baru",
+      "url": "https://ekonomi.republika.co.id/berita/tqzid1490/penumpang-angkutan-umum-tembus-181-juta-orang-hingga-h1-tahun-baru",
+      "source": "ekonomi.republika.co.id",
+      "published": "20270102T001500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Ramadhan Semakin Dekat , Menag Ingatkan Pentingnya Persiapan Sejak Rajab dan Syaban",
+      "url": "https://khazanah.republika.co.id/berita/tqzi9y430/ramadhan-semakin-dekat-menag-ingatkan-pentingnya-persiapan-sejak-rajab-dan-syaban",
+      "source": "khazanah.republika.co.id",
+      "published": "20270102T001500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Salah Baca Al - Fatihah Berisiko Batalkan Sholat , Ustadz Furqan Ajak Jamaah Perbaiki Bacaan",
+      "url": "https://khazanah.republika.co.id/berita/tqzhvf430/salah-baca-alfatihah-berisiko-batalkan-sholat-ustadz-furqan-ajak-jamaah-perbaiki-bacaan",
+      "source": "khazanah.republika.co.id",
+      "published": "20270102T001500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Calvert - Lewin Cetak Satu Gol dan Satu Assist ke Mantan Klubnya , Leeds Bekuk Everton 3 - 1",
+      "url": "https://news.republika.co.id/berita/tqzj5f348/calvertlewin-cetak-satu-gol-dan-satu-assist-ke-mantan-klubnya-leeds-bekuk-everton-31",
+      "source": "news.republika.co.id",
+      "published": "20270102T001500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Bungkam Everton 3 - 1 , Leeds United Kembali Keempat Besar Liga Inggris",
+      "url": "https://www.jpnn.com/news/bungkam-everton-3-1-leeds-united-kembali-keempat-besar-liga-inggris",
+      "source": "jpnn.com",
+      "published": "20270102T000000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Jadwal SIM Keliling Sabtu 2 Januari 2027 di Jakarta , Bekasi , Bogor , dan Bandung",
+      "url": "https://www.viva.co.id/otomotif/1954699-jadwal-sim-keliling-sabtu-2-januari-2027-di-jakarta-bekasi-bogor-dan-bandung",
+      "source": "viva.co.id",
+      "published": "20270102T000000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Ramalan Zodiak Sabtu 2 Januari 2027 : Capricorn Bersinar , Taurus dan Leo Berpeluang Beruntung",
+      "url": "https://www.viva.co.id/gaya-hidup/1954714-ramalan-zodiak-sabtu-2-januari-2027-capricorn-bersinar-taurus-dan-leo-berpeluang-beruntung",
+      "source": "viva.co.id",
+      "published": "20270102T000000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "2027 Tahun Kambing Api : Cek Peruntungan dan Perubahan Besar yang Menanti 12 Shio",
+      "url": "https://www.viva.co.id/gaya-hidup/1954712-2027-tahun-kambing-api-cek-peruntungan-dan-perubahan-besar-yang-menanti-12-shio",
+      "source": "viva.co.id",
+      "published": "20270102T000000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "3 Berita Artis Terheboh : Tur BTS Berlanjut ke Australia , Irish Bella Melahirkan Bayi Laki - Laki",
+      "url": "https://www.jpnn.com/news/3-berita-artis-terheboh-tur-bts-berlanjut-ke-australia-irish-bella-melahirkan-bayi-laki-laki",
+      "source": "jpnn.com",
+      "published": "20270102T000000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Bayern Muenchen Tim Terelit di Eropa pada 2026 , Kalahkan PSG dan Real Madrid dalam Koefisien Poin UEFA",
+      "url": "https://www.viva.co.id/bola/1954752-bayern-muenchen-tim-terelit-di-eropa-pada-2026-kalahkan-psg-dan-real-madrid-dalam-koefisien-poin-uefa",
+      "source": "viva.co.id",
+      "published": "20270101T230000Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Ramalan Cinta dan Karir Zodiak Aries Sabtu , 2 Januari 2027",
+      "url": "https://www.jawapos.com/zodiak/2701020020/ramalan-cinta-dan-karir-zodiak-aries-sabtu-2-januari-2027",
+      "source": "jawapos.com",
+      "published": "20270101T224500Z",
+      "language": "Indonesian"
+    },
+    {
+      "title": "Jadwal Waktu Shalat Hari Ini Sabtu , 2 Januari 2027 Untuk Wilayah Subang dan Sekitarnya",
+      "url": "https://www.jawapos.com/islami/2701020016/jadwal-waktu-shalat-hari-ini-sabtu-2-januari-2027-untuk-wilayah-subang-dan-sekitarnya",
+      "source": "jawapos.com",
+      "published": "20270101T224500Z",
       "language": "Indonesian"
     }
   ]
